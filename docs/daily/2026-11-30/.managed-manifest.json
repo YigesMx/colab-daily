@@ -1,0 +1,153 @@
+{
+  "schema_version": 3,
+  "quota_contract": "three-track-v3",
+  "quota_revision": "policy3",
+  "cycle_id": "daily-2026-11-30",
+  "display_date": "2026-11-30",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": []
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F11%2F513611.html",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-11-30/news/01-a2acd5c7dfe4a81c.md",
+          "bytes": 6116,
+          "preview_image": "/daily/2026-11-30/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f11_2f513611.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F11%2F513721.html",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-11-30/news/02-fe744cad4f38ab16.md",
+          "bytes": 5233,
+          "preview_image": "/daily/2026-11-30/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f11_2f513721.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F11%2F513627.html",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-11-30/news/03-9921df97ed7be536.md",
+          "bytes": 5708,
+          "preview_image": "/daily/2026-11-30/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f11_2f513627.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F11%2F513753.html",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-11-30/news/04-1ccf34792e907102.md",
+          "bytes": 6187,
+          "preview_image": "/daily/2026-11-30/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f11_2f513753.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F11%2F513642.html",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-11-30/news/05-6fee41a82a605919.md",
+          "bytes": 5275,
+          "preview_image": "/daily/2026-11-30/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f11_2f513642.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F11%2F513654.html",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-11-30/news/06-472424957a516a89.md",
+          "bytes": 4941,
+          "preview_image": "/daily/2026-11-30/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f11_2f513654.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-11-29-10",
+          "category": "News",
+          "group_rank": 7,
+          "path": "docs/daily/2026-11-30/news/07-f621e76b8eea1cf6.md",
+          "bytes": 5379,
+          "preview_image": "/daily/2026-11-30/assets/url--https_3a_2f_2fwww.jiqizhixin.com_2farticles_2f2026-11-29-10/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fpub.towardsai.net%2Fperplexity-froze-the-web-and-its-ai-dropped-from-0-94-to-0-77-your-ai-pilot-may-be-cheating-too-ede1b29e7f3d",
+          "category": "News",
+          "group_rank": 8,
+          "path": "docs/daily/2026-11-30/news/08-98fb99e96df35778.md",
+          "bytes": 6971,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-11-29-2",
+          "category": "News",
+          "group_rank": 9,
+          "path": "docs/daily/2026-11-30/news/09-64081aeb9c8629af.md",
+          "bytes": 6026,
+          "preview_image": "/daily/2026-11-30/assets/url--https_3a_2f_2fwww.jiqizhixin.com_2farticles_2f2026-11-29-2/preview.png"
+        }
+      ]
+    },
+    "Policy": {
+      "candidates": []
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F11%2F513611.html",
+      "path": "docs/public/daily/2026-11-30/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f11_2f513611.html/preview.png",
+      "bytes": 173657
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F11%2F513721.html",
+      "path": "docs/public/daily/2026-11-30/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f11_2f513721.html/preview.png",
+      "bytes": 94394
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F11%2F513627.html",
+      "path": "docs/public/daily/2026-11-30/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f11_2f513627.html/preview.png",
+      "bytes": 159687
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F11%2F513753.html",
+      "path": "docs/public/daily/2026-11-30/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f11_2f513753.html/preview.png",
+      "bytes": 404687
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F11%2F513642.html",
+      "path": "docs/public/daily/2026-11-30/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f11_2f513642.html/preview.png",
+      "bytes": 237000
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F11%2F513654.html",
+      "path": "docs/public/daily/2026-11-30/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f11_2f513654.html/preview.png",
+      "bytes": 282072
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-11-29-10",
+      "path": "docs/public/daily/2026-11-30/assets/url--https_3a_2f_2fwww.jiqizhixin.com_2farticles_2f2026-11-29-10/preview.png",
+      "bytes": 591460
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-11-29-2",
+      "path": "docs/public/daily/2026-11-30/assets/url--https_3a_2f_2fwww.jiqizhixin.com_2farticles_2f2026-11-29-2/preview.png",
+      "bytes": 237544
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-11-30T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 0,
+    "news_count": 9,
+    "policy_count": 0,
+    "selected_total": 9,
+    "news_policy_total": 9,
+    "paper_capacity": 10,
+    "policy_capacity": 3,
+    "news_final_capacity": 10,
+    "news_fallback_used": 4
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
