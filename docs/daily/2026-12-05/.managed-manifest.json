@@ -1,0 +1,278 @@
+{
+  "schema_version": 3,
+  "quota_contract": "three-track-v3",
+  "quota_revision": "policy3",
+  "cycle_id": "daily-2026-12-05",
+  "display_date": "2026-12-05",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": [
+        {
+          "candidate_id": "arxiv--2612.05986",
+          "category": "Paper",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-05/paper/01-9b375ba47b725cc2.md",
+          "bytes": 10663,
+          "preview_image": "/daily/2026-12-05/assets/arxiv--2612.05986/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.06090",
+          "category": "Paper",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-05/paper/02-7ed3e797daec22f4.md",
+          "bytes": 11273,
+          "preview_image": "/daily/2026-12-05/assets/arxiv--2612.06090/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2611.34778",
+          "category": "Paper",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-05/paper/03-8dcf15e04e682026.md",
+          "bytes": 11475,
+          "preview_image": "/daily/2026-12-05/assets/arxiv--2611.34778/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2611.25460",
+          "category": "Paper",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-05/paper/04-e9487d5b4d4e84d4.md",
+          "bytes": 11072,
+          "preview_image": "/daily/2026-12-05/assets/arxiv--2611.25460/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.05396",
+          "category": "Paper",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-05/paper/05-1f31082f4c61fd9c.md",
+          "bytes": 11062,
+          "preview_image": "/daily/2026-12-05/assets/arxiv--2612.05396/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.04415",
+          "category": "Paper",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-05/paper/06-253019de97eb270a.md",
+          "bytes": 9969,
+          "preview_image": "/daily/2026-12-05/assets/arxiv--2612.04415/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.05971",
+          "category": "Paper",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-05/paper/07-a67aff80f821bd21.md",
+          "bytes": 9599,
+          "preview_image": "/daily/2026-12-05/assets/arxiv--2612.05971/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.05833",
+          "category": "Paper",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-05/paper/08-3e8ccf2caae035da.md",
+          "bytes": 12644,
+          "preview_image": "/daily/2026-12-05/assets/arxiv--2612.05833/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.06153",
+          "category": "Paper",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-05/paper/09-389880eadb4d0f28.md",
+          "bytes": 11191,
+          "preview_image": "/daily/2026-12-05/assets/arxiv--2612.06153/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.05098",
+          "category": "Paper",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-05/paper/10-0bb9d55f5a1472bb.md",
+          "bytes": 10761,
+          "preview_image": "/daily/2026-12-05/assets/arxiv--2612.05098/preview.png"
+        }
+      ]
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--aiera.com.cn-0f81ca739cfce356869df7e30ebba93d",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-05/news/01-3699768b90a19360.md",
+          "bytes": 9628,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-44359dbe450cfb0fcc4b82783ea52985",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-05/news/02-fc049eed2ab4798a.md",
+          "bytes": 7913,
+          "preview_image": "/daily/2026-12-05/assets/url--aiera.com.cn-44359dbe450cfb0fcc4b82783ea52985/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fhuggingface.co%2Fblog%2Fqwen4",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-05/news/03-b4222aa084c94596.md",
+          "bytes": 6024,
+          "preview_image": "/daily/2026-12-05/assets/url--https_3a_2f_2fhuggingface.co_2fblog_2fqwen4/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-174cccd632e2791a09d292cba4278b71",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-05/news/04-eb4d617a79875dad.md",
+          "bytes": 7857,
+          "preview_image": "/daily/2026-12-05/assets/url--aiera.com.cn-174cccd632e2791a09d292cba4278b71/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-97a6bf79cbe253c91e7a6e039a6699b4",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-05/news/05-ce8f7020e3d657cb.md",
+          "bytes": 6797,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F514888.html",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-05/news/06-40b7aec0fb64df24.md",
+          "bytes": 7087,
+          "preview_image": "/daily/2026-12-05/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f514888.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F514914.html",
+          "category": "News",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-05/news/07-db4261c553a781eb.md",
+          "bytes": 8369,
+          "preview_image": "/daily/2026-12-05/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f514914.html/preview.png"
+        }
+      ]
+    },
+    "Policy": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-04%2F%23story-0002",
+          "category": "Policy",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-05/policy/01-111d46e570f46b23.md",
+          "bytes": 12927,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-04%2F%23story-0018",
+          "category": "Policy",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-05/policy/02-dd6627a831ef6a60.md",
+          "bytes": 10101,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-04%2F%23story-0003",
+          "category": "Policy",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-05/policy/03-86d11fb353f1c2e4.md",
+          "bytes": 14275,
+          "preview_image": null
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "arxiv--2612.05986",
+      "path": "docs/public/daily/2026-12-05/assets/arxiv--2612.05986/preview.png",
+      "bytes": 1414267
+    },
+    {
+      "candidate_id": "arxiv--2612.06090",
+      "path": "docs/public/daily/2026-12-05/assets/arxiv--2612.06090/preview.png",
+      "bytes": 560107
+    },
+    {
+      "candidate_id": "arxiv--2611.34778",
+      "path": "docs/public/daily/2026-12-05/assets/arxiv--2611.34778/preview.png",
+      "bytes": 1105715
+    },
+    {
+      "candidate_id": "arxiv--2611.25460",
+      "path": "docs/public/daily/2026-12-05/assets/arxiv--2611.25460/preview.png",
+      "bytes": 1062160
+    },
+    {
+      "candidate_id": "arxiv--2612.05396",
+      "path": "docs/public/daily/2026-12-05/assets/arxiv--2612.05396/preview.png",
+      "bytes": 742188
+    },
+    {
+      "candidate_id": "arxiv--2612.04415",
+      "path": "docs/public/daily/2026-12-05/assets/arxiv--2612.04415/preview.png",
+      "bytes": 115067
+    },
+    {
+      "candidate_id": "arxiv--2612.05971",
+      "path": "docs/public/daily/2026-12-05/assets/arxiv--2612.05971/preview.png",
+      "bytes": 114372
+    },
+    {
+      "candidate_id": "arxiv--2612.05833",
+      "path": "docs/public/daily/2026-12-05/assets/arxiv--2612.05833/preview.png",
+      "bytes": 288432
+    },
+    {
+      "candidate_id": "arxiv--2612.06153",
+      "path": "docs/public/daily/2026-12-05/assets/arxiv--2612.06153/preview.png",
+      "bytes": 406716
+    },
+    {
+      "candidate_id": "arxiv--2612.05098",
+      "path": "docs/public/daily/2026-12-05/assets/arxiv--2612.05098/preview.png",
+      "bytes": 747841
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-44359dbe450cfb0fcc4b82783ea52985",
+      "path": "docs/public/daily/2026-12-05/assets/url--aiera.com.cn-44359dbe450cfb0fcc4b82783ea52985/preview.png",
+      "bytes": 129949
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fhuggingface.co%2Fblog%2Fqwen4",
+      "path": "docs/public/daily/2026-12-05/assets/url--https_3a_2f_2fhuggingface.co_2fblog_2fqwen4/preview.png",
+      "bytes": 1905633
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-174cccd632e2791a09d292cba4278b71",
+      "path": "docs/public/daily/2026-12-05/assets/url--aiera.com.cn-174cccd632e2791a09d292cba4278b71/preview.png",
+      "bytes": 809930
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F514888.html",
+      "path": "docs/public/daily/2026-12-05/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f514888.html/preview.png",
+      "bytes": 355772
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F514914.html",
+      "path": "docs/public/daily/2026-12-05/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f514914.html/preview.png",
+      "bytes": 434822
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-12-05T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 10,
+    "news_count": 7,
+    "policy_count": 3,
+    "selected_total": 20,
+    "news_policy_total": 10,
+    "paper_capacity": 10,
+    "policy_capacity": 3,
+    "news_final_capacity": 7,
+    "news_fallback_used": 2
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
