@@ -1,0 +1,166 @@
+{
+  "schema_version": 3,
+  "quota_contract": "three-track-v3",
+  "quota_revision": "policy3",
+  "cycle_id": "daily-2026-12-06",
+  "display_date": "2026-12-06",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": []
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--aiera.com.cn-b9861a508f592c848c021872c68d0dd2",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-06/news/01-dd6eac69ac9b32a6.md",
+          "bytes": 8687,
+          "preview_image": "/daily/2026-12-06/assets/url--aiera.com.cn-b9861a508f592c848c021872c68d0dd2/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F515507.html",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-06/news/02-b70215334d82c619.md",
+          "bytes": 7973,
+          "preview_image": "/daily/2026-12-06/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f515507.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F515539.html",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-06/news/03-ed22fba50efaafe5.md",
+          "bytes": 8166,
+          "preview_image": "/daily/2026-12-06/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f515539.html/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-ae6cb6920556c3f5b859b726161f4d69",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-06/news/04-adf5515c4e8cd6ce.md",
+          "bytes": 7109,
+          "preview_image": "/daily/2026-12-06/assets/url--aiera.com.cn-ae6cb6920556c3f5b859b726161f4d69/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F515458.html",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-06/news/05-4b6dde28dad626de.md",
+          "bytes": 6068,
+          "preview_image": "/daily/2026-12-06/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f515458.html/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-b5a05dfa986dc2fcf750cf12cd289755",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-06/news/06-a59e8efd43786092.md",
+          "bytes": 7117,
+          "preview_image": "/daily/2026-12-06/assets/url--aiera.com.cn-b5a05dfa986dc2fcf750cf12cd289755/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F515122.html",
+          "category": "News",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-06/news/07-b8578a6e2b598ea5.md",
+          "bytes": 7456,
+          "preview_image": "/daily/2026-12-06/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f515122.html/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-4c6dba967a93395f0ec8ac77cbd72ed3",
+          "category": "News",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-06/news/08-e49b64e9b387e63a.md",
+          "bytes": 7057,
+          "preview_image": "/daily/2026-12-06/assets/url--aiera.com.cn-4c6dba967a93395f0ec8ac77cbd72ed3/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-fefc912ec26411ce99b0ce05c064ddcd",
+          "category": "News",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-06/news/09-c8bc814db6a359d7.md",
+          "bytes": 7643,
+          "preview_image": "/daily/2026-12-06/assets/url--aiera.com.cn-fefc912ec26411ce99b0ce05c064ddcd/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-12-05",
+          "category": "News",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-06/news/10-36bf461d76410df3.md",
+          "bytes": 4894,
+          "preview_image": null
+        }
+      ]
+    },
+    "Policy": {
+      "candidates": []
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "url--aiera.com.cn-b9861a508f592c848c021872c68d0dd2",
+      "path": "docs/public/daily/2026-12-06/assets/url--aiera.com.cn-b9861a508f592c848c021872c68d0dd2/preview.png",
+      "bytes": 842836
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F515507.html",
+      "path": "docs/public/daily/2026-12-06/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f515507.html/preview.png",
+      "bytes": 152579
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F515539.html",
+      "path": "docs/public/daily/2026-12-06/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f515539.html/preview.png",
+      "bytes": 280388
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-ae6cb6920556c3f5b859b726161f4d69",
+      "path": "docs/public/daily/2026-12-06/assets/url--aiera.com.cn-ae6cb6920556c3f5b859b726161f4d69/preview.png",
+      "bytes": 617563
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F515458.html",
+      "path": "docs/public/daily/2026-12-06/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f515458.html/preview.png",
+      "bytes": 175790
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-b5a05dfa986dc2fcf750cf12cd289755",
+      "path": "docs/public/daily/2026-12-06/assets/url--aiera.com.cn-b5a05dfa986dc2fcf750cf12cd289755/preview.png",
+      "bytes": 804398
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F515122.html",
+      "path": "docs/public/daily/2026-12-06/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f515122.html/preview.png",
+      "bytes": 873613
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-4c6dba967a93395f0ec8ac77cbd72ed3",
+      "path": "docs/public/daily/2026-12-06/assets/url--aiera.com.cn-4c6dba967a93395f0ec8ac77cbd72ed3/preview.png",
+      "bytes": 288707
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-fefc912ec26411ce99b0ce05c064ddcd",
+      "path": "docs/public/daily/2026-12-06/assets/url--aiera.com.cn-fefc912ec26411ce99b0ce05c064ddcd/preview.png",
+      "bytes": 726421
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-12-06T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 0,
+    "news_count": 10,
+    "policy_count": 0,
+    "selected_total": 10,
+    "news_policy_total": 10,
+    "paper_capacity": 10,
+    "policy_capacity": 3,
+    "news_final_capacity": 10,
+    "news_fallback_used": 5
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
