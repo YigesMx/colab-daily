@@ -1,0 +1,288 @@
+{
+  "schema_version": 3,
+  "quota_contract": "three-track-v3",
+  "quota_revision": "policy3",
+  "cycle_id": "daily-2026-12-08",
+  "display_date": "2026-12-08",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": [
+        {
+          "candidate_id": "arxiv--2611.39249",
+          "category": "Paper",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-08/paper/01-9d84620236a033d2.md",
+          "bytes": 11956,
+          "preview_image": "/daily/2026-12-08/assets/arxiv--2611.39249/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.06431",
+          "category": "Paper",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-08/paper/02-d92080f7cdc5f8eb.md",
+          "bytes": 12853,
+          "preview_image": "/daily/2026-12-08/assets/arxiv--2612.06431/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.06391",
+          "category": "Paper",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-08/paper/03-fe63e7ada2d630e1.md",
+          "bytes": 11297,
+          "preview_image": "/daily/2026-12-08/assets/arxiv--2612.06391/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.07098",
+          "category": "Paper",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-08/paper/04-d02e7942d32af394.md",
+          "bytes": 13570,
+          "preview_image": "/daily/2026-12-08/assets/arxiv--2612.07098/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.06459",
+          "category": "Paper",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-08/paper/05-e8355766846882c6.md",
+          "bytes": 12293,
+          "preview_image": "/daily/2026-12-08/assets/arxiv--2612.06459/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.06735",
+          "category": "Paper",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-08/paper/06-8931f005bac9b0a7.md",
+          "bytes": 13241,
+          "preview_image": "/daily/2026-12-08/assets/arxiv--2612.06735/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2611.40739",
+          "category": "Paper",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-08/paper/07-787e9fe295a6f4ef.md",
+          "bytes": 15062,
+          "preview_image": "/daily/2026-12-08/assets/arxiv--2611.40739/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.01730",
+          "category": "Paper",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-08/paper/08-143974bd2ecee91a.md",
+          "bytes": 16183,
+          "preview_image": "/daily/2026-12-08/assets/arxiv--2612.01730/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.07087",
+          "category": "Paper",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-08/paper/09-5487a9c75b05d1b3.md",
+          "bytes": 12676,
+          "preview_image": "/daily/2026-12-08/assets/arxiv--2612.07087/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.06840",
+          "category": "Paper",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-08/paper/10-1cb5db7d8dee404c.md",
+          "bytes": 12222,
+          "preview_image": "/daily/2026-12-08/assets/arxiv--2612.06840/preview.png"
+        }
+      ]
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--aiera.com.cn-1b0ef65c902b37fe5b9606746b07552b",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-08/news/01-d81f812f4e67d1c2.md",
+          "bytes": 6176,
+          "preview_image": "/daily/2026-12-08/assets/url--aiera.com.cn-1b0ef65c902b37fe5b9606746b07552b/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-358a1ffcba94362efb8cc6a0e9af0c09",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-08/news/02-40a163d9023c0ce6.md",
+          "bytes": 6804,
+          "preview_image": "/daily/2026-12-08/assets/url--aiera.com.cn-358a1ffcba94362efb8cc6a0e9af0c09/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fabout.fb.com%2Fnews%2F2026%2F12%2Fmeet-muse-your-personal-ai-agent-now-in-the-eu%2F",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-08/news/03-f4558c85c9759a8c.md",
+          "bytes": 5366,
+          "preview_image": "/daily/2026-12-08/assets/url--https_3a_2f_2fabout.fb.com_2fnews_2f2026_2f12_2fmeet-muse-your-personal-ai-agent-now-in-the-eu_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F515753.html",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-08/news/04-64eb9f2b49033652.md",
+          "bytes": 5767,
+          "preview_image": "/daily/2026-12-08/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f515753.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fhuggingface.co%2Fblog%2Fharness-adapters-for-all",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-08/news/05-1521af520568a487.md",
+          "bytes": 6039,
+          "preview_image": "/daily/2026-12-08/assets/url--https_3a_2f_2fhuggingface.co_2fblog_2fharness-adapters-for-all/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F515687.html",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-08/news/06-e346f57553f9ad80.md",
+          "bytes": 5792,
+          "preview_image": "/daily/2026-12-08/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f515687.html/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-e11d0aacca6acab30cb67191f9113360",
+          "category": "News",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-08/news/07-442236a8ca847002.md",
+          "bytes": 6581,
+          "preview_image": "/daily/2026-12-08/assets/url--aiera.com.cn-e11d0aacca6acab30cb67191f9113360/preview.png"
+        }
+      ]
+    },
+    "Policy": {
+      "candidates": [
+        {
+          "candidate_id": "url--www.federalregister.gov-61cd7dd4a61f6eec535ec2af2ccfc956",
+          "category": "Policy",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-08/policy/01-c2ad065dba43b657.md",
+          "bytes": 12719,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-07%2F%23story-0006",
+          "category": "Policy",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-08/policy/02-627d4966a50aba50.md",
+          "bytes": 11681,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-07%2F%23story-0012",
+          "category": "Policy",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-08/policy/03-29e13a87dfa1a702.md",
+          "bytes": 9965,
+          "preview_image": null
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "arxiv--2611.39249",
+      "path": "docs/public/daily/2026-12-08/assets/arxiv--2611.39249/preview.png",
+      "bytes": 1216840
+    },
+    {
+      "candidate_id": "arxiv--2612.06431",
+      "path": "docs/public/daily/2026-12-08/assets/arxiv--2612.06431/preview.png",
+      "bytes": 783000
+    },
+    {
+      "candidate_id": "arxiv--2612.06391",
+      "path": "docs/public/daily/2026-12-08/assets/arxiv--2612.06391/preview.png",
+      "bytes": 520341
+    },
+    {
+      "candidate_id": "arxiv--2612.07098",
+      "path": "docs/public/daily/2026-12-08/assets/arxiv--2612.07098/preview.png",
+      "bytes": 360074
+    },
+    {
+      "candidate_id": "arxiv--2612.06459",
+      "path": "docs/public/daily/2026-12-08/assets/arxiv--2612.06459/preview.png",
+      "bytes": 164400
+    },
+    {
+      "candidate_id": "arxiv--2612.06735",
+      "path": "docs/public/daily/2026-12-08/assets/arxiv--2612.06735/preview.png",
+      "bytes": 126031
+    },
+    {
+      "candidate_id": "arxiv--2611.40739",
+      "path": "docs/public/daily/2026-12-08/assets/arxiv--2611.40739/preview.png",
+      "bytes": 2766158
+    },
+    {
+      "candidate_id": "arxiv--2612.01730",
+      "path": "docs/public/daily/2026-12-08/assets/arxiv--2612.01730/preview.png",
+      "bytes": 1212171
+    },
+    {
+      "candidate_id": "arxiv--2612.07087",
+      "path": "docs/public/daily/2026-12-08/assets/arxiv--2612.07087/preview.png",
+      "bytes": 1286610
+    },
+    {
+      "candidate_id": "arxiv--2612.06840",
+      "path": "docs/public/daily/2026-12-08/assets/arxiv--2612.06840/preview.png",
+      "bytes": 635545
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-1b0ef65c902b37fe5b9606746b07552b",
+      "path": "docs/public/daily/2026-12-08/assets/url--aiera.com.cn-1b0ef65c902b37fe5b9606746b07552b/preview.png",
+      "bytes": 312818
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-358a1ffcba94362efb8cc6a0e9af0c09",
+      "path": "docs/public/daily/2026-12-08/assets/url--aiera.com.cn-358a1ffcba94362efb8cc6a0e9af0c09/preview.png",
+      "bytes": 176837
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fabout.fb.com%2Fnews%2F2026%2F12%2Fmeet-muse-your-personal-ai-agent-now-in-the-eu%2F",
+      "path": "docs/public/daily/2026-12-08/assets/url--https_3a_2f_2fabout.fb.com_2fnews_2f2026_2f12_2fmeet-muse-your-personal-ai-agent-now-in-the-eu_2f/preview.png",
+      "bytes": 1736061
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F515753.html",
+      "path": "docs/public/daily/2026-12-08/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f515753.html/preview.png",
+      "bytes": 142415
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fhuggingface.co%2Fblog%2Fharness-adapters-for-all",
+      "path": "docs/public/daily/2026-12-08/assets/url--https_3a_2f_2fhuggingface.co_2fblog_2fharness-adapters-for-all/preview.png",
+      "bytes": 153035
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F515687.html",
+      "path": "docs/public/daily/2026-12-08/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f515687.html/preview.png",
+      "bytes": 369253
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-e11d0aacca6acab30cb67191f9113360",
+      "path": "docs/public/daily/2026-12-08/assets/url--aiera.com.cn-e11d0aacca6acab30cb67191f9113360/preview.png",
+      "bytes": 323887
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-12-08T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 10,
+    "news_count": 7,
+    "policy_count": 3,
+    "selected_total": 20,
+    "news_policy_total": 10,
+    "paper_capacity": 10,
+    "policy_capacity": 3,
+    "news_final_capacity": 7,
+    "news_fallback_used": 2
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
