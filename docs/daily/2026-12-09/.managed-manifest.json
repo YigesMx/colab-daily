@@ -1,0 +1,298 @@
+{
+  "schema_version": 3,
+  "quota_contract": "three-track-v3",
+  "quota_revision": "policy3",
+  "cycle_id": "daily-2026-12-09",
+  "display_date": "2026-12-09",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": [
+        {
+          "candidate_id": "arxiv--2612.10741",
+          "category": "Paper",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-09/paper/01-9b428bffee7e5818.md",
+          "bytes": 10946,
+          "preview_image": "/daily/2026-12-09/assets/arxiv--2612.10741/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.09684",
+          "category": "Paper",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-09/paper/02-5339dbdd6bc18f61.md",
+          "bytes": 9263,
+          "preview_image": "/daily/2026-12-09/assets/arxiv--2612.09684/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.08422",
+          "category": "Paper",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-09/paper/03-813ef0980c65c67f.md",
+          "bytes": 10523,
+          "preview_image": "/daily/2026-12-09/assets/arxiv--2612.08422/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.02290",
+          "category": "Paper",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-09/paper/04-aaf7411c8c4cff8a.md",
+          "bytes": 10793,
+          "preview_image": "/daily/2026-12-09/assets/arxiv--2612.02290/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.08215",
+          "category": "Paper",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-09/paper/05-c927d01ea1a85258.md",
+          "bytes": 8947,
+          "preview_image": "/daily/2026-12-09/assets/arxiv--2612.08215/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.08606",
+          "category": "Paper",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-09/paper/06-b7de92025ffb5f9c.md",
+          "bytes": 8722,
+          "preview_image": "/daily/2026-12-09/assets/arxiv--2612.08606/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.08689",
+          "category": "Paper",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-09/paper/07-78e0db10b49ab9f7.md",
+          "bytes": 9253,
+          "preview_image": "/daily/2026-12-09/assets/arxiv--2612.08689/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.08129",
+          "category": "Paper",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-09/paper/08-7bafdd74c4e32f1c.md",
+          "bytes": 9159,
+          "preview_image": "/daily/2026-12-09/assets/arxiv--2612.08129/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.08389",
+          "category": "Paper",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-09/paper/09-7d25858377bf82a1.md",
+          "bytes": 10907,
+          "preview_image": "/daily/2026-12-09/assets/arxiv--2612.08389/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.10228",
+          "category": "Paper",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-09/paper/10-7840245f05b59466.md",
+          "bytes": 10534,
+          "preview_image": "/daily/2026-12-09/assets/arxiv--2612.10228/preview.png"
+        }
+      ]
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Fgeneralistai.com%2Fblog%2Fgen-1.6",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-09/news/01-0ad2b92a2cf5e298.md",
+          "bytes": 4379,
+          "preview_image": "/daily/2026-12-09/assets/url--https_3a_2f_2fgeneralistai.com_2fblog_2fgen-1.6/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fblogs.nvidia.com%2Fblog%2Fneurips-open-models-research%2F",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-09/news/02-49a2d96690973044.md",
+          "bytes": 5884,
+          "preview_image": "/daily/2026-12-09/assets/url--https_3a_2f_2fblogs.nvidia.com_2fblog_2fneurips-open-models-research_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F515883.html",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-09/news/03-7268bbd6f67777b9.md",
+          "bytes": 6689,
+          "preview_image": "/daily/2026-12-09/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f515883.html/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-d21df5d3237df4cc3ca96aa3f11b118f",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-09/news/04-ae86f08dddd4302b.md",
+          "bytes": 6601,
+          "preview_image": "/daily/2026-12-09/assets/url--aiera.com.cn-d21df5d3237df4cc3ca96aa3f11b118f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-12-08-8",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-09/news/05-a1ce7ff93326eadb.md",
+          "bytes": 5398,
+          "preview_image": "/daily/2026-12-09/assets/url--https_3a_2f_2fwww.jiqizhixin.com_2farticles_2f2026-12-08-8/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-2d53fd6681553d90803afba404b42369",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-09/news/06-2bd726a7195a8f8c.md",
+          "bytes": 6456,
+          "preview_image": "/daily/2026-12-09/assets/url--aiera.com.cn-2d53fd6681553d90803afba404b42369/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.technologyreview.com%2F2026%2F12%2F07%2F1151431%2Fais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away%2F",
+          "category": "News",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-09/news/07-30ca8b353275adc9.md",
+          "bytes": 6962,
+          "preview_image": "/daily/2026-12-09/assets/url--https_3a_2f_2fwww.technologyreview.com_2f2026_2f12_2f07_2f1151431_2fais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away_2f/preview.png"
+        }
+      ]
+    },
+    "Policy": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Fdigital-strategy.ec.europa.eu%2Fen%2Fnews%2Fcommission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+          "category": "Policy",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-09/policy/01-db3a3d7bde621d28.md",
+          "bytes": 10920,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-08%2F%23story-0003",
+          "category": "Policy",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-09/policy/02-070eec783591b0da.md",
+          "bytes": 11268,
+          "preview_image": "/daily/2026-12-09/assets/url--https_3a_2f_2faipolicydaily.org_2farchive_2fdaily_2f2026-12-08_2f_23story-0003/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-08%2F%23story-0002",
+          "category": "Policy",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-09/policy/03-9e9cd27aa041d751.md",
+          "bytes": 11677,
+          "preview_image": "/daily/2026-12-09/assets/url--https_3a_2f_2faipolicydaily.org_2farchive_2fdaily_2f2026-12-08_2f_23story-0002/preview.png"
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "arxiv--2612.10741",
+      "path": "docs/public/daily/2026-12-09/assets/arxiv--2612.10741/preview.png",
+      "bytes": 1758369
+    },
+    {
+      "candidate_id": "arxiv--2612.09684",
+      "path": "docs/public/daily/2026-12-09/assets/arxiv--2612.09684/preview.png",
+      "bytes": 1456163
+    },
+    {
+      "candidate_id": "arxiv--2612.08422",
+      "path": "docs/public/daily/2026-12-09/assets/arxiv--2612.08422/preview.png",
+      "bytes": 377703
+    },
+    {
+      "candidate_id": "arxiv--2612.02290",
+      "path": "docs/public/daily/2026-12-09/assets/arxiv--2612.02290/preview.png",
+      "bytes": 316762
+    },
+    {
+      "candidate_id": "arxiv--2612.08215",
+      "path": "docs/public/daily/2026-12-09/assets/arxiv--2612.08215/preview.png",
+      "bytes": 1139226
+    },
+    {
+      "candidate_id": "arxiv--2612.08606",
+      "path": "docs/public/daily/2026-12-09/assets/arxiv--2612.08606/preview.png",
+      "bytes": 4043904
+    },
+    {
+      "candidate_id": "arxiv--2612.08689",
+      "path": "docs/public/daily/2026-12-09/assets/arxiv--2612.08689/preview.png",
+      "bytes": 315713
+    },
+    {
+      "candidate_id": "arxiv--2612.08129",
+      "path": "docs/public/daily/2026-12-09/assets/arxiv--2612.08129/preview.png",
+      "bytes": 100661
+    },
+    {
+      "candidate_id": "arxiv--2612.08389",
+      "path": "docs/public/daily/2026-12-09/assets/arxiv--2612.08389/preview.png",
+      "bytes": 524633
+    },
+    {
+      "candidate_id": "arxiv--2612.10228",
+      "path": "docs/public/daily/2026-12-09/assets/arxiv--2612.10228/preview.png",
+      "bytes": 149697
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fgeneralistai.com%2Fblog%2Fgen-1.6",
+      "path": "docs/public/daily/2026-12-09/assets/url--https_3a_2f_2fgeneralistai.com_2fblog_2fgen-1.6/preview.png",
+      "bytes": 1435202
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fblogs.nvidia.com%2Fblog%2Fneurips-open-models-research%2F",
+      "path": "docs/public/daily/2026-12-09/assets/url--https_3a_2f_2fblogs.nvidia.com_2fblog_2fneurips-open-models-research_2f/preview.png",
+      "bytes": 2409213
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F515883.html",
+      "path": "docs/public/daily/2026-12-09/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f515883.html/preview.png",
+      "bytes": 174314
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-d21df5d3237df4cc3ca96aa3f11b118f",
+      "path": "docs/public/daily/2026-12-09/assets/url--aiera.com.cn-d21df5d3237df4cc3ca96aa3f11b118f/preview.png",
+      "bytes": 39527
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-12-08-8",
+      "path": "docs/public/daily/2026-12-09/assets/url--https_3a_2f_2fwww.jiqizhixin.com_2farticles_2f2026-12-08-8/preview.png",
+      "bytes": 169302
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-2d53fd6681553d90803afba404b42369",
+      "path": "docs/public/daily/2026-12-09/assets/url--aiera.com.cn-2d53fd6681553d90803afba404b42369/preview.png",
+      "bytes": 1188892
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.technologyreview.com%2F2026%2F12%2F07%2F1151431%2Fais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away%2F",
+      "path": "docs/public/daily/2026-12-09/assets/url--https_3a_2f_2fwww.technologyreview.com_2f2026_2f12_2f07_2f1151431_2fais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away_2f/preview.png",
+      "bytes": 1453651
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-08%2F%23story-0003",
+      "path": "docs/public/daily/2026-12-09/assets/url--https_3a_2f_2faipolicydaily.org_2farchive_2fdaily_2f2026-12-08_2f_23story-0003/preview.png",
+      "bytes": 12790405
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-08%2F%23story-0002",
+      "path": "docs/public/daily/2026-12-09/assets/url--https_3a_2f_2faipolicydaily.org_2farchive_2fdaily_2f2026-12-08_2f_23story-0002/preview.png",
+      "bytes": 231162
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-12-09T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 10,
+    "news_count": 7,
+    "policy_count": 3,
+    "selected_total": 20,
+    "news_policy_total": 10,
+    "paper_capacity": 10,
+    "policy_capacity": 3,
+    "news_final_capacity": 7,
+    "news_fallback_used": 2
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
