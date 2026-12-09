@@ -1,0 +1,293 @@
+{
+  "schema_version": 3,
+  "quota_contract": "three-track-v3",
+  "quota_revision": "policy3",
+  "cycle_id": "daily-2026-12-10",
+  "display_date": "2026-12-10",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": [
+        {
+          "candidate_id": "arxiv--2612.01887",
+          "category": "Paper",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-10/paper/01-22e5876765ea930f.md",
+          "bytes": 11730,
+          "preview_image": "/daily/2026-12-10/assets/arxiv--2612.01887/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.11741",
+          "category": "Paper",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-10/paper/02-752095d768f1eae6.md",
+          "bytes": 16813,
+          "preview_image": "/daily/2026-12-10/assets/arxiv--2612.11741/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.12040",
+          "category": "Paper",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-10/paper/03-81983ec091d958e7.md",
+          "bytes": 13455,
+          "preview_image": "/daily/2026-12-10/assets/arxiv--2612.12040/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.12146",
+          "category": "Paper",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-10/paper/04-d9e4877742b12999.md",
+          "bytes": 11908,
+          "preview_image": "/daily/2026-12-10/assets/arxiv--2612.12146/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.09718",
+          "category": "Paper",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-10/paper/05-cb97cc5ac9180259.md",
+          "bytes": 12631,
+          "preview_image": "/daily/2026-12-10/assets/arxiv--2612.09718/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.13002",
+          "category": "Paper",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-10/paper/06-7ab87b12b51875f4.md",
+          "bytes": 10271,
+          "preview_image": "/daily/2026-12-10/assets/arxiv--2612.13002/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.07966",
+          "category": "Paper",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-10/paper/07-6c7c13a6f42fcb75.md",
+          "bytes": 10977,
+          "preview_image": "/daily/2026-12-10/assets/arxiv--2612.07966/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.11841",
+          "category": "Paper",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-10/paper/08-b73e0dd00989162e.md",
+          "bytes": 12960,
+          "preview_image": "/daily/2026-12-10/assets/arxiv--2612.11841/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.13532",
+          "category": "Paper",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-10/paper/09-eede6d83ac803a9a.md",
+          "bytes": 13087,
+          "preview_image": "/daily/2026-12-10/assets/arxiv--2612.13532/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.13193",
+          "category": "Paper",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-10/paper/10-1ce3c442288363f9.md",
+          "bytes": 13407,
+          "preview_image": "/daily/2026-12-10/assets/arxiv--2612.13193/preview.png"
+        }
+      ]
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fmodels-and-research%2Fgemini-models%2Fnano-banana-3%2F",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-10/news/01-a6670f515b0a1d95.md",
+          "bytes": 5992,
+          "preview_image": "/daily/2026-12-10/assets/url--https_3a_2f_2fblog.google_2finnovation-and-ai_2fmodels-and-research_2fgemini-models_2fnano-banana-3_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-315e5c74997ea14fdb25c4938243e122",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-10/news/02-2a2ca75f551f2945.md",
+          "bytes": 7752,
+          "preview_image": "/daily/2026-12-10/assets/url--aiera.com.cn-315e5c74997ea14fdb25c4938243e122/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-0133b16bbb003de8c7bc4e737813ec7d",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-10/news/03-4ed39f33aa9f9d93.md",
+          "bytes": 6144,
+          "preview_image": "/daily/2026-12-10/assets/url--aiera.com.cn-0133b16bbb003de8c7bc4e737813ec7d/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-b219a7f94c502c9684b930c5d00c50ae",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-10/news/04-b31c8871fbf9d57a.md",
+          "bytes": 6349,
+          "preview_image": "/daily/2026-12-10/assets/url--aiera.com.cn-b219a7f94c502c9684b930c5d00c50ae/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-51ddab1a6c420159aac52eec32641da9",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-10/news/05-63828686e52a8ee1.md",
+          "bytes": 7981,
+          "preview_image": "/daily/2026-12-10/assets/url--aiera.com.cn-51ddab1a6c420159aac52eec32641da9/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Ftheaiinsider.tech%2F2026%2F12%2F09%2Fmicrosoft-calls-for-legal-limits-on-the-most-dangerous-ai-models%2F",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-10/news/06-221a1ea976913a2c.md",
+          "bytes": 7344,
+          "preview_image": "/daily/2026-12-10/assets/url--https_3a_2f_2ftheaiinsider.tech_2f2026_2f12_2f09_2fmicrosoft-calls-for-legal-limits-on-the-most-dangerous-ai-models_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fblog.google%2Fproducts-and-platforms%2Fproducts%2Fsearch%2Fnano-banana-3-search%2F",
+          "category": "News",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-10/news/07-4412ff3c7c0f5097.md",
+          "bytes": 5094,
+          "preview_image": "/daily/2026-12-10/assets/url--https_3a_2f_2fblog.google_2fproducts-and-platforms_2fproducts_2fsearch_2fnano-banana-3-search_2f/preview.png"
+        }
+      ]
+    },
+    "Policy": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-09%2F%23story-0021",
+          "category": "Policy",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-10/policy/01-3880a438cfa46964.md",
+          "bytes": 13535,
+          "preview_image": "/daily/2026-12-10/assets/url--https_3a_2f_2faipolicydaily.org_2farchive_2fdaily_2f2026-12-09_2f_23story-0021/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-09%2F%23story-0020",
+          "category": "Policy",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-10/policy/02-c55938dc0df3e030.md",
+          "bytes": 14276,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-09%2F%23story-0011",
+          "category": "Policy",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-10/policy/03-5809ac7e8a9891a7.md",
+          "bytes": 15718,
+          "preview_image": null
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "arxiv--2612.01887",
+      "path": "docs/public/daily/2026-12-10/assets/arxiv--2612.01887/preview.png",
+      "bytes": 139453
+    },
+    {
+      "candidate_id": "arxiv--2612.11741",
+      "path": "docs/public/daily/2026-12-10/assets/arxiv--2612.11741/preview.png",
+      "bytes": 886227
+    },
+    {
+      "candidate_id": "arxiv--2612.12040",
+      "path": "docs/public/daily/2026-12-10/assets/arxiv--2612.12040/preview.png",
+      "bytes": 68079
+    },
+    {
+      "candidate_id": "arxiv--2612.12146",
+      "path": "docs/public/daily/2026-12-10/assets/arxiv--2612.12146/preview.png",
+      "bytes": 353584
+    },
+    {
+      "candidate_id": "arxiv--2612.09718",
+      "path": "docs/public/daily/2026-12-10/assets/arxiv--2612.09718/preview.png",
+      "bytes": 1021777
+    },
+    {
+      "candidate_id": "arxiv--2612.13002",
+      "path": "docs/public/daily/2026-12-10/assets/arxiv--2612.13002/preview.png",
+      "bytes": 384118
+    },
+    {
+      "candidate_id": "arxiv--2612.07966",
+      "path": "docs/public/daily/2026-12-10/assets/arxiv--2612.07966/preview.png",
+      "bytes": 421290
+    },
+    {
+      "candidate_id": "arxiv--2612.11841",
+      "path": "docs/public/daily/2026-12-10/assets/arxiv--2612.11841/preview.png",
+      "bytes": 301715
+    },
+    {
+      "candidate_id": "arxiv--2612.13532",
+      "path": "docs/public/daily/2026-12-10/assets/arxiv--2612.13532/preview.png",
+      "bytes": 1013430
+    },
+    {
+      "candidate_id": "arxiv--2612.13193",
+      "path": "docs/public/daily/2026-12-10/assets/arxiv--2612.13193/preview.png",
+      "bytes": 1230447
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fmodels-and-research%2Fgemini-models%2Fnano-banana-3%2F",
+      "path": "docs/public/daily/2026-12-10/assets/url--https_3a_2f_2fblog.google_2finnovation-and-ai_2fmodels-and-research_2fgemini-models_2fnano-banana-3_2f/preview.png",
+      "bytes": 958263
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-315e5c74997ea14fdb25c4938243e122",
+      "path": "docs/public/daily/2026-12-10/assets/url--aiera.com.cn-315e5c74997ea14fdb25c4938243e122/preview.png",
+      "bytes": 701427
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-0133b16bbb003de8c7bc4e737813ec7d",
+      "path": "docs/public/daily/2026-12-10/assets/url--aiera.com.cn-0133b16bbb003de8c7bc4e737813ec7d/preview.png",
+      "bytes": 234842
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-b219a7f94c502c9684b930c5d00c50ae",
+      "path": "docs/public/daily/2026-12-10/assets/url--aiera.com.cn-b219a7f94c502c9684b930c5d00c50ae/preview.png",
+      "bytes": 687243
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-51ddab1a6c420159aac52eec32641da9",
+      "path": "docs/public/daily/2026-12-10/assets/url--aiera.com.cn-51ddab1a6c420159aac52eec32641da9/preview.png",
+      "bytes": 1177271
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Ftheaiinsider.tech%2F2026%2F12%2F09%2Fmicrosoft-calls-for-legal-limits-on-the-most-dangerous-ai-models%2F",
+      "path": "docs/public/daily/2026-12-10/assets/url--https_3a_2f_2ftheaiinsider.tech_2f2026_2f12_2f09_2fmicrosoft-calls-for-legal-limits-on-the-most-dangerous-ai-models_2f/preview.png",
+      "bytes": 231162
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fblog.google%2Fproducts-and-platforms%2Fproducts%2Fsearch%2Fnano-banana-3-search%2F",
+      "path": "docs/public/daily/2026-12-10/assets/url--https_3a_2f_2fblog.google_2fproducts-and-platforms_2fproducts_2fsearch_2fnano-banana-3-search_2f/preview.png",
+      "bytes": 1034865
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-09%2F%23story-0021",
+      "path": "docs/public/daily/2026-12-10/assets/url--https_3a_2f_2faipolicydaily.org_2farchive_2fdaily_2f2026-12-09_2f_23story-0021/preview.png",
+      "bytes": 174732
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-12-10T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 10,
+    "news_count": 7,
+    "policy_count": 3,
+    "selected_total": 20,
+    "news_policy_total": 10,
+    "paper_capacity": 10,
+    "policy_capacity": 3,
+    "news_final_capacity": 7,
+    "news_fallback_used": 2
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
