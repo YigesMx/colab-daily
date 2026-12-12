@@ -1,0 +1,119 @@
+{
+  "schema_version": 3,
+  "quota_contract": "three-track-v3",
+  "quota_revision": "policy3",
+  "cycle_id": "daily-2026-12-13",
+  "display_date": "2026-12-13",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": []
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--aiera.com.cn-79574b365080a3fdb57cc287d22a71ab",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-13/news/01-e993bf7b33fdb2c0.md",
+          "bytes": 10433,
+          "preview_image": "/daily/2026-12-13/assets/url--aiera.com.cn-79574b365080a3fdb57cc287d22a71ab/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-d8465b2d9be7daab8b0bd9dc438b46d9",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-13/news/02-0f05f4b7fe8957bd.md",
+          "bytes": 9081,
+          "preview_image": "/daily/2026-12-13/assets/url--aiera.com.cn-d8465b2d9be7daab8b0bd9dc438b46d9/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fopenai.com%2Findex%2Fintroducing-gpt-6-3-astra",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-13/news/03-888302fad01e2dd8.md",
+          "bytes": 8269,
+          "preview_image": "/daily/2026-12-13/assets/url--https_3a_2f_2fopenai.com_2findex_2fintroducing-gpt-6-3-astra/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-2499a1b04ebc66d213b873c287256443",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-13/news/04-1512b6c73720ebc2.md",
+          "bytes": 8472,
+          "preview_image": "/daily/2026-12-13/assets/url--aiera.com.cn-2499a1b04ebc66d213b873c287256443/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-f294646cbf933020679363c91d452b9a",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-13/news/05-bcacb34d1558aeb2.md",
+          "bytes": 8300,
+          "preview_image": "/daily/2026-12-13/assets/url--aiera.com.cn-f294646cbf933020679363c91d452b9a/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-f76e95e4e3345e9fcdc3c76148860b2c",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-13/news/06-0c83a978084e68c8.md",
+          "bytes": 8674,
+          "preview_image": "/daily/2026-12-13/assets/url--aiera.com.cn-f76e95e4e3345e9fcdc3c76148860b2c/preview.png"
+        }
+      ]
+    },
+    "Policy": {
+      "candidates": []
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "url--aiera.com.cn-79574b365080a3fdb57cc287d22a71ab",
+      "path": "docs/public/daily/2026-12-13/assets/url--aiera.com.cn-79574b365080a3fdb57cc287d22a71ab/preview.png",
+      "bytes": 72949
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-d8465b2d9be7daab8b0bd9dc438b46d9",
+      "path": "docs/public/daily/2026-12-13/assets/url--aiera.com.cn-d8465b2d9be7daab8b0bd9dc438b46d9/preview.png",
+      "bytes": 315678
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fopenai.com%2Findex%2Fintroducing-gpt-6-3-astra",
+      "path": "docs/public/daily/2026-12-13/assets/url--https_3a_2f_2fopenai.com_2findex_2fintroducing-gpt-6-3-astra/preview.png",
+      "bytes": 1740518
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-2499a1b04ebc66d213b873c287256443",
+      "path": "docs/public/daily/2026-12-13/assets/url--aiera.com.cn-2499a1b04ebc66d213b873c287256443/preview.png",
+      "bytes": 3798434
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-f294646cbf933020679363c91d452b9a",
+      "path": "docs/public/daily/2026-12-13/assets/url--aiera.com.cn-f294646cbf933020679363c91d452b9a/preview.png",
+      "bytes": 1454153
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-f76e95e4e3345e9fcdc3c76148860b2c",
+      "path": "docs/public/daily/2026-12-13/assets/url--aiera.com.cn-f76e95e4e3345e9fcdc3c76148860b2c/preview.png",
+      "bytes": 492252
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-12-13T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 0,
+    "news_count": 6,
+    "policy_count": 0,
+    "selected_total": 6,
+    "news_policy_total": 6,
+    "paper_capacity": 10,
+    "policy_capacity": 3,
+    "news_final_capacity": 10,
+    "news_fallback_used": 1
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
