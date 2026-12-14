@@ -1,0 +1,293 @@
+{
+  "schema_version": 3,
+  "quota_contract": "three-track-v3",
+  "quota_revision": "policy3",
+  "cycle_id": "daily-2026-12-15",
+  "display_date": "2026-12-15",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": [
+        {
+          "candidate_id": "arxiv--2612.17072",
+          "category": "Paper",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-15/paper/01-a0ad2834fa7ff597.md",
+          "bytes": 9691,
+          "preview_image": "/daily/2026-12-15/assets/arxiv--2612.17072/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.15199",
+          "category": "Paper",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-15/paper/02-ffc724dd3b5e4a39.md",
+          "bytes": 8282,
+          "preview_image": "/daily/2026-12-15/assets/arxiv--2612.15199/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.17766",
+          "category": "Paper",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-15/paper/03-807024af1f7b048d.md",
+          "bytes": 9385,
+          "preview_image": "/daily/2026-12-15/assets/arxiv--2612.17766/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.18505",
+          "category": "Paper",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-15/paper/04-773afd7b7a4c7caf.md",
+          "bytes": 9521,
+          "preview_image": "/daily/2026-12-15/assets/arxiv--2612.18505/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.17745",
+          "category": "Paper",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-15/paper/05-c40e60ca0be4b63f.md",
+          "bytes": 10055,
+          "preview_image": "/daily/2026-12-15/assets/arxiv--2612.17745/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.19032",
+          "category": "Paper",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-15/paper/06-f1509959b377503d.md",
+          "bytes": 9342,
+          "preview_image": "/daily/2026-12-15/assets/arxiv--2612.19032/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.19034",
+          "category": "Paper",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-15/paper/07-86ea9f65397b5b7a.md",
+          "bytes": 10145,
+          "preview_image": "/daily/2026-12-15/assets/arxiv--2612.19034/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.18396",
+          "category": "Paper",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-15/paper/08-2f37967f3baa29b6.md",
+          "bytes": 10613,
+          "preview_image": "/daily/2026-12-15/assets/arxiv--2612.18396/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.18627",
+          "category": "Paper",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-15/paper/09-61b8fd86a0ac6e29.md",
+          "bytes": 10401,
+          "preview_image": "/daily/2026-12-15/assets/arxiv--2612.18627/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.18403",
+          "category": "Paper",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-15/paper/10-98862ae42dcdb768.md",
+          "bytes": 11014,
+          "preview_image": "/daily/2026-12-15/assets/arxiv--2612.18403/preview.png"
+        }
+      ]
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--aiera.com.cn-de6f4aff70fdadf547f1b146927493b9",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-15/news/01-dd395c7e06b3ba7f.md",
+          "bytes": 6803,
+          "preview_image": "/daily/2026-12-15/assets/url--aiera.com.cn-de6f4aff70fdadf547f1b146927493b9/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-16082e24bd4b386a286a76c9e5619087",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-15/news/02-bb8a54c1cf470635.md",
+          "bytes": 4915,
+          "preview_image": "/daily/2026-12-15/assets/url--aiera.com.cn-16082e24bd4b386a286a76c9e5619087/preview.png"
+        },
+        {
+          "candidate_id": "url--theaiinsider.tech-5fea1327f4f2b0676ac8a0ebeb63999f",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-15/news/03-65427051e2e23903.md",
+          "bytes": 7586,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-8f86e8505f993754ec42e8b648c6a21f",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-15/news/04-2ff33ab320cf0b2e.md",
+          "bytes": 7364,
+          "preview_image": "/daily/2026-12-15/assets/url--aiera.com.cn-8f86e8505f993754ec42e8b648c6a21f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Ftheaiinsider.tech%2F2026%2F12%2F14%2Fopenai-reportedly-misses-most-november-revenue-targets-as-growth-slows%2F",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-15/news/05-c48270ce99101be4.md",
+          "bytes": 5854,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Ftheaiinsider.tech%2F2026%2F12%2F14%2Fanthropic-opens-claude-explore-page-for-sharing-artifacts-and-publishes-survey-of-nearly-500000-users%2F",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-15/news/06-e7653796ebe5fe36.md",
+          "bytes": 6829,
+          "preview_image": "/daily/2026-12-15/assets/url--https_3a_2f_2ftheaiinsider.tech_2f2026_2f12_2f14_2fanthropic-opens-claude-explore-page-for-sharing-artifacts-and-publishes-survey-of-nearly-500000-users_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Ftheaiinsider.tech%2F2026%2F12%2F14%2Fatom-dai-nippon-printing-partner-to-develop-humanoid-robots-in-japan%2F",
+          "category": "News",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-15/news/07-6d4f42e75aad160d.md",
+          "bytes": 7380,
+          "preview_image": "/daily/2026-12-15/assets/url--https_3a_2f_2ftheaiinsider.tech_2f2026_2f12_2f14_2fatom-dai-nippon-printing-partner-to-develop-humanoid-robots-in-japan_2f/preview.png"
+        }
+      ]
+    },
+    "Policy": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-14%2F%23story-0002",
+          "category": "Policy",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-15/policy/01-773dcf287b03daa1.md",
+          "bytes": 9468,
+          "preview_image": "/daily/2026-12-15/assets/url--https_3a_2f_2faipolicydaily.org_2farchive_2fdaily_2f2026-12-14_2f_23story-0002/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-14%2F%23story-0003",
+          "category": "Policy",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-15/policy/02-9cd1869fa8b66f30.md",
+          "bytes": 8863,
+          "preview_image": "/daily/2026-12-15/assets/url--https_3a_2f_2faipolicydaily.org_2farchive_2fdaily_2f2026-12-14_2f_23story-0003/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-14%2F%23story-0006",
+          "category": "Policy",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-15/policy/03-2f9978c0eecee4f6.md",
+          "bytes": 11422,
+          "preview_image": "/daily/2026-12-15/assets/url--https_3a_2f_2faipolicydaily.org_2farchive_2fdaily_2f2026-12-14_2f_23story-0006/preview.png"
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "arxiv--2612.17072",
+      "path": "docs/public/daily/2026-12-15/assets/arxiv--2612.17072/preview.png",
+      "bytes": 354580
+    },
+    {
+      "candidate_id": "arxiv--2612.15199",
+      "path": "docs/public/daily/2026-12-15/assets/arxiv--2612.15199/preview.png",
+      "bytes": 1023249
+    },
+    {
+      "candidate_id": "arxiv--2612.17766",
+      "path": "docs/public/daily/2026-12-15/assets/arxiv--2612.17766/preview.png",
+      "bytes": 19459
+    },
+    {
+      "candidate_id": "arxiv--2612.18505",
+      "path": "docs/public/daily/2026-12-15/assets/arxiv--2612.18505/preview.png",
+      "bytes": 1754553
+    },
+    {
+      "candidate_id": "arxiv--2612.17745",
+      "path": "docs/public/daily/2026-12-15/assets/arxiv--2612.17745/preview.png",
+      "bytes": 188970
+    },
+    {
+      "candidate_id": "arxiv--2612.19032",
+      "path": "docs/public/daily/2026-12-15/assets/arxiv--2612.19032/preview.png",
+      "bytes": 290584
+    },
+    {
+      "candidate_id": "arxiv--2612.19034",
+      "path": "docs/public/daily/2026-12-15/assets/arxiv--2612.19034/preview.png",
+      "bytes": 136329
+    },
+    {
+      "candidate_id": "arxiv--2612.18396",
+      "path": "docs/public/daily/2026-12-15/assets/arxiv--2612.18396/preview.png",
+      "bytes": 646086
+    },
+    {
+      "candidate_id": "arxiv--2612.18627",
+      "path": "docs/public/daily/2026-12-15/assets/arxiv--2612.18627/preview.png",
+      "bytes": 566539
+    },
+    {
+      "candidate_id": "arxiv--2612.18403",
+      "path": "docs/public/daily/2026-12-15/assets/arxiv--2612.18403/preview.png",
+      "bytes": 172119
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-de6f4aff70fdadf547f1b146927493b9",
+      "path": "docs/public/daily/2026-12-15/assets/url--aiera.com.cn-de6f4aff70fdadf547f1b146927493b9/preview.png",
+      "bytes": 1316139
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-16082e24bd4b386a286a76c9e5619087",
+      "path": "docs/public/daily/2026-12-15/assets/url--aiera.com.cn-16082e24bd4b386a286a76c9e5619087/preview.png",
+      "bytes": 341629
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-8f86e8505f993754ec42e8b648c6a21f",
+      "path": "docs/public/daily/2026-12-15/assets/url--aiera.com.cn-8f86e8505f993754ec42e8b648c6a21f/preview.png",
+      "bytes": 58447
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Ftheaiinsider.tech%2F2026%2F12%2F14%2Fanthropic-opens-claude-explore-page-for-sharing-artifacts-and-publishes-survey-of-nearly-500000-users%2F",
+      "path": "docs/public/daily/2026-12-15/assets/url--https_3a_2f_2ftheaiinsider.tech_2f2026_2f12_2f14_2fanthropic-opens-claude-explore-page-for-sharing-artifacts-and-publishes-survey-of-nearly-500000-users_2f/preview.png",
+      "bytes": 1789711
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Ftheaiinsider.tech%2F2026%2F12%2F14%2Fatom-dai-nippon-printing-partner-to-develop-humanoid-robots-in-japan%2F",
+      "path": "docs/public/daily/2026-12-15/assets/url--https_3a_2f_2ftheaiinsider.tech_2f2026_2f12_2f14_2fatom-dai-nippon-printing-partner-to-develop-humanoid-robots-in-japan_2f/preview.png",
+      "bytes": 1970008
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-14%2F%23story-0002",
+      "path": "docs/public/daily/2026-12-15/assets/url--https_3a_2f_2faipolicydaily.org_2farchive_2fdaily_2f2026-12-14_2f_23story-0002/preview.png",
+      "bytes": 1364424
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-14%2F%23story-0003",
+      "path": "docs/public/daily/2026-12-15/assets/url--https_3a_2f_2faipolicydaily.org_2farchive_2fdaily_2f2026-12-14_2f_23story-0003/preview.png",
+      "bytes": 849746
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-14%2F%23story-0006",
+      "path": "docs/public/daily/2026-12-15/assets/url--https_3a_2f_2faipolicydaily.org_2farchive_2fdaily_2f2026-12-14_2f_23story-0006/preview.png",
+      "bytes": 1218091
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-12-15T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 10,
+    "news_count": 7,
+    "policy_count": 3,
+    "selected_total": 20,
+    "news_policy_total": 10,
+    "paper_capacity": 10,
+    "policy_capacity": 3,
+    "news_final_capacity": 7,
+    "news_fallback_used": 2
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
