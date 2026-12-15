@@ -1,0 +1,288 @@
+{
+  "schema_version": 3,
+  "quota_contract": "three-track-v3",
+  "quota_revision": "policy3",
+  "cycle_id": "daily-2026-12-16",
+  "display_date": "2026-12-16",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": [
+        {
+          "candidate_id": "arxiv--2612.22941",
+          "category": "Paper",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-16/paper/01-d2720c7684512a30.md",
+          "bytes": 13025,
+          "preview_image": "/daily/2026-12-16/assets/arxiv--2612.22941/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.19892",
+          "category": "Paper",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-16/paper/02-eb5bd36a6731224a.md",
+          "bytes": 10064,
+          "preview_image": "/daily/2026-12-16/assets/arxiv--2612.19892/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.22650",
+          "category": "Paper",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-16/paper/03-484c7f5f6fbbe1f6.md",
+          "bytes": 10442,
+          "preview_image": "/daily/2026-12-16/assets/arxiv--2612.22650/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.19314",
+          "category": "Paper",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-16/paper/04-a0e8dbe5ee8168a5.md",
+          "bytes": 10353,
+          "preview_image": "/daily/2026-12-16/assets/arxiv--2612.19314/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.20742",
+          "category": "Paper",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-16/paper/05-4d53a5b020c69f54.md",
+          "bytes": 10414,
+          "preview_image": "/daily/2026-12-16/assets/arxiv--2612.20742/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.19475",
+          "category": "Paper",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-16/paper/06-3b2378ddacd1a3e3.md",
+          "bytes": 11381,
+          "preview_image": "/daily/2026-12-16/assets/arxiv--2612.19475/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.19296",
+          "category": "Paper",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-16/paper/07-bbeabbea03536781.md",
+          "bytes": 10047,
+          "preview_image": "/daily/2026-12-16/assets/arxiv--2612.19296/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.20225",
+          "category": "Paper",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-16/paper/08-43eaafeb72e274ef.md",
+          "bytes": 10174,
+          "preview_image": "/daily/2026-12-16/assets/arxiv--2612.20225/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.20732",
+          "category": "Paper",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-16/paper/09-5723c8973a61d751.md",
+          "bytes": 10874,
+          "preview_image": "/daily/2026-12-16/assets/arxiv--2612.20732/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.22942",
+          "category": "Paper",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-16/paper/10-e8dac7bdb5f0bd26.md",
+          "bytes": 11365,
+          "preview_image": "/daily/2026-12-16/assets/arxiv--2612.22942/preview.png"
+        }
+      ]
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.anthropic.com%2Fnews%2Fdisrupting-deceptive-recruitment-russia",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-16/news/01-d4a8b9fbe47bcb12.md",
+          "bytes": 8817,
+          "preview_image": "/daily/2026-12-16/assets/url--https_3a_2f_2fwww.anthropic.com_2fnews_2fdisrupting-deceptive-recruitment-russia/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-c5bbba6a02e9d71a0ad4b31fe9c34003",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-16/news/02-dd798d474fbec0ba.md",
+          "bytes": 9041,
+          "preview_image": "/daily/2026-12-16/assets/url--aiera.com.cn-c5bbba6a02e9d71a0ad4b31fe9c34003/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-5701b09a60f47890c237be71d4b1b3c0",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-16/news/03-3508a0f4c1b10ec1.md",
+          "bytes": 9361,
+          "preview_image": "/daily/2026-12-16/assets/url--aiera.com.cn-5701b09a60f47890c237be71d4b1b3c0/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fhuggingface.co%2Fblog%2FMultiverseComputingCAI%2Fash-on-a-real-robot-arm",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-16/news/04-4953b88cc77e20d3.md",
+          "bytes": 7139,
+          "preview_image": "/daily/2026-12-16/assets/url--https_3a_2f_2fhuggingface.co_2fblog_2fMultiverseComputingCAI_2fash-on-a-real-robot-arm/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-d2c2871ea7e11470b0549dd46d0088ab",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-16/news/05-eee877bfaa1bdc4e.md",
+          "bytes": 11272,
+          "preview_image": "/daily/2026-12-16/assets/url--aiera.com.cn-d2c2871ea7e11470b0549dd46d0088ab/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F517336.html",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-16/news/06-8ba3cadad2a968ac.md",
+          "bytes": 9572,
+          "preview_image": "/daily/2026-12-16/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f517336.html/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-01ff7ddc4c3db0c30c142f6481fcdaa9",
+          "category": "News",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-16/news/07-6c9878a58e8cdac2.md",
+          "bytes": 11305,
+          "preview_image": "/daily/2026-12-16/assets/url--aiera.com.cn-01ff7ddc4c3db0c30c142f6481fcdaa9/preview.png"
+        }
+      ]
+    },
+    "Policy": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-15%2F%23story-0001",
+          "category": "Policy",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-16/policy/01-c78f2c8a2e9b615a.md",
+          "bytes": 12074,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-15%2F%23story-0010",
+          "category": "Policy",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-16/policy/02-e8bf3e2088b9ded0.md",
+          "bytes": 13247,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-15%2F%23story-0003",
+          "category": "Policy",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-16/policy/03-e012a57bd2d153f0.md",
+          "bytes": 11785,
+          "preview_image": null
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "arxiv--2612.22941",
+      "path": "docs/public/daily/2026-12-16/assets/arxiv--2612.22941/preview.png",
+      "bytes": 430800
+    },
+    {
+      "candidate_id": "arxiv--2612.19892",
+      "path": "docs/public/daily/2026-12-16/assets/arxiv--2612.19892/preview.png",
+      "bytes": 167561
+    },
+    {
+      "candidate_id": "arxiv--2612.22650",
+      "path": "docs/public/daily/2026-12-16/assets/arxiv--2612.22650/preview.png",
+      "bytes": 434679
+    },
+    {
+      "candidate_id": "arxiv--2612.19314",
+      "path": "docs/public/daily/2026-12-16/assets/arxiv--2612.19314/preview.png",
+      "bytes": 166538
+    },
+    {
+      "candidate_id": "arxiv--2612.20742",
+      "path": "docs/public/daily/2026-12-16/assets/arxiv--2612.20742/preview.png",
+      "bytes": 39840
+    },
+    {
+      "candidate_id": "arxiv--2612.19475",
+      "path": "docs/public/daily/2026-12-16/assets/arxiv--2612.19475/preview.png",
+      "bytes": 403871
+    },
+    {
+      "candidate_id": "arxiv--2612.19296",
+      "path": "docs/public/daily/2026-12-16/assets/arxiv--2612.19296/preview.png",
+      "bytes": 197635
+    },
+    {
+      "candidate_id": "arxiv--2612.20225",
+      "path": "docs/public/daily/2026-12-16/assets/arxiv--2612.20225/preview.png",
+      "bytes": 143833
+    },
+    {
+      "candidate_id": "arxiv--2612.20732",
+      "path": "docs/public/daily/2026-12-16/assets/arxiv--2612.20732/preview.png",
+      "bytes": 2684938
+    },
+    {
+      "candidate_id": "arxiv--2612.22942",
+      "path": "docs/public/daily/2026-12-16/assets/arxiv--2612.22942/preview.png",
+      "bytes": 650896
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.anthropic.com%2Fnews%2Fdisrupting-deceptive-recruitment-russia",
+      "path": "docs/public/daily/2026-12-16/assets/url--https_3a_2f_2fwww.anthropic.com_2fnews_2fdisrupting-deceptive-recruitment-russia/preview.png",
+      "bytes": 2724729
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-c5bbba6a02e9d71a0ad4b31fe9c34003",
+      "path": "docs/public/daily/2026-12-16/assets/url--aiera.com.cn-c5bbba6a02e9d71a0ad4b31fe9c34003/preview.png",
+      "bytes": 329395
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-5701b09a60f47890c237be71d4b1b3c0",
+      "path": "docs/public/daily/2026-12-16/assets/url--aiera.com.cn-5701b09a60f47890c237be71d4b1b3c0/preview.png",
+      "bytes": 1532612
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fhuggingface.co%2Fblog%2FMultiverseComputingCAI%2Fash-on-a-real-robot-arm",
+      "path": "docs/public/daily/2026-12-16/assets/url--https_3a_2f_2fhuggingface.co_2fblog_2fMultiverseComputingCAI_2fash-on-a-real-robot-arm/preview.png",
+      "bytes": 227285
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-d2c2871ea7e11470b0549dd46d0088ab",
+      "path": "docs/public/daily/2026-12-16/assets/url--aiera.com.cn-d2c2871ea7e11470b0549dd46d0088ab/preview.png",
+      "bytes": 1081695
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F517336.html",
+      "path": "docs/public/daily/2026-12-16/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f517336.html/preview.png",
+      "bytes": 220661
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-01ff7ddc4c3db0c30c142f6481fcdaa9",
+      "path": "docs/public/daily/2026-12-16/assets/url--aiera.com.cn-01ff7ddc4c3db0c30c142f6481fcdaa9/preview.png",
+      "bytes": 298591
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-12-16T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 10,
+    "news_count": 7,
+    "policy_count": 3,
+    "selected_total": 20,
+    "news_policy_total": 10,
+    "paper_capacity": 10,
+    "policy_capacity": 3,
+    "news_final_capacity": 7,
+    "news_fallback_used": 2
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
