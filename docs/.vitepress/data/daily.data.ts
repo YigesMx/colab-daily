@@ -195,8 +195,13 @@ const legacyCategoryContracts: Record<ArticleCategory, { scoreScale: string; rat
 
 const v3CategoryContracts: Record<ArticleCategory, { scoreScale: string; ratingTrack: string }> = {
   Paper: { scoreScale: 'paper-v2', ratingTrack: 'paper' },
-  News: { scoreScale: 'news-v3', ratingTrack: 'news' },
+  News: { scoreScale: 'news-v4', ratingTrack: 'news' },
   Policy: { scoreScale: 'policy-v3', ratingTrack: 'policy' }
+}
+
+// Released v3 News pages retain their original scoring domain; never rewrite history.
+function matchesScoreScale(actual: unknown, expected: string): boolean {
+  return actual === expected || (expected === 'news-v4' && actual === 'news-v3')
 }
 
 const groupedFields = ['groupRank', 'groupScore', 'scoreScale', 'ratingTrack'] as const
@@ -826,7 +831,7 @@ function parseManagedGrouped(
         throw new Error(`${candidatePath}: category must match its ${category} group`)
       }
       const contract = categoryContracts[category]
-      if (!scoreless && (scoreScale !== contract.scoreScale || ratingTrack !== contract.ratingTrack)) {
+      if (!scoreless && (!matchesScoreScale(scoreScale, contract.scoreScale) || ratingTrack !== contract.ratingTrack)) {
         throw new Error(
           `${candidatePath}: schema v${schemaVersion} ${category} must use score_scale ${contract.scoreScale} and rating_track ${contract.ratingTrack}`
         )
@@ -1425,7 +1430,7 @@ function parseArticle(url: string, rawFrontmatter: unknown, source: unknown): Lo
       throw new Error(`${url}: grouped schema front matter must declare previewImage as a path or null`)
     }
     const scoreless = !hasField(frontmatter, 'groupScore') && !hasField(frontmatter, 'scoreScale') && !hasField(frontmatter, 'ratingTrack')
-    if (!scoreless && frontmatter.scoreScale !== categoryContract.scoreScale) {
+    if (!scoreless && !matchesScoreScale(frontmatter.scoreScale, categoryContract.scoreScale)) {
       throw new Error(
         `${url}: schema v${schemaVersion} ${category} articles must use scoreScale: ${categoryContract.scoreScale}`
       )

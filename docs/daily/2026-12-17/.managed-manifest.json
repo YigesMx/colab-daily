@@ -1,0 +1,273 @@
+{
+  "schema_version": 3,
+  "quota_contract": "three-track-v3",
+  "quota_revision": "policy3",
+  "cycle_id": "daily-2026-12-17",
+  "display_date": "2026-12-17",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": [
+        {
+          "candidate_id": "arxiv--2612.13532",
+          "category": "Paper",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-17/paper/01-eede6d83ac803a9a.md",
+          "bytes": 13997,
+          "preview_image": "/daily/2026-12-17/assets/arxiv--2612.13532/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.23913",
+          "category": "Paper",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-17/paper/02-dc7da455de2eef62.md",
+          "bytes": 12059,
+          "preview_image": "/daily/2026-12-17/assets/arxiv--2612.23913/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.24579",
+          "category": "Paper",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-17/paper/03-20bd2954ec02cb8c.md",
+          "bytes": 12904,
+          "preview_image": "/daily/2026-12-17/assets/arxiv--2612.24579/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.24176",
+          "category": "Paper",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-17/paper/04-d83dd26c3b5adacc.md",
+          "bytes": 13431,
+          "preview_image": "/daily/2026-12-17/assets/arxiv--2612.24176/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.24777",
+          "category": "Paper",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-17/paper/05-8605201dec59a77f.md",
+          "bytes": 11330,
+          "preview_image": "/daily/2026-12-17/assets/arxiv--2612.24777/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.24998",
+          "category": "Paper",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-17/paper/06-ff1dfbcd6bc1c176.md",
+          "bytes": 12715,
+          "preview_image": "/daily/2026-12-17/assets/arxiv--2612.24998/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.21000",
+          "category": "Paper",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-17/paper/07-cc0e09793f0d68a4.md",
+          "bytes": 14751,
+          "preview_image": "/daily/2026-12-17/assets/arxiv--2612.21000/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.23433",
+          "category": "Paper",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-17/paper/08-c865d15b9a66f243.md",
+          "bytes": 12253,
+          "preview_image": "/daily/2026-12-17/assets/arxiv--2612.23433/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.23888",
+          "category": "Paper",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-17/paper/09-892db52e151f709c.md",
+          "bytes": 14328,
+          "preview_image": "/daily/2026-12-17/assets/arxiv--2612.23888/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.23524",
+          "category": "Paper",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-17/paper/10-5c6ff57cbb6a7e06.md",
+          "bytes": 14551,
+          "preview_image": "/daily/2026-12-17/assets/arxiv--2612.23524/preview.png"
+        }
+      ]
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.xinhuanet.com%2Ftech%2F20261216%2F7e9247ce38114fc1bdc0d2569e20eefe%2Fc.html",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-17/news/01-3901c03d7f3d447d.md",
+          "bytes": 8245,
+          "preview_image": "/daily/2026-12-17/assets/url--https_3a_2f_2fwww.xinhuanet.com_2ftech_2f20261216_2f7e9247ce38114fc1bdc0d2569e20eefe_2fc.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fopenai.com%2Findex%2Fmeet-skydive",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-17/news/02-eeed513034776c51.md",
+          "bytes": 8317,
+          "preview_image": "/daily/2026-12-17/assets/url--https_3a_2f_2fopenai.com_2findex_2fmeet-skydive/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fmodels-and-research%2Fgemini-models%2Fgemini-decision-2%2F",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-17/news/03-160e754f017635bf.md",
+          "bytes": 6823,
+          "preview_image": "/daily/2026-12-17/assets/url--https_3a_2f_2fblog.google_2finnovation-and-ai_2fmodels-and-research_2fgemini-models_2fgemini-decision-2_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fapi-docs.deepseek.com%2Fnews%2Fnews261214.md",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-17/news/04-b74571b4a38fccbb.md",
+          "bytes": 8223,
+          "preview_image": "/daily/2026-12-17/assets/url--https_3a_2f_2fapi-docs.deepseek.com_2fnews_2fnews261214.md/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Ffortune.com%2F2026%2F12%2F16%2Fphysical-intelligence-unveils-a-new-robot-brain-as-openais-skydive-fuels-talk-of-a-chatgpt-moment-for-robotics%2F",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-17/news/05-be8d24f0b8216712.md",
+          "bytes": 9626,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fproducts%2Fgemini-app%2Fnew-gemini-agent%2F",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-17/news/06-6b35fc38ac841a90.md",
+          "bytes": 7633,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.ithome.com%2F1%2F042%2F607.htm",
+          "category": "News",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-17/news/07-cf2791a58f070fb5.md",
+          "bytes": 7843,
+          "preview_image": null
+        }
+      ]
+    },
+    "Policy": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-16%2F%23story-0006",
+          "category": "Policy",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-17/policy/01-b83defba1d1fd1d1.md",
+          "bytes": 16659,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.cnbc.com%2F2026%2F12%2F16%2Ffour-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+          "category": "Policy",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-17/policy/02-bf41edcc57f7dc3b.md",
+          "bytes": 13621,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Faipolicydaily.org%2Farchive%2Fdaily%2F2026-12-16%2F%23story-0014",
+          "category": "Policy",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-17/policy/03-cb58069db5941968.md",
+          "bytes": 12081,
+          "preview_image": null
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "arxiv--2612.13532",
+      "path": "docs/public/daily/2026-12-17/assets/arxiv--2612.13532/preview.png",
+      "bytes": 759715
+    },
+    {
+      "candidate_id": "arxiv--2612.23913",
+      "path": "docs/public/daily/2026-12-17/assets/arxiv--2612.23913/preview.png",
+      "bytes": 912573
+    },
+    {
+      "candidate_id": "arxiv--2612.24579",
+      "path": "docs/public/daily/2026-12-17/assets/arxiv--2612.24579/preview.png",
+      "bytes": 722122
+    },
+    {
+      "candidate_id": "arxiv--2612.24176",
+      "path": "docs/public/daily/2026-12-17/assets/arxiv--2612.24176/preview.png",
+      "bytes": 281693
+    },
+    {
+      "candidate_id": "arxiv--2612.24777",
+      "path": "docs/public/daily/2026-12-17/assets/arxiv--2612.24777/preview.png",
+      "bytes": 320243
+    },
+    {
+      "candidate_id": "arxiv--2612.24998",
+      "path": "docs/public/daily/2026-12-17/assets/arxiv--2612.24998/preview.png",
+      "bytes": 638883
+    },
+    {
+      "candidate_id": "arxiv--2612.21000",
+      "path": "docs/public/daily/2026-12-17/assets/arxiv--2612.21000/preview.png",
+      "bytes": 506480
+    },
+    {
+      "candidate_id": "arxiv--2612.23433",
+      "path": "docs/public/daily/2026-12-17/assets/arxiv--2612.23433/preview.png",
+      "bytes": 990089
+    },
+    {
+      "candidate_id": "arxiv--2612.23888",
+      "path": "docs/public/daily/2026-12-17/assets/arxiv--2612.23888/preview.png",
+      "bytes": 721038
+    },
+    {
+      "candidate_id": "arxiv--2612.23524",
+      "path": "docs/public/daily/2026-12-17/assets/arxiv--2612.23524/preview.png",
+      "bytes": 359769
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.xinhuanet.com%2Ftech%2F20261216%2F7e9247ce38114fc1bdc0d2569e20eefe%2Fc.html",
+      "path": "docs/public/daily/2026-12-17/assets/url--https_3a_2f_2fwww.xinhuanet.com_2ftech_2f20261216_2f7e9247ce38114fc1bdc0d2569e20eefe_2fc.html/preview.png",
+      "bytes": 357499
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fopenai.com%2Findex%2Fmeet-skydive",
+      "path": "docs/public/daily/2026-12-17/assets/url--https_3a_2f_2fopenai.com_2findex_2fmeet-skydive/preview.png",
+      "bytes": 99125
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fmodels-and-research%2Fgemini-models%2Fgemini-decision-2%2F",
+      "path": "docs/public/daily/2026-12-17/assets/url--https_3a_2f_2fblog.google_2finnovation-and-ai_2fmodels-and-research_2fgemini-models_2fgemini-decision-2_2f/preview.png",
+      "bytes": 224544
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fapi-docs.deepseek.com%2Fnews%2Fnews261214.md",
+      "path": "docs/public/daily/2026-12-17/assets/url--https_3a_2f_2fapi-docs.deepseek.com_2fnews_2fnews261214.md/preview.png",
+      "bytes": 169582
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-12-17T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 10,
+    "news_count": 7,
+    "policy_count": 3,
+    "selected_total": 20,
+    "news_policy_total": 10,
+    "paper_capacity": 10,
+    "policy_capacity": 3,
+    "news_final_capacity": 7,
+    "news_fallback_used": 2
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
