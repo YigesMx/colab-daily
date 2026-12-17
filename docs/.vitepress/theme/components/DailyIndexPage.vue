@@ -76,7 +76,7 @@ onMounted(() => {
   if (requestedDate && requestedDate !== selectedDate.value) selectedDate.value = requestedDate
   else if (selectedDate.value) syncDateToUrl(selectedDate.value)
   const initialCategory = window.location.hash.replace('#section-', '')
-  if (['paper', 'news', 'policy'].includes(initialCategory)) activeSection.value = initialCategory
+  if (currentGroup.value?.sections.some(s => s.category.toLowerCase() === initialCategory)) activeSection.value = initialCategory
   void nextTick(observeSections)
 })
 

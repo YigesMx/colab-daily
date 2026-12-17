@@ -82,12 +82,23 @@ function manifestChecks() {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) fail(`${manifestFile}: invalid display_date`)
     dates.push(date)
 
-    if (manifest.schema_version === 3 && manifest.groups) {
+    const dual = manifest.schema_version === 3 && manifest.quota_contract === 'two-track-v4'
+    if (dual) {
+      const { Paper, News } = manifest.groups ?? {}
+      const paper = Paper?.candidates?.length, news = News?.candidates?.length
+      if (manifest.quota_revision !== 'independent10' || manifest.selection_limit !== 20 ||
+          manifest.public_fields !== 'rank-display-v1' || !Array.isArray(Paper?.candidates) ||
+          !Array.isArray(News?.candidates) || Object.keys(manifest.groups).join(',') !== 'Paper,News' ||
+          paper > 10 || news > 10 || paper + news === 0 || JSON.stringify(manifest.quota_proof) !== JSON.stringify({
+            selection_limit: 20, paper_count: paper, news_count: news, selected_total: paper + news,
+            paper_capacity: 10, news_capacity: 10
+          })) fail(`${manifestFile}: invalid independent Paper/News quotas`)
+    } else if (manifest.schema_version === 3 && manifest.groups) {
       if (manifest.quota_contract !== 'three-track-v3') {
         fail(`${manifestFile}: invalid schema v3 quota_contract`)
       }
       const quotaRevision = manifest.quota_revision
-      // Compatibility is structural and archive-only: current publication always emits policy3.
+      // Compatibility is structural and archive-only.
       // A named pre-policy3 revision may preserve the former 10/6/5, total-21 shape,
       // without embedding a date, organization, URL or candidate identity in reusable code.
       const legacyExtended =
@@ -138,7 +149,7 @@ function manifestChecks() {
 
     if ((manifest.schema_version === 2 || manifest.schema_version === 3) && manifest.groups) {
       const reportCandidates = []
-      for (const category of ['Paper', 'News', 'Policy']) {
+      for (const category of dual ? ['Paper', 'News'] : ['Paper', 'News', 'Policy']) {
         for (const candidate of manifest.groups[category].candidates) {
           reportCandidates.push({
             candidateId: candidate.candidate_id,
@@ -151,7 +162,7 @@ function manifestChecks() {
           })
         }
       }
-      reports.push({ date, candidates: reportCandidates })
+      reports.push({ date, dual, candidates: reportCandidates })
       for (const page of manifest.detached_legacy_pages) {
         pages.push({
           path: cleanUrl(page.path),
@@ -207,13 +218,13 @@ function manifestChecks() {
       `class="quick-nav"`,
       `href="#section-paper"`,
       `href="#section-news"`,
-      `href="#section-policy"`,
+      ...(latestReport.dual ? [] : [`href="#section-policy"`]),
       `data-section-order="1"`,
       `data-section-order="2"`,
-      `data-section-order="3"`,
+      ...(latestReport.dual ? [] : [`data-section-order="3"`]),
       ...reportCards.flat()
     ] : [],
-    reportOrder: (dates.length ? ['Paper', 'News', 'Policy'] : []).flatMap((category) => [
+    reportOrder: (dates.length ? (latestReport.dual ? ['Paper', 'News'] : ['Paper', 'News', 'Policy']) : []).flatMap((category) => [
       `data-daily-category="${category}"`,
       ...reportCards
         .filter(([, cardCategory]) => cardCategory === `data-card-category="${category}"`)

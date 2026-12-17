@@ -1,0 +1,275 @@
+{
+  "schema_version": 3,
+  "quota_contract": "two-track-v4",
+  "quota_revision": "independent10",
+  "cycle_id": "daily-2026-12-18",
+  "display_date": "2026-12-18",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": [
+        {
+          "candidate_id": "arxiv--2612.25745",
+          "category": "Paper",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-18/paper/01-0822eee73a0e5ade.md",
+          "bytes": 10131,
+          "preview_image": "/daily/2026-12-18/assets/arxiv--2612.25745/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.26898",
+          "category": "Paper",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-18/paper/02-7b44c6f6d9ef14e2.md",
+          "bytes": 9265,
+          "preview_image": "/daily/2026-12-18/assets/arxiv--2612.26898/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.26114",
+          "category": "Paper",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-18/paper/03-da47918cdd5502d1.md",
+          "bytes": 10724,
+          "preview_image": "/daily/2026-12-18/assets/arxiv--2612.26114/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.26939",
+          "category": "Paper",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-18/paper/04-940a0bece6fed858.md",
+          "bytes": 10374,
+          "preview_image": "/daily/2026-12-18/assets/arxiv--2612.26939/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.19034",
+          "category": "Paper",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-18/paper/05-86ea9f65397b5b7a.md",
+          "bytes": 10087,
+          "preview_image": "/daily/2026-12-18/assets/arxiv--2612.19034/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.26246",
+          "category": "Paper",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-18/paper/06-3ac60094cde36cfb.md",
+          "bytes": 10443,
+          "preview_image": "/daily/2026-12-18/assets/arxiv--2612.26246/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.26425",
+          "category": "Paper",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-18/paper/07-e37bbdedf8ac0722.md",
+          "bytes": 10985,
+          "preview_image": "/daily/2026-12-18/assets/arxiv--2612.26425/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.26488",
+          "category": "Paper",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-18/paper/08-8987707a9e4d0ec2.md",
+          "bytes": 9446,
+          "preview_image": "/daily/2026-12-18/assets/arxiv--2612.26488/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.27056",
+          "category": "Paper",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-18/paper/09-815bea949d825170.md",
+          "bytes": 10962,
+          "preview_image": "/daily/2026-12-18/assets/arxiv--2612.27056/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.21936",
+          "category": "Paper",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-18/paper/10-ced3e2fe7d883ab7.md",
+          "bytes": 10392,
+          "preview_image": "/daily/2026-12-18/assets/arxiv--2612.21936/preview.png"
+        }
+      ]
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fmodels-and-research%2Fgemini-models%2Fgemini-titanium-frontier-cyber-defense%2F",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-18/news/01-cbadd790f72d5910.md",
+          "bytes": 8537,
+          "preview_image": "/daily/2026-12-18/assets/url--https_3a_2f_2fblog.google_2finnovation-and-ai_2fmodels-and-research_2fgemini-models_2fgemini-titanium-frontier-cyber-defense_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-12-17-11",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-18/news/02-6320e07ca7c96675.md",
+          "bytes": 8571,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fmodels-and-research%2Fgoogle-deepmind%2Fgemini-4-accelerating-science%2F",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-18/news/03-bf4c8ca792663e2f.md",
+          "bytes": 9571,
+          "preview_image": "/daily/2026-12-18/assets/url--https_3a_2f_2fblog.google_2finnovation-and-ai_2fmodels-and-research_2fgoogle-deepmind_2fgemini-4-accelerating-science_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fopenai.com%2Findex%2Fdynamic-weird-machine-programming",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-18/news/04-c44ffc65e90a815f.md",
+          "bytes": 8516,
+          "preview_image": "/daily/2026-12-18/assets/url--https_3a_2f_2fopenai.com_2findex_2fdynamic-weird-machine-programming/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fmodels-and-research%2Fgemini-models%2Fgemini-live-duplex-1%2F",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-18/news/05-bc3bb959b2ee44c8.md",
+          "bytes": 8758,
+          "preview_image": "/daily/2026-12-18/assets/url--https_3a_2f_2fblog.google_2finnovation-and-ai_2fmodels-and-research_2fgemini-models_2fgemini-live-duplex-1_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fmodels-and-research%2Fgoogle-deepmind%2Flyria-4%2F",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-18/news/06-4417d9d20eb5b7bf.md",
+          "bytes": 8495,
+          "preview_image": "/daily/2026-12-18/assets/url--https_3a_2f_2fblog.google_2finnovation-and-ai_2fmodels-and-research_2fgoogle-deepmind_2flyria-4_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fabout.fb.com%2Fnews%2F2026%2F12%2Fmuse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone%2F",
+          "category": "News",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-18/news/07-e3cb63f1b30023f0.md",
+          "bytes": 9251,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fhuggingnews.com%2Fai%2Fmistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+          "category": "News",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-18/news/08-94e9509055af849b.md",
+          "bytes": 8552,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fabout.fb.com%2Fnews%2F2026%2F12%2Fintroducing-muse-image-2-muse-video-2-new-ai-features%2F",
+          "category": "News",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-18/news/09-9dfc04eba9f8d82d.md",
+          "bytes": 7643,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fbostondynamics.com%2Fblog%2Factions-and-agents-for-long-horizon-work%2F",
+          "category": "News",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-18/news/10-13e41aaa9ad46c78.md",
+          "bytes": 11617,
+          "preview_image": "/daily/2026-12-18/assets/url--https_3a_2f_2fbostondynamics.com_2fblog_2factions-and-agents-for-long-horizon-work_2f/preview.png"
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "arxiv--2612.25745",
+      "path": "docs/public/daily/2026-12-18/assets/arxiv--2612.25745/preview.png",
+      "bytes": 2444127
+    },
+    {
+      "candidate_id": "arxiv--2612.26898",
+      "path": "docs/public/daily/2026-12-18/assets/arxiv--2612.26898/preview.png",
+      "bytes": 1166913
+    },
+    {
+      "candidate_id": "arxiv--2612.26114",
+      "path": "docs/public/daily/2026-12-18/assets/arxiv--2612.26114/preview.png",
+      "bytes": 1615598
+    },
+    {
+      "candidate_id": "arxiv--2612.26939",
+      "path": "docs/public/daily/2026-12-18/assets/arxiv--2612.26939/preview.png",
+      "bytes": 895910
+    },
+    {
+      "candidate_id": "arxiv--2612.19034",
+      "path": "docs/public/daily/2026-12-18/assets/arxiv--2612.19034/preview.png",
+      "bytes": 595189
+    },
+    {
+      "candidate_id": "arxiv--2612.26246",
+      "path": "docs/public/daily/2026-12-18/assets/arxiv--2612.26246/preview.png",
+      "bytes": 964550
+    },
+    {
+      "candidate_id": "arxiv--2612.26425",
+      "path": "docs/public/daily/2026-12-18/assets/arxiv--2612.26425/preview.png",
+      "bytes": 486139
+    },
+    {
+      "candidate_id": "arxiv--2612.26488",
+      "path": "docs/public/daily/2026-12-18/assets/arxiv--2612.26488/preview.png",
+      "bytes": 686454
+    },
+    {
+      "candidate_id": "arxiv--2612.27056",
+      "path": "docs/public/daily/2026-12-18/assets/arxiv--2612.27056/preview.png",
+      "bytes": 1530009
+    },
+    {
+      "candidate_id": "arxiv--2612.21936",
+      "path": "docs/public/daily/2026-12-18/assets/arxiv--2612.21936/preview.png",
+      "bytes": 1428855
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fmodels-and-research%2Fgemini-models%2Fgemini-titanium-frontier-cyber-defense%2F",
+      "path": "docs/public/daily/2026-12-18/assets/url--https_3a_2f_2fblog.google_2finnovation-and-ai_2fmodels-and-research_2fgemini-models_2fgemini-titanium-frontier-cyber-defense_2f/preview.png",
+      "bytes": 174098
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fmodels-and-research%2Fgoogle-deepmind%2Fgemini-4-accelerating-science%2F",
+      "path": "docs/public/daily/2026-12-18/assets/url--https_3a_2f_2fblog.google_2finnovation-and-ai_2fmodels-and-research_2fgoogle-deepmind_2fgemini-4-accelerating-science_2f/preview.png",
+      "bytes": 269447
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fopenai.com%2Findex%2Fdynamic-weird-machine-programming",
+      "path": "docs/public/daily/2026-12-18/assets/url--https_3a_2f_2fopenai.com_2findex_2fdynamic-weird-machine-programming/preview.png",
+      "bytes": 270058
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fmodels-and-research%2Fgemini-models%2Fgemini-live-duplex-1%2F",
+      "path": "docs/public/daily/2026-12-18/assets/url--https_3a_2f_2fblog.google_2finnovation-and-ai_2fmodels-and-research_2fgemini-models_2fgemini-live-duplex-1_2f/preview.png",
+      "bytes": 74021
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fmodels-and-research%2Fgoogle-deepmind%2Flyria-4%2F",
+      "path": "docs/public/daily/2026-12-18/assets/url--https_3a_2f_2fblog.google_2finnovation-and-ai_2fmodels-and-research_2fgoogle-deepmind_2flyria-4_2f/preview.png",
+      "bytes": 462790
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fbostondynamics.com%2Fblog%2Factions-and-agents-for-long-horizon-work%2F",
+      "path": "docs/public/daily/2026-12-18/assets/url--https_3a_2f_2fbostondynamics.com_2fblog_2factions-and-agents-for-long-horizon-work_2f/preview.png",
+      "bytes": 1095176
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-12-18T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 10,
+    "news_count": 10,
+    "selected_total": 20,
+    "paper_capacity": 10,
+    "news_capacity": 10
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}

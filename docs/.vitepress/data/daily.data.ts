@@ -96,6 +96,7 @@ interface ManagedAsset {
 }
 
 interface ManagedDay {
+  dual?: boolean
   date: string
   mode: 'legacy' | 'v2' | 'v3'
   candidates: ManagedCandidate[]
@@ -762,8 +763,9 @@ function parseManagedGrouped(
     manifestPath,
     schemaVersion === 3 ? optionalV3TopLevelKeys : []
   )
-  if (schemaVersion === 3 && manifest.quota_contract !== 'three-track-v3') {
-    throw new Error(`${manifestPath}: schema v3 quota_contract must be three-track-v3`)
+  const dual = schemaVersion === 3 && manifest.quota_contract === 'two-track-v4'
+  if (schemaVersion === 3 && !dual && manifest.quota_contract !== 'three-track-v3') {
+    throw new Error(`${manifestPath}: unknown schema v3 quota contract`)
   }
   const quotaRevision = schemaVersion === 3 && hasField(manifest, 'quota_revision')
     ? manifestString(manifest.quota_revision, 'quota_revision', manifestPath)
@@ -771,8 +773,10 @@ function parseManagedGrouped(
   if (hasField(manifest, 'public_fields') && manifest.public_fields !== 'rank-display-v1') {
     throw new Error(`${manifestPath}: unsupported public_fields contract`)
   }
-  // Bounded pre-policy3 archives only. New renderer always emits policy3.
-  const legacyExtended = quotaRevision !== undefined && quotaRevision !== 'policy3'
+  if (dual && (quotaRevision !== 'independent10' || manifest.public_fields !== 'rank-display-v1')) {
+    throw new Error(`${manifestPath}: invalid two-track display contract`)
+  }
+  const legacyExtended = !dual && quotaRevision !== undefined && quotaRevision !== 'policy3'
   const policyCapacity = quotaRevision === 'policy3' ? 3 : 5
   const categoryContracts = schemaVersion === 2 ? legacyCategoryContracts : v3CategoryContracts
   validateManifestIdentity(manifest, date, manifestPath, true)
@@ -783,16 +787,17 @@ function parseManagedGrouped(
   }
   const selectionLimit = manifestSelectionLimit(manifest.selection_limit, manifestPath, schemaVersion)
   const groups = recordValue(manifest.groups, `${manifestPath}: "groups"`)
+  const options = categoryOptions.filter(({ category }) => !dual || category !== 'Policy')
   exactObjectKeys(
     groups,
-    categoryOptions.map(({ category }) => category),
+    options.map(({ category }) => category),
     `${manifestPath}: "groups"`
   )
 
   const candidates: ManagedCandidate[] = []
   const candidateIds = new Set<string>()
   const paths = new Set<string>()
-  for (const { category } of categoryOptions) {
+  for (const { category } of options) {
     const group = recordValue(groups[category], `${manifestPath}: groups.${category}`)
     exactObjectKeys(group, ['candidates'], `${manifestPath}: groups.${category}`)
     if (!Array.isArray(group.candidates)) {
@@ -907,7 +912,8 @@ function parseManagedGrouped(
   const quotaProof = recordValue(manifest.quota_proof, `${manifestPath}: quota_proof`)
   exactObjectKeys(
     quotaProof,
-    schemaVersion === 3 ? v3QuotaProofKeys : v2QuotaProofKeys,
+    dual ? ['selection_limit', 'paper_count', 'news_count', 'selected_total', 'paper_capacity', 'news_capacity']
+      : schemaVersion === 3 ? v3QuotaProofKeys : v2QuotaProofKeys,
     `${manifestPath}: quota_proof`
   )
   const expectedNewsFinalCapacity = legacyExtended ? 6 : 10 - policyCount
@@ -919,12 +925,12 @@ function parseManagedGrouped(
     quotaProof.selection_limit !== selectionLimit ||
     quotaProof.paper_count !== paperCount ||
     quotaProof.news_count !== newsCount ||
-    quotaProof.policy_count !== policyCount ||
     quotaProof.selected_total !== candidates.length ||
-    quotaProof.news_policy_total !== newsPolicyCount ||
+    (dual ? quotaProof.news_capacity !== 10 :
+      quotaProof.policy_count !== policyCount || quotaProof.news_policy_total !== newsPolicyCount) ||
     quotaProof.paper_capacity !== (schemaVersion === 3 ? 10 : selectionLimit - newsPolicyCount) ||
     (
-      schemaVersion === 3 && (
+      schemaVersion === 3 && !dual && (
         quotaProof.policy_capacity !== policyCapacity ||
         quotaProof.news_final_capacity !== expectedNewsFinalCapacity ||
         quotaProof.news_fallback_used !== newsFallbackUsed
@@ -990,6 +996,7 @@ function parseManagedGrouped(
   }
   return {
     date,
+    dual,
     mode: schemaVersion === 3 ? 'v3' : 'v2',
     schemaVersion,
     candidates,
@@ -1785,7 +1792,7 @@ function assertExactSet(
   }
 }
 
-function buildSections(date: string, items: LoadedArticle[]): DailySection[] {
+function buildSections(date: string, items: LoadedArticle[], dual = false): DailySection[] {
   const schemaVersion = items[0]?.schemaVersion
   if (schemaVersion === 1) {
     const legacyRanks = new Set<number>()
@@ -1797,7 +1804,7 @@ function buildSections(date: string, items: LoadedArticle[]): DailySection[] {
     }
   }
 
-  return categoryOptions.map(({ category, label }) => {
+  return categoryOptions.filter(({ category }) => !dual || category !== 'Policy').map(({ category, label }) => {
     const articles = items.filter((article) => article.category === category)
     if (schemaVersion === 1) {
       articles.sort((left, right) => left.legacyRank! - right.legacyRank!)
@@ -1851,7 +1858,7 @@ export default createContentLoader('daily/**/*.md', {
         return {
           date,
           articleCount: currentItems.length,
-          sections: buildSections(date, currentItems),
+          sections: buildSections(date, currentItems, managedDay.dual),
           keywords: aggregate(currentItems, (article) => article.keywords)
         }
       })
