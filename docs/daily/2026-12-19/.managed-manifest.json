@@ -1,0 +1,295 @@
+{
+  "schema_version": 3,
+  "quota_contract": "two-track-v4",
+  "quota_revision": "independent10",
+  "cycle_id": "daily-2026-12-19",
+  "display_date": "2026-12-19",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": [
+        {
+          "candidate_id": "arxiv--2612.17766",
+          "category": "Paper",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-19/paper/01-807024af1f7b048d.md",
+          "bytes": 6705,
+          "preview_image": "/daily/2026-12-19/assets/arxiv--2612.17766/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.27404",
+          "category": "Paper",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-19/paper/02-d09c4b28ed321b64.md",
+          "bytes": 6638,
+          "preview_image": "/daily/2026-12-19/assets/arxiv--2612.27404/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.28983",
+          "category": "Paper",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-19/paper/03-79d32c4b8b8e32a8.md",
+          "bytes": 7213,
+          "preview_image": "/daily/2026-12-19/assets/arxiv--2612.28983/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.24235",
+          "category": "Paper",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-19/paper/04-f35de91ec9c7961c.md",
+          "bytes": 5906,
+          "preview_image": "/daily/2026-12-19/assets/arxiv--2612.24235/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.28590",
+          "category": "Paper",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-19/paper/05-c0f337336982e864.md",
+          "bytes": 6981,
+          "preview_image": "/daily/2026-12-19/assets/arxiv--2612.28590/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.29393",
+          "category": "Paper",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-19/paper/06-0fb2451ad4a28742.md",
+          "bytes": 6245,
+          "preview_image": "/daily/2026-12-19/assets/arxiv--2612.29393/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.29037",
+          "category": "Paper",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-19/paper/07-4e647362716db389.md",
+          "bytes": 5973,
+          "preview_image": "/daily/2026-12-19/assets/arxiv--2612.29037/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.29238",
+          "category": "Paper",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-19/paper/08-db1efffe2ff436a4.md",
+          "bytes": 7086,
+          "preview_image": "/daily/2026-12-19/assets/arxiv--2612.29238/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.29072",
+          "category": "Paper",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-19/paper/09-a3f132734a018e5f.md",
+          "bytes": 5805,
+          "preview_image": "/daily/2026-12-19/assets/arxiv--2612.29072/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.29367",
+          "category": "Paper",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-19/paper/10-061b3f81f9a75c7f.md",
+          "bytes": 6595,
+          "preview_image": "/daily/2026-12-19/assets/arxiv--2612.29367/preview.png"
+        }
+      ]
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--www.msn.com-711c3f79591dbf71be679bf66b962acb",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-19/news/01-84cb994411efbbab.md",
+          "bytes": 6321,
+          "preview_image": "/daily/2026-12-19/assets/url--www.msn.com-711c3f79591dbf71be679bf66b962acb/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.anthropic.com%2Fnews%2Fannouncements",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-19/news/02-610991a1e1b1bd59.md",
+          "bytes": 5252,
+          "preview_image": "/daily/2026-12-19/assets/url--https_3a_2f_2fwww.anthropic.com_2fnews_2fannouncements/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fopenai.com%2Findex%2Fintroducing-gpt-live-1-2",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-19/news/03-fa35934b12231c21.md",
+          "bytes": 4193,
+          "preview_image": "/daily/2026-12-19/assets/url--https_3a_2f_2fopenai.com_2findex_2fintroducing-gpt-live-1-2/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.anthropic.com%2Fnews%2Fexpanding-safeguards-ai-research",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-19/news/04-9876d966f1e422e6.md",
+          "bytes": 5050,
+          "preview_image": "/daily/2026-12-19/assets/url--https_3a_2f_2fwww.anthropic.com_2fnews_2fexpanding-safeguards-ai-research/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Froboticsweekly.news%2Fstories%2Fsupersonic-humanoid-single-rgb-policy-stairs-doors-objects",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-19/news/05-cfff58c22163ca7b.md",
+          "bytes": 4748,
+          "preview_image": "/daily/2026-12-19/assets/url--https_3a_2f_2froboticsweekly.news_2fstories_2fsupersonic-humanoid-single-rgb-policy-stairs-doors-objects/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-70fed0b3d8faf11544120399d3ca15c2",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-19/news/06-402c75d977d596a2.md",
+          "bytes": 4487,
+          "preview_image": "/daily/2026-12-19/assets/url--aiera.com.cn-70fed0b3d8faf11544120399d3ca15c2/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fmodels-and-research%2Fgemini-models%2Fintroducing-gemini-helium%2F",
+          "category": "News",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-19/news/07-daaaefb6d7d1e0a9.md",
+          "bytes": 4467,
+          "preview_image": "/daily/2026-12-19/assets/url--https_3a_2f_2fblog.google_2finnovation-and-ai_2fmodels-and-research_2fgemini-models_2fintroducing-gemini-helium_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.unite.ai%2Fzh-cn%2Fmeta-releases-muse-glimmer-1-5-for-agentic-coding-on-consumer-gpus%2F",
+          "category": "News",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-19/news/08-74f6b818c1cf605b.md",
+          "bytes": 4750,
+          "preview_image": "/daily/2026-12-19/assets/url--https_3a_2f_2fwww.unite.ai_2fzh-cn_2fmeta-releases-muse-glimmer-1-5-for-agentic-coding-on-consumer-gpus_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Frss.bz%2Fzh%2Fdigest%2F2026-12-18",
+          "category": "News",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-19/news/09-42bc1584abb93796.md",
+          "bytes": 4477,
+          "preview_image": "/daily/2026-12-19/assets/url--https_3a_2f_2frss.bz_2fzh_2fdigest_2f2026-12-18/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fx2robot.com%2Fen%2Fnews%2F6b2351c8e5402af5743f67d9",
+          "category": "News",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-19/news/10-69fb33fc816cd45b.md",
+          "bytes": 5422,
+          "preview_image": "/daily/2026-12-19/assets/url--https_3a_2f_2fx2robot.com_2fen_2fnews_2f6b2351c8e5402af5743f67d9/preview.png"
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "arxiv--2612.17766",
+      "path": "docs/public/daily/2026-12-19/assets/arxiv--2612.17766/preview.png",
+      "bytes": 1029247
+    },
+    {
+      "candidate_id": "arxiv--2612.27404",
+      "path": "docs/public/daily/2026-12-19/assets/arxiv--2612.27404/preview.png",
+      "bytes": 182413
+    },
+    {
+      "candidate_id": "arxiv--2612.28983",
+      "path": "docs/public/daily/2026-12-19/assets/arxiv--2612.28983/preview.png",
+      "bytes": 1050487
+    },
+    {
+      "candidate_id": "arxiv--2612.24235",
+      "path": "docs/public/daily/2026-12-19/assets/arxiv--2612.24235/preview.png",
+      "bytes": 583205
+    },
+    {
+      "candidate_id": "arxiv--2612.28590",
+      "path": "docs/public/daily/2026-12-19/assets/arxiv--2612.28590/preview.png",
+      "bytes": 656162
+    },
+    {
+      "candidate_id": "arxiv--2612.29393",
+      "path": "docs/public/daily/2026-12-19/assets/arxiv--2612.29393/preview.png",
+      "bytes": 253519
+    },
+    {
+      "candidate_id": "arxiv--2612.29037",
+      "path": "docs/public/daily/2026-12-19/assets/arxiv--2612.29037/preview.png",
+      "bytes": 160948
+    },
+    {
+      "candidate_id": "arxiv--2612.29238",
+      "path": "docs/public/daily/2026-12-19/assets/arxiv--2612.29238/preview.png",
+      "bytes": 557358
+    },
+    {
+      "candidate_id": "arxiv--2612.29072",
+      "path": "docs/public/daily/2026-12-19/assets/arxiv--2612.29072/preview.png",
+      "bytes": 1468646
+    },
+    {
+      "candidate_id": "arxiv--2612.29367",
+      "path": "docs/public/daily/2026-12-19/assets/arxiv--2612.29367/preview.png",
+      "bytes": 617219
+    },
+    {
+      "candidate_id": "url--www.msn.com-711c3f79591dbf71be679bf66b962acb",
+      "path": "docs/public/daily/2026-12-19/assets/url--www.msn.com-711c3f79591dbf71be679bf66b962acb/preview.png",
+      "bytes": 325350
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.anthropic.com%2Fnews%2Fannouncements",
+      "path": "docs/public/daily/2026-12-19/assets/url--https_3a_2f_2fwww.anthropic.com_2fnews_2fannouncements/preview.png",
+      "bytes": 246639
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fopenai.com%2Findex%2Fintroducing-gpt-live-1-2",
+      "path": "docs/public/daily/2026-12-19/assets/url--https_3a_2f_2fopenai.com_2findex_2fintroducing-gpt-live-1-2/preview.png",
+      "bytes": 492873
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.anthropic.com%2Fnews%2Fexpanding-safeguards-ai-research",
+      "path": "docs/public/daily/2026-12-19/assets/url--https_3a_2f_2fwww.anthropic.com_2fnews_2fexpanding-safeguards-ai-research/preview.png",
+      "bytes": 699432
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Froboticsweekly.news%2Fstories%2Fsupersonic-humanoid-single-rgb-policy-stairs-doors-objects",
+      "path": "docs/public/daily/2026-12-19/assets/url--https_3a_2f_2froboticsweekly.news_2fstories_2fsupersonic-humanoid-single-rgb-policy-stairs-doors-objects/preview.png",
+      "bytes": 986270
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-70fed0b3d8faf11544120399d3ca15c2",
+      "path": "docs/public/daily/2026-12-19/assets/url--aiera.com.cn-70fed0b3d8faf11544120399d3ca15c2/preview.png",
+      "bytes": 65045
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fmodels-and-research%2Fgemini-models%2Fintroducing-gemini-helium%2F",
+      "path": "docs/public/daily/2026-12-19/assets/url--https_3a_2f_2fblog.google_2finnovation-and-ai_2fmodels-and-research_2fgemini-models_2fintroducing-gemini-helium_2f/preview.png",
+      "bytes": 428798
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.unite.ai%2Fzh-cn%2Fmeta-releases-muse-glimmer-1-5-for-agentic-coding-on-consumer-gpus%2F",
+      "path": "docs/public/daily/2026-12-19/assets/url--https_3a_2f_2fwww.unite.ai_2fzh-cn_2fmeta-releases-muse-glimmer-1-5-for-agentic-coding-on-consumer-gpus_2f/preview.png",
+      "bytes": 639007
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Frss.bz%2Fzh%2Fdigest%2F2026-12-18",
+      "path": "docs/public/daily/2026-12-19/assets/url--https_3a_2f_2frss.bz_2fzh_2fdigest_2f2026-12-18/preview.png",
+      "bytes": 324205
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fx2robot.com%2Fen%2Fnews%2F6b2351c8e5402af5743f67d9",
+      "path": "docs/public/daily/2026-12-19/assets/url--https_3a_2f_2fx2robot.com_2fen_2fnews_2f6b2351c8e5402af5743f67d9/preview.png",
+      "bytes": 102103
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-12-19T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 10,
+    "news_count": 10,
+    "selected_total": 20,
+    "paper_capacity": 10,
+    "news_capacity": 10
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
