@@ -1,0 +1,164 @@
+{
+  "schema_version": 3,
+  "quota_contract": "two-track-v4",
+  "quota_revision": "independent10",
+  "cycle_id": "daily-2026-12-20",
+  "display_date": "2026-12-20",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": []
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Fdevelopers.googleblog.com%2Fgo-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity%2F",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-20/news/01-712c60d22531beea.md",
+          "bytes": 4544,
+          "preview_image": "/daily/2026-12-20/assets/url--https_3a_2f_2fdevelopers.googleblog.com_2fgo-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-abb0faae79b48aa7ae447cb70adc6da3",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-20/news/02-1a3d3320dff245e5.md",
+          "bytes": 4623,
+          "preview_image": "/daily/2026-12-20/assets/url--aiera.com.cn-abb0faae79b48aa7ae447cb70adc6da3/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fnvlabs.github.io%2FSuperSONIC%2F",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-20/news/03-f7c181edecbcbb53.md",
+          "bytes": 4185,
+          "preview_image": "/daily/2026-12-20/assets/url--https_3a_2f_2fnvlabs.github.io_2fSuperSONIC_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.anthropic.com%2Fnews%2Fsafeguards",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-20/news/04-a9c1f816f3902542.md",
+          "bytes": 4455,
+          "preview_image": "/daily/2026-12-20/assets/url--https_3a_2f_2fwww.anthropic.com_2fnews_2fsafeguards/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F517864.html",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-20/news/05-4fde81f661082a80.md",
+          "bytes": 4216,
+          "preview_image": "/daily/2026-12-20/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f517864.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Ffinance.sina.com.cn%2Ftech%2Fshenji%2F2026-12-19%2Fdoc-inkerrvq5561515.shtml",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-20/news/06-d3c234220007117f.md",
+          "bytes": 5404,
+          "preview_image": "/daily/2026-12-20/assets/url--https_3a_2f_2ffinance.sina.com.cn_2ftech_2fshenji_2f2026-12-19_2fdoc-inkerrvq5561515.shtml/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Ftheaiinsider.tech%2F2026%2F12%2F18%2Fmira-muratis-thinking-machines-lab-opens-a-public-preview-of-its-real-time-ai-model-inkling-interaction%2F",
+          "category": "News",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-20/news/07-7b1be2f347628c93.md",
+          "bytes": 4692,
+          "preview_image": "/daily/2026-12-20/assets/url--https_3a_2f_2ftheaiinsider.tech_2f2026_2f12_2f18_2fmira-muratis-thinking-machines-lab-opens-a-public-preview-of-its-real-time-ai-model-inkling-interaction_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.npr.org%2F2026%2F12%2F19%2Fnx-s1-6081685%2Fopenai-anthropic-prioritized-winning-over-safety",
+          "category": "News",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-20/news/08-b6d91edb0ec635aa.md",
+          "bytes": 5221,
+          "preview_image": "/daily/2026-12-20/assets/url--https_3a_2f_2fwww.npr.org_2f2026_2f12_2f19_2fnx-s1-6081685_2fopenai-anthropic-prioritized-winning-over-safety/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F517805.html",
+          "category": "News",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-20/news/09-a5e1d89200933296.md",
+          "bytes": 3962,
+          "preview_image": "/daily/2026-12-20/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f517805.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F517829.html",
+          "category": "News",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-20/news/10-7c5dbb5c2c2f7b45.md",
+          "bytes": 4493,
+          "preview_image": "/daily/2026-12-20/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f517829.html/preview.png"
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "url--https%3A%2F%2Fdevelopers.googleblog.com%2Fgo-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity%2F",
+      "path": "docs/public/daily/2026-12-20/assets/url--https_3a_2f_2fdevelopers.googleblog.com_2fgo-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity_2f/preview.png",
+      "bytes": 192571
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-abb0faae79b48aa7ae447cb70adc6da3",
+      "path": "docs/public/daily/2026-12-20/assets/url--aiera.com.cn-abb0faae79b48aa7ae447cb70adc6da3/preview.png",
+      "bytes": 202628
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fnvlabs.github.io%2FSuperSONIC%2F",
+      "path": "docs/public/daily/2026-12-20/assets/url--https_3a_2f_2fnvlabs.github.io_2fSuperSONIC_2f/preview.png",
+      "bytes": 986270
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.anthropic.com%2Fnews%2Fsafeguards",
+      "path": "docs/public/daily/2026-12-20/assets/url--https_3a_2f_2fwww.anthropic.com_2fnews_2fsafeguards/preview.png",
+      "bytes": 699432
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F517864.html",
+      "path": "docs/public/daily/2026-12-20/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f517864.html/preview.png",
+      "bytes": 713814
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Ffinance.sina.com.cn%2Ftech%2Fshenji%2F2026-12-19%2Fdoc-inkerrvq5561515.shtml",
+      "path": "docs/public/daily/2026-12-20/assets/url--https_3a_2f_2ffinance.sina.com.cn_2ftech_2fshenji_2f2026-12-19_2fdoc-inkerrvq5561515.shtml/preview.png",
+      "bytes": 223125
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Ftheaiinsider.tech%2F2026%2F12%2F18%2Fmira-muratis-thinking-machines-lab-opens-a-public-preview-of-its-real-time-ai-model-inkling-interaction%2F",
+      "path": "docs/public/daily/2026-12-20/assets/url--https_3a_2f_2ftheaiinsider.tech_2f2026_2f12_2f18_2fmira-muratis-thinking-machines-lab-opens-a-public-preview-of-its-real-time-ai-model-inkling-interaction_2f/preview.png",
+      "bytes": 2267955
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.npr.org%2F2026%2F12%2F19%2Fnx-s1-6081685%2Fopenai-anthropic-prioritized-winning-over-safety",
+      "path": "docs/public/daily/2026-12-20/assets/url--https_3a_2f_2fwww.npr.org_2f2026_2f12_2f19_2fnx-s1-6081685_2fopenai-anthropic-prioritized-winning-over-safety/preview.png",
+      "bytes": 1276827
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F517805.html",
+      "path": "docs/public/daily/2026-12-20/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f517805.html/preview.png",
+      "bytes": 108561
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F517829.html",
+      "path": "docs/public/daily/2026-12-20/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f517829.html/preview.png",
+      "bytes": 237055
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-12-20T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 0,
+    "news_count": 10,
+    "selected_total": 10,
+    "paper_capacity": 10,
+    "news_capacity": 10
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
