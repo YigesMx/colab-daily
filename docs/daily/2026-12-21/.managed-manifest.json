@@ -1,0 +1,171 @@
+{
+  "schema_version": 3,
+  "quota_contract": "two-track-v4",
+  "quota_revision": "independent10",
+  "cycle_id": "daily-2026-12-21",
+  "display_date": "2026-12-21",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": [
+        {
+          "candidate_id": "url--aiera.com.cn-5660213f89dfb2da4fcaaac92fd2d4a3",
+          "category": "Paper",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-21/paper/01-855d5dc984b61fd5.md",
+          "bytes": 12774,
+          "preview_image": "/daily/2026-12-21/assets/url--aiera.com.cn-5660213f89dfb2da4fcaaac92fd2d4a3/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-12-20-8",
+          "category": "Paper",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-21/paper/02-62334b11a660ec07.md",
+          "bytes": 10893,
+          "preview_image": "/daily/2026-12-21/assets/url--https_3a_2f_2fwww.jiqizhixin.com_2farticles_2f2026-12-20-8/preview.png"
+        }
+      ]
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-12-20-4",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-21/news/01-c79e2bbd9d1fee45.md",
+          "bytes": 5555,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-6343d53efc33342a352ef96d2442f1a2",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-21/news/02-e11a4198bffb000a.md",
+          "bytes": 5573,
+          "preview_image": "/daily/2026-12-21/assets/url--aiera.com.cn-6343d53efc33342a352ef96d2442f1a2/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fthe-decoder.com%2Fopenai-launches-skydive-to-let-chatgpt-control-computers-via-live-video%2F",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-21/news/03-eb401c0fedc5d7ed.md",
+          "bytes": 4915,
+          "preview_image": "/daily/2026-12-21/assets/url--https_3a_2f_2fthe-decoder.com_2fopenai-launches-skydive-to-let-chatgpt-control-computers-via-live-video_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-63de61ef1987f4bf3d9bb1f508df6d9e",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-21/news/04-08fdc676133785bf.md",
+          "bytes": 5082,
+          "preview_image": "/daily/2026-12-21/assets/url--aiera.com.cn-63de61ef1987f4bf3d9bb1f508df6d9e/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fopenai.com%2Findex%2Ffaster-inference-with-etched",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-21/news/05-ad4be7d7d86ff307.md",
+          "bytes": 4079,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-20%2Fdoc-inkeufkp9735006.shtml",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-21/news/06-f5a0547e873d0ced.md",
+          "bytes": 5111,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-12-20-7",
+          "category": "News",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-21/news/07-ecb7a17be6f97c70.md",
+          "bytes": 5398,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Ffinance.yahoo.com%2Ftechnology%2Fai%2Farticles%2Famazon-robot-built-household-chores-141509839.html",
+          "category": "News",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-21/news/08-9fc19a8169d0005b.md",
+          "bytes": 4992,
+          "preview_image": "/daily/2026-12-21/assets/url--https_3a_2f_2ffinance.yahoo.com_2ftechnology_2fai_2farticles_2famazon-robot-built-household-chores-141509839.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.ithome.com%2F1%2F044%2F790.htm",
+          "category": "News",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-21/news/09-d35a65a573e3ece2.md",
+          "bytes": 4386,
+          "preview_image": "/daily/2026-12-21/assets/url--https_3a_2f_2fwww.ithome.com_2f1_2f044_2f790.htm/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.askwhys.com%2Fhorizon-opens-holoworld-on-december-18-five-robot-modules-from-eyes-to-agent-in-one-open-stack%2F",
+          "category": "News",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-21/news/10-5da991ceacfb2f0b.md",
+          "bytes": 5154,
+          "preview_image": "/daily/2026-12-21/assets/url--https_3a_2f_2fwww.askwhys.com_2fhorizon-opens-holoworld-on-december-18-five-robot-modules-from-eyes-to-agent-in-one-open-stack_2f/preview.png"
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "url--aiera.com.cn-5660213f89dfb2da4fcaaac92fd2d4a3",
+      "path": "docs/public/daily/2026-12-21/assets/url--aiera.com.cn-5660213f89dfb2da4fcaaac92fd2d4a3/preview.png",
+      "bytes": 242655
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-12-20-8",
+      "path": "docs/public/daily/2026-12-21/assets/url--https_3a_2f_2fwww.jiqizhixin.com_2farticles_2f2026-12-20-8/preview.png",
+      "bytes": 223488
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-6343d53efc33342a352ef96d2442f1a2",
+      "path": "docs/public/daily/2026-12-21/assets/url--aiera.com.cn-6343d53efc33342a352ef96d2442f1a2/preview.png",
+      "bytes": 31474
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fthe-decoder.com%2Fopenai-launches-skydive-to-let-chatgpt-control-computers-via-live-video%2F",
+      "path": "docs/public/daily/2026-12-21/assets/url--https_3a_2f_2fthe-decoder.com_2fopenai-launches-skydive-to-let-chatgpt-control-computers-via-live-video_2f/preview.png",
+      "bytes": 381521
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-63de61ef1987f4bf3d9bb1f508df6d9e",
+      "path": "docs/public/daily/2026-12-21/assets/url--aiera.com.cn-63de61ef1987f4bf3d9bb1f508df6d9e/preview.png",
+      "bytes": 1670710
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Ffinance.yahoo.com%2Ftechnology%2Fai%2Farticles%2Famazon-robot-built-household-chores-141509839.html",
+      "path": "docs/public/daily/2026-12-21/assets/url--https_3a_2f_2ffinance.yahoo.com_2ftechnology_2fai_2farticles_2famazon-robot-built-household-chores-141509839.html/preview.png",
+      "bytes": 794220
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.ithome.com%2F1%2F044%2F790.htm",
+      "path": "docs/public/daily/2026-12-21/assets/url--https_3a_2f_2fwww.ithome.com_2f1_2f044_2f790.htm/preview.png",
+      "bytes": 1067327
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.askwhys.com%2Fhorizon-opens-holoworld-on-december-18-five-robot-modules-from-eyes-to-agent-in-one-open-stack%2F",
+      "path": "docs/public/daily/2026-12-21/assets/url--https_3a_2f_2fwww.askwhys.com_2fhorizon-opens-holoworld-on-december-18-five-robot-modules-from-eyes-to-agent-in-one-open-stack_2f/preview.png",
+      "bytes": 63687
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-12-21T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 2,
+    "news_count": 10,
+    "selected_total": 12,
+    "paper_capacity": 10,
+    "news_capacity": 10
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
