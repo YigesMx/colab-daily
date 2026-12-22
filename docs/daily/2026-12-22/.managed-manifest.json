@@ -1,0 +1,280 @@
+{
+  "schema_version": 3,
+  "quota_contract": "two-track-v4",
+  "quota_revision": "independent10",
+  "cycle_id": "daily-2026-12-22",
+  "display_date": "2026-12-22",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": [
+        {
+          "candidate_id": "arxiv--2612.28879",
+          "category": "Paper",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-22/paper/01-0d502911bec15895.md",
+          "bytes": 9552,
+          "preview_image": "/daily/2026-12-22/assets/arxiv--2612.28879/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.29536",
+          "category": "Paper",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-22/paper/02-c3b41a3616e17b95.md",
+          "bytes": 8563,
+          "preview_image": "/daily/2026-12-22/assets/arxiv--2612.29536/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.31359",
+          "category": "Paper",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-22/paper/03-404b85600f0fc09d.md",
+          "bytes": 7496,
+          "preview_image": "/daily/2026-12-22/assets/arxiv--2612.31359/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.31345",
+          "category": "Paper",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-22/paper/04-afdf1b4672ea5bc3.md",
+          "bytes": 8244,
+          "preview_image": "/daily/2026-12-22/assets/arxiv--2612.31345/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.30834",
+          "category": "Paper",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-22/paper/05-9c181ee7db14665a.md",
+          "bytes": 8079,
+          "preview_image": "/daily/2026-12-22/assets/arxiv--2612.30834/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.29867",
+          "category": "Paper",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-22/paper/06-2529e96f40890af0.md",
+          "bytes": 8004,
+          "preview_image": "/daily/2026-12-22/assets/arxiv--2612.29867/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.29980",
+          "category": "Paper",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-22/paper/07-0f36c6883c2c894d.md",
+          "bytes": 8310,
+          "preview_image": "/daily/2026-12-22/assets/arxiv--2612.29980/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.30082",
+          "category": "Paper",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-22/paper/08-19f37a93294c3682.md",
+          "bytes": 7308,
+          "preview_image": "/daily/2026-12-22/assets/arxiv--2612.30082/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.30215",
+          "category": "Paper",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-22/paper/09-d967d5d992966be4.md",
+          "bytes": 8493,
+          "preview_image": "/daily/2026-12-22/assets/arxiv--2612.30215/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.29589",
+          "category": "Paper",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-22/paper/10-f11cacd504523725.md",
+          "bytes": 10159,
+          "preview_image": "/daily/2026-12-22/assets/arxiv--2612.29589/preview.png"
+        }
+      ]
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--azure.microsoft.com-aac28601f5be19b9897b9fb92a49f2c0",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-22/news/01-3d7d37bc3dfcf6bb.md",
+          "bytes": 7809,
+          "preview_image": "/daily/2026-12-22/assets/url--azure.microsoft.com-aac28601f5be19b9897b9fb92a49f2c0/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F518286.html",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-22/news/02-3ee8271b7b3c688b.md",
+          "bytes": 6232,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-a4235cda29f12fd53a59715b368d94ce",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-22/news/03-a0353dba5dde6560.md",
+          "bytes": 6854,
+          "preview_image": "/daily/2026-12-22/assets/url--aiera.com.cn-a4235cda29f12fd53a59715b368d94ce/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F518018.html",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-22/news/04-ef70a390d9a78c60.md",
+          "bytes": 7008,
+          "preview_image": "/daily/2026-12-22/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f518018.html/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-6c9c3f87456d7144108e507d45fe9210",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-22/news/05-074991950d1d6a65.md",
+          "bytes": 5852,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.techmeme.com%2F261221%2Fp26",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-22/news/06-ea0839bab9fdf19a.md",
+          "bytes": 5275,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.chinadaily.com.cn%2Fa%2F202612%2F21%2FWS6b290737e4b03ebf851a399b.html",
+          "category": "News",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-22/news/07-57575aff2b46d141.md",
+          "bytes": 6196,
+          "preview_image": "/daily/2026-12-22/assets/url--https_3a_2f_2fwww.chinadaily.com.cn_2fa_2f202612_2f21_2fWS6b290737e4b03ebf851a399b.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-12-21-10",
+          "category": "News",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-22/news/08-579610cede0f1396.md",
+          "bytes": 4450,
+          "preview_image": "/daily/2026-12-22/assets/url--https_3a_2f_2fwww.jiqizhixin.com_2farticles_2f2026-12-21-10/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F518186.html",
+          "category": "News",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-22/news/09-065298fd57d79dc5.md",
+          "bytes": 6425,
+          "preview_image": "/daily/2026-12-22/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f518186.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Ffreshweights.com%2Flaunch%2Fzdtaichu5-1-4b-open-embodied-model-that-plans-writes-robot-code-and%2F",
+          "category": "News",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-22/news/10-af1fd7d8d66b9407.md",
+          "bytes": 5926,
+          "preview_image": "/daily/2026-12-22/assets/url--https_3a_2f_2ffreshweights.com_2flaunch_2fzdtaichu5-1-4b-open-embodied-model-that-plans-writes-robot-code-and_2f/preview.png"
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "arxiv--2612.28879",
+      "path": "docs/public/daily/2026-12-22/assets/arxiv--2612.28879/preview.png",
+      "bytes": 131468
+    },
+    {
+      "candidate_id": "arxiv--2612.29536",
+      "path": "docs/public/daily/2026-12-22/assets/arxiv--2612.29536/preview.png",
+      "bytes": 424543
+    },
+    {
+      "candidate_id": "arxiv--2612.31359",
+      "path": "docs/public/daily/2026-12-22/assets/arxiv--2612.31359/preview.png",
+      "bytes": 247279
+    },
+    {
+      "candidate_id": "arxiv--2612.31345",
+      "path": "docs/public/daily/2026-12-22/assets/arxiv--2612.31345/preview.png",
+      "bytes": 688089
+    },
+    {
+      "candidate_id": "arxiv--2612.30834",
+      "path": "docs/public/daily/2026-12-22/assets/arxiv--2612.30834/preview.png",
+      "bytes": 389732
+    },
+    {
+      "candidate_id": "arxiv--2612.29867",
+      "path": "docs/public/daily/2026-12-22/assets/arxiv--2612.29867/preview.png",
+      "bytes": 147606
+    },
+    {
+      "candidate_id": "arxiv--2612.29980",
+      "path": "docs/public/daily/2026-12-22/assets/arxiv--2612.29980/preview.png",
+      "bytes": 709427
+    },
+    {
+      "candidate_id": "arxiv--2612.30082",
+      "path": "docs/public/daily/2026-12-22/assets/arxiv--2612.30082/preview.png",
+      "bytes": 287604
+    },
+    {
+      "candidate_id": "arxiv--2612.30215",
+      "path": "docs/public/daily/2026-12-22/assets/arxiv--2612.30215/preview.png",
+      "bytes": 1419703
+    },
+    {
+      "candidate_id": "arxiv--2612.29589",
+      "path": "docs/public/daily/2026-12-22/assets/arxiv--2612.29589/preview.png",
+      "bytes": 140495
+    },
+    {
+      "candidate_id": "url--azure.microsoft.com-aac28601f5be19b9897b9fb92a49f2c0",
+      "path": "docs/public/daily/2026-12-22/assets/url--azure.microsoft.com-aac28601f5be19b9897b9fb92a49f2c0/preview.png",
+      "bytes": 2562670
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-a4235cda29f12fd53a59715b368d94ce",
+      "path": "docs/public/daily/2026-12-22/assets/url--aiera.com.cn-a4235cda29f12fd53a59715b368d94ce/preview.png",
+      "bytes": 86731
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F518018.html",
+      "path": "docs/public/daily/2026-12-22/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f518018.html/preview.png",
+      "bytes": 1184724
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.chinadaily.com.cn%2Fa%2F202612%2F21%2FWS6b290737e4b03ebf851a399b.html",
+      "path": "docs/public/daily/2026-12-22/assets/url--https_3a_2f_2fwww.chinadaily.com.cn_2fa_2f202612_2f21_2fWS6b290737e4b03ebf851a399b.html/preview.png",
+      "bytes": 666331
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-12-21-10",
+      "path": "docs/public/daily/2026-12-22/assets/url--https_3a_2f_2fwww.jiqizhixin.com_2farticles_2f2026-12-21-10/preview.png",
+      "bytes": 176296
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F518186.html",
+      "path": "docs/public/daily/2026-12-22/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f518186.html/preview.png",
+      "bytes": 213470
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Ffreshweights.com%2Flaunch%2Fzdtaichu5-1-4b-open-embodied-model-that-plans-writes-robot-code-and%2F",
+      "path": "docs/public/daily/2026-12-22/assets/url--https_3a_2f_2ffreshweights.com_2flaunch_2fzdtaichu5-1-4b-open-embodied-model-that-plans-writes-robot-code-and_2f/preview.png",
+      "bytes": 31342
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-12-22T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 10,
+    "news_count": 10,
+    "selected_total": 20,
+    "paper_capacity": 10,
+    "news_capacity": 10
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
