@@ -1,0 +1,290 @@
+{
+  "schema_version": 3,
+  "quota_contract": "two-track-v4",
+  "quota_revision": "independent10",
+  "cycle_id": "daily-2026-12-23",
+  "display_date": "2026-12-23",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": [
+        {
+          "candidate_id": "arxiv--2612.31577",
+          "category": "Paper",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-23/paper/01-1cb7530587527bd7.md",
+          "bytes": 6098,
+          "preview_image": "/daily/2026-12-23/assets/arxiv--2612.31577/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.34257",
+          "category": "Paper",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-23/paper/02-bfb0a909691b233f.md",
+          "bytes": 5905,
+          "preview_image": "/daily/2026-12-23/assets/arxiv--2612.34257/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.34276",
+          "category": "Paper",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-23/paper/03-4a72fbc921414dc4.md",
+          "bytes": 5821,
+          "preview_image": "/daily/2026-12-23/assets/arxiv--2612.34276/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.32502",
+          "category": "Paper",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-23/paper/04-164f8306c157438e.md",
+          "bytes": 5051,
+          "preview_image": "/daily/2026-12-23/assets/arxiv--2612.32502/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.29342",
+          "category": "Paper",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-23/paper/05-b2a0278c7694f56e.md",
+          "bytes": 6199,
+          "preview_image": "/daily/2026-12-23/assets/arxiv--2612.29342/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.32909",
+          "category": "Paper",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-23/paper/06-896a9e39b753f6e2.md",
+          "bytes": 5730,
+          "preview_image": "/daily/2026-12-23/assets/arxiv--2612.32909/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.33800",
+          "category": "Paper",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-23/paper/07-c180bad45aa29d8b.md",
+          "bytes": 5674,
+          "preview_image": "/daily/2026-12-23/assets/arxiv--2612.33800/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.35449",
+          "category": "Paper",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-23/paper/08-68149491197d4694.md",
+          "bytes": 6054,
+          "preview_image": "/daily/2026-12-23/assets/arxiv--2612.35449/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.32619",
+          "category": "Paper",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-23/paper/09-4546274a0c534a1c.md",
+          "bytes": 5193,
+          "preview_image": "/daily/2026-12-23/assets/arxiv--2612.32619/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.31969",
+          "category": "Paper",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-23/paper/10-f93105792d40d923.md",
+          "bytes": 5873,
+          "preview_image": "/daily/2026-12-23/assets/arxiv--2612.31969/preview.png"
+        }
+      ]
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F518477.html",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-23/news/01-1a046d28278ccab5.md",
+          "bytes": 5774,
+          "preview_image": "/daily/2026-12-23/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f518477.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.anthropic.com%2Fnews%2Fpiloting-a-speed-limit",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-23/news/02-d00459282aab67fd.md",
+          "bytes": 4999,
+          "preview_image": "/daily/2026-12-23/assets/url--https_3a_2f_2fwww.anthropic.com_2fnews_2fpiloting-a-speed-limit/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fopenai.com%2Findex%2Fintroducing-gpt-6-2-cyber",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-23/news/03-ea6ddc08063b5cec.md",
+          "bytes": 4897,
+          "preview_image": "/daily/2026-12-23/assets/url--https_3a_2f_2fopenai.com_2findex_2fintroducing-gpt-6-2-cyber/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.anthropic.com%2Fnews%2Fupdating-claudes-constitution",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-23/news/04-6a30a09bddeb2c35.md",
+          "bytes": 4520,
+          "preview_image": "/daily/2026-12-23/assets/url--https_3a_2f_2fwww.anthropic.com_2fnews_2fupdating-claudes-constitution/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.anthropic.com%2Fresearch%2Fai-changing-ai-research",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-23/news/05-26cb6d6b5bb8d516.md",
+          "bytes": 5096,
+          "preview_image": "/daily/2026-12-23/assets/url--https_3a_2f_2fwww.anthropic.com_2fresearch_2fai-changing-ai-research/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-87269b950c1180f08c3829fe874c8617",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-23/news/06-04c7cfafc410531b.md",
+          "bytes": 5250,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.figure.ai%2Fnews%2Fintroducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+          "category": "News",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-23/news/07-b4338d406cf59479.md",
+          "bytes": 4248,
+          "preview_image": "/daily/2026-12-23/assets/url--https_3a_2f_2fwww.figure.ai_2fnews_2fintroducing-the-loop-real-world-reinforcement-learning-at-fleet-scale/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-d969e70494884c2e8679b691afc82ba7",
+          "category": "News",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-23/news/08-eb438994ddba1832.md",
+          "bytes": 5253,
+          "preview_image": "/daily/2026-12-23/assets/url--aiera.com.cn-d969e70494884c2e8679b691afc82ba7/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fsiliconangle.com%2F2026%2F12%2F22%2Fmoonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work%2F",
+          "category": "News",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-23/news/09-163cd9a6d9792cd3.md",
+          "bytes": 4978,
+          "preview_image": "/daily/2026-12-23/assets/url--https_3a_2f_2fsiliconangle.com_2f2026_2f12_2f22_2fmoonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fmistral.ai%2Fnews%2Fmistral-discovery%2F",
+          "category": "News",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-23/news/10-baada87f2278255a.md",
+          "bytes": 4803,
+          "preview_image": "/daily/2026-12-23/assets/url--https_3a_2f_2fmistral.ai_2fnews_2fmistral-discovery_2f/preview.png"
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "arxiv--2612.31577",
+      "path": "docs/public/daily/2026-12-23/assets/arxiv--2612.31577/preview.png",
+      "bytes": 121469
+    },
+    {
+      "candidate_id": "arxiv--2612.34257",
+      "path": "docs/public/daily/2026-12-23/assets/arxiv--2612.34257/preview.png",
+      "bytes": 1006176
+    },
+    {
+      "candidate_id": "arxiv--2612.34276",
+      "path": "docs/public/daily/2026-12-23/assets/arxiv--2612.34276/preview.png",
+      "bytes": 594794
+    },
+    {
+      "candidate_id": "arxiv--2612.32502",
+      "path": "docs/public/daily/2026-12-23/assets/arxiv--2612.32502/preview.png",
+      "bytes": 305397
+    },
+    {
+      "candidate_id": "arxiv--2612.29342",
+      "path": "docs/public/daily/2026-12-23/assets/arxiv--2612.29342/preview.png",
+      "bytes": 345239
+    },
+    {
+      "candidate_id": "arxiv--2612.32909",
+      "path": "docs/public/daily/2026-12-23/assets/arxiv--2612.32909/preview.png",
+      "bytes": 403789
+    },
+    {
+      "candidate_id": "arxiv--2612.33800",
+      "path": "docs/public/daily/2026-12-23/assets/arxiv--2612.33800/preview.png",
+      "bytes": 151745
+    },
+    {
+      "candidate_id": "arxiv--2612.35449",
+      "path": "docs/public/daily/2026-12-23/assets/arxiv--2612.35449/preview.png",
+      "bytes": 659616
+    },
+    {
+      "candidate_id": "arxiv--2612.32619",
+      "path": "docs/public/daily/2026-12-23/assets/arxiv--2612.32619/preview.png",
+      "bytes": 1313015
+    },
+    {
+      "candidate_id": "arxiv--2612.31969",
+      "path": "docs/public/daily/2026-12-23/assets/arxiv--2612.31969/preview.png",
+      "bytes": 1381538
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F518477.html",
+      "path": "docs/public/daily/2026-12-23/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f518477.html/preview.png",
+      "bytes": 459027
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.anthropic.com%2Fnews%2Fpiloting-a-speed-limit",
+      "path": "docs/public/daily/2026-12-23/assets/url--https_3a_2f_2fwww.anthropic.com_2fnews_2fpiloting-a-speed-limit/preview.png",
+      "bytes": 668041
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fopenai.com%2Findex%2Fintroducing-gpt-6-2-cyber",
+      "path": "docs/public/daily/2026-12-23/assets/url--https_3a_2f_2fopenai.com_2findex_2fintroducing-gpt-6-2-cyber/preview.png",
+      "bytes": 1112277
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.anthropic.com%2Fnews%2Fupdating-claudes-constitution",
+      "path": "docs/public/daily/2026-12-23/assets/url--https_3a_2f_2fwww.anthropic.com_2fnews_2fupdating-claudes-constitution/preview.png",
+      "bytes": 4428395
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.anthropic.com%2Fresearch%2Fai-changing-ai-research",
+      "path": "docs/public/daily/2026-12-23/assets/url--https_3a_2f_2fwww.anthropic.com_2fresearch_2fai-changing-ai-research/preview.png",
+      "bytes": 895549
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.figure.ai%2Fnews%2Fintroducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+      "path": "docs/public/daily/2026-12-23/assets/url--https_3a_2f_2fwww.figure.ai_2fnews_2fintroducing-the-loop-real-world-reinforcement-learning-at-fleet-scale/preview.png",
+      "bytes": 847222
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-d969e70494884c2e8679b691afc82ba7",
+      "path": "docs/public/daily/2026-12-23/assets/url--aiera.com.cn-d969e70494884c2e8679b691afc82ba7/preview.png",
+      "bytes": 239174
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fsiliconangle.com%2F2026%2F12%2F22%2Fmoonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work%2F",
+      "path": "docs/public/daily/2026-12-23/assets/url--https_3a_2f_2fsiliconangle.com_2f2026_2f12_2f22_2fmoonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work_2f/preview.png",
+      "bytes": 452275
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fmistral.ai%2Fnews%2Fmistral-discovery%2F",
+      "path": "docs/public/daily/2026-12-23/assets/url--https_3a_2f_2fmistral.ai_2fnews_2fmistral-discovery_2f/preview.png",
+      "bytes": 4126040
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-12-23T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 10,
+    "news_count": 10,
+    "selected_total": 20,
+    "paper_capacity": 10,
+    "news_capacity": 10
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
