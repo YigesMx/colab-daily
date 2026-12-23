@@ -1,0 +1,285 @@
+{
+  "schema_version": 3,
+  "quota_contract": "two-track-v4",
+  "quota_revision": "independent10",
+  "cycle_id": "daily-2026-12-24",
+  "display_date": "2026-12-24",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": [
+        {
+          "candidate_id": "arxiv--2612.35514",
+          "category": "Paper",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-24/paper/01-cbd58800eba8f0d5.md",
+          "bytes": 6650,
+          "preview_image": "/daily/2026-12-24/assets/arxiv--2612.35514/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.35592",
+          "category": "Paper",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-24/paper/02-f71eadf54713d359.md",
+          "bytes": 6111,
+          "preview_image": "/daily/2026-12-24/assets/arxiv--2612.35592/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.36783",
+          "category": "Paper",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-24/paper/03-28db301d64797d91.md",
+          "bytes": 6200,
+          "preview_image": "/daily/2026-12-24/assets/arxiv--2612.36783/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.36281",
+          "category": "Paper",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-24/paper/04-73467a9261eb1beb.md",
+          "bytes": 6753,
+          "preview_image": "/daily/2026-12-24/assets/arxiv--2612.36281/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.37691",
+          "category": "Paper",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-24/paper/05-2aa273847e6c1fdc.md",
+          "bytes": 6849,
+          "preview_image": "/daily/2026-12-24/assets/arxiv--2612.37691/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.31345",
+          "category": "Paper",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-24/paper/06-afdf1b4672ea5bc3.md",
+          "bytes": 6242,
+          "preview_image": "/daily/2026-12-24/assets/arxiv--2612.31345/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.35975",
+          "category": "Paper",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-24/paper/07-094c19d88ed15ebe.md",
+          "bytes": 5948,
+          "preview_image": "/daily/2026-12-24/assets/arxiv--2612.35975/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.36166",
+          "category": "Paper",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-24/paper/08-7843dfc11d889916.md",
+          "bytes": 6136,
+          "preview_image": "/daily/2026-12-24/assets/arxiv--2612.36166/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.36391",
+          "category": "Paper",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-24/paper/09-21bcabeb019ad7e7.md",
+          "bytes": 6898,
+          "preview_image": "/daily/2026-12-24/assets/arxiv--2612.36391/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.37754",
+          "category": "Paper",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-24/paper/10-082c1d9e177f82ef.md",
+          "bytes": 6958,
+          "preview_image": "/daily/2026-12-24/assets/arxiv--2612.37754/preview.png"
+        }
+      ]
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--aiera.com.cn-24b6378fdf1aaad0de1ba9f189b006c2",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-24/news/01-2f32659a601fdeda.md",
+          "bytes": 9021,
+          "preview_image": "/daily/2026-12-24/assets/url--aiera.com.cn-24b6378fdf1aaad0de1ba9f189b006c2/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-219271f15ce7d081e784f5aadb7c42c6",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-24/news/02-fae3596663064b77.md",
+          "bytes": 6327,
+          "preview_image": "/daily/2026-12-24/assets/url--aiera.com.cn-219271f15ce7d081e784f5aadb7c42c6/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fdeepmind.google%2Fblog%2Fbringing-real-time-security-oversight-to-ai-agents%2F",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-24/news/03-4a7fe29242725c60.md",
+          "bytes": 4551,
+          "preview_image": "/daily/2026-12-24/assets/url--https_3a_2f_2fdeepmind.google_2fblog_2fbringing-real-time-security-oversight-to-ai-agents_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--theaiinsider.tech-3a60856818bbb33ab8620444de06134b",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-24/news/04-eb6bbd55e6a4030d.md",
+          "bytes": 6863,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-2bcb9d9e7e09b3c4ccc191954be27f75",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-24/news/05-bbf5112a5058d7c8.md",
+          "bytes": 6031,
+          "preview_image": "/daily/2026-12-24/assets/url--aiera.com.cn-2bcb9d9e7e09b3c4ccc191954be27f75/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.anthropic.com%2Fresearch%2Foss-scanner-dec-2026",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-24/news/06-ea9c9494786824e8.md",
+          "bytes": 5870,
+          "preview_image": "/daily/2026-12-24/assets/url--https_3a_2f_2fwww.anthropic.com_2fresearch_2foss-scanner-dec-2026/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-12-23-6",
+          "category": "News",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-24/news/07-8d46758bd27bdf00.md",
+          "bytes": 5977,
+          "preview_image": "/daily/2026-12-24/assets/url--https_3a_2f_2fwww.jiqizhixin.com_2farticles_2f2026-12-23-6/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fabout.fb.com%2Fnews%2F2026%2F12%2Fmuse-network-connect-your-muses-and-get-more-done-together%2F",
+          "category": "News",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-24/news/08-4d044dbcac78f319.md",
+          "bytes": 4385,
+          "preview_image": "/daily/2026-12-24/assets/url--https_3a_2f_2fabout.fb.com_2fnews_2f2026_2f12_2fmuse-network-connect-your-muses-and-get-more-done-together_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Ftechnode.com%2F2026%2F12%2F23%2Ftencent-launches-hy-world-3-to-turn-images-into-editable-3d-worlds%2F",
+          "category": "News",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-24/news/09-2b532f20c4617e96.md",
+          "bytes": 4900,
+          "preview_image": "/daily/2026-12-24/assets/url--https_3a_2f_2ftechnode.com_2f2026_2f12_2f23_2ftencent-launches-hy-world-3-to-turn-images-into-editable-3d-worlds_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-6862134df8eeb8822fc6a4b7a0ccbf80",
+          "category": "News",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-24/news/10-b0ef469900b80bd9.md",
+          "bytes": 6670,
+          "preview_image": null
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "arxiv--2612.35514",
+      "path": "docs/public/daily/2026-12-24/assets/arxiv--2612.35514/preview.png",
+      "bytes": 5365475
+    },
+    {
+      "candidate_id": "arxiv--2612.35592",
+      "path": "docs/public/daily/2026-12-24/assets/arxiv--2612.35592/preview.png",
+      "bytes": 1660708
+    },
+    {
+      "candidate_id": "arxiv--2612.36783",
+      "path": "docs/public/daily/2026-12-24/assets/arxiv--2612.36783/preview.png",
+      "bytes": 133174
+    },
+    {
+      "candidate_id": "arxiv--2612.36281",
+      "path": "docs/public/daily/2026-12-24/assets/arxiv--2612.36281/preview.png",
+      "bytes": 327923
+    },
+    {
+      "candidate_id": "arxiv--2612.37691",
+      "path": "docs/public/daily/2026-12-24/assets/arxiv--2612.37691/preview.png",
+      "bytes": 329831
+    },
+    {
+      "candidate_id": "arxiv--2612.31345",
+      "path": "docs/public/daily/2026-12-24/assets/arxiv--2612.31345/preview.png",
+      "bytes": 492833
+    },
+    {
+      "candidate_id": "arxiv--2612.35975",
+      "path": "docs/public/daily/2026-12-24/assets/arxiv--2612.35975/preview.png",
+      "bytes": 638553
+    },
+    {
+      "candidate_id": "arxiv--2612.36166",
+      "path": "docs/public/daily/2026-12-24/assets/arxiv--2612.36166/preview.png",
+      "bytes": 2314722
+    },
+    {
+      "candidate_id": "arxiv--2612.36391",
+      "path": "docs/public/daily/2026-12-24/assets/arxiv--2612.36391/preview.png",
+      "bytes": 601946
+    },
+    {
+      "candidate_id": "arxiv--2612.37754",
+      "path": "docs/public/daily/2026-12-24/assets/arxiv--2612.37754/preview.png",
+      "bytes": 584132
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-24b6378fdf1aaad0de1ba9f189b006c2",
+      "path": "docs/public/daily/2026-12-24/assets/url--aiera.com.cn-24b6378fdf1aaad0de1ba9f189b006c2/preview.png",
+      "bytes": 3644779
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-219271f15ce7d081e784f5aadb7c42c6",
+      "path": "docs/public/daily/2026-12-24/assets/url--aiera.com.cn-219271f15ce7d081e784f5aadb7c42c6/preview.png",
+      "bytes": 4139412
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fdeepmind.google%2Fblog%2Fbringing-real-time-security-oversight-to-ai-agents%2F",
+      "path": "docs/public/daily/2026-12-24/assets/url--https_3a_2f_2fdeepmind.google_2fblog_2fbringing-real-time-security-oversight-to-ai-agents_2f/preview.png",
+      "bytes": 356457
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-2bcb9d9e7e09b3c4ccc191954be27f75",
+      "path": "docs/public/daily/2026-12-24/assets/url--aiera.com.cn-2bcb9d9e7e09b3c4ccc191954be27f75/preview.png",
+      "bytes": 668041
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.anthropic.com%2Fresearch%2Foss-scanner-dec-2026",
+      "path": "docs/public/daily/2026-12-24/assets/url--https_3a_2f_2fwww.anthropic.com_2fresearch_2foss-scanner-dec-2026/preview.png",
+      "bytes": 1395314
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-12-23-6",
+      "path": "docs/public/daily/2026-12-24/assets/url--https_3a_2f_2fwww.jiqizhixin.com_2farticles_2f2026-12-23-6/preview.png",
+      "bytes": 867477
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fabout.fb.com%2Fnews%2F2026%2F12%2Fmuse-network-connect-your-muses-and-get-more-done-together%2F",
+      "path": "docs/public/daily/2026-12-24/assets/url--https_3a_2f_2fabout.fb.com_2fnews_2f2026_2f12_2fmuse-network-connect-your-muses-and-get-more-done-together_2f/preview.png",
+      "bytes": 385233
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Ftechnode.com%2F2026%2F12%2F23%2Ftencent-launches-hy-world-3-to-turn-images-into-editable-3d-worlds%2F",
+      "path": "docs/public/daily/2026-12-24/assets/url--https_3a_2f_2ftechnode.com_2f2026_2f12_2f23_2ftencent-launches-hy-world-3-to-turn-images-into-editable-3d-worlds_2f/preview.png",
+      "bytes": 472415
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-12-24T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 10,
+    "news_count": 10,
+    "selected_total": 20,
+    "paper_capacity": 10,
+    "news_capacity": 10
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
