@@ -1,0 +1,285 @@
+{
+  "schema_version": 3,
+  "quota_contract": "two-track-v4",
+  "quota_revision": "independent10",
+  "cycle_id": "daily-2026-12-25",
+  "display_date": "2026-12-25",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": [
+        {
+          "candidate_id": "arxiv--2612.38306",
+          "category": "Paper",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-25/paper/01-e1636e268c4e3307.md",
+          "bytes": 9872,
+          "preview_image": "/daily/2026-12-25/assets/arxiv--2612.38306/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.34004",
+          "category": "Paper",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-25/paper/02-0c533be16064a560.md",
+          "bytes": 10366,
+          "preview_image": "/daily/2026-12-25/assets/arxiv--2612.34004/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.38982",
+          "category": "Paper",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-25/paper/03-da6900e345da74e5.md",
+          "bytes": 9080,
+          "preview_image": "/daily/2026-12-25/assets/arxiv--2612.38982/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.37079",
+          "category": "Paper",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-25/paper/04-594cba1938d0dfb7.md",
+          "bytes": 8811,
+          "preview_image": "/daily/2026-12-25/assets/arxiv--2612.37079/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.39633",
+          "category": "Paper",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-25/paper/05-f4e04b19ed5edc78.md",
+          "bytes": 8338,
+          "preview_image": "/daily/2026-12-25/assets/arxiv--2612.39633/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.38446",
+          "category": "Paper",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-25/paper/06-366df69de11ba39e.md",
+          "bytes": 9802,
+          "preview_image": "/daily/2026-12-25/assets/arxiv--2612.38446/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.39768",
+          "category": "Paper",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-25/paper/07-32227018ecef056f.md",
+          "bytes": 9562,
+          "preview_image": "/daily/2026-12-25/assets/arxiv--2612.39768/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.39173",
+          "category": "Paper",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-25/paper/08-65f758d6ac948a12.md",
+          "bytes": 9512,
+          "preview_image": "/daily/2026-12-25/assets/arxiv--2612.39173/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.38358",
+          "category": "Paper",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-25/paper/09-64905f14eb86e869.md",
+          "bytes": 9152,
+          "preview_image": "/daily/2026-12-25/assets/arxiv--2612.38358/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.38641",
+          "category": "Paper",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-25/paper/10-b6bff8a5387e6073.md",
+          "bytes": 10528,
+          "preview_image": "/daily/2026-12-25/assets/arxiv--2612.38641/preview.png"
+        }
+      ]
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.anthropic.com%2Fresearch%2Ftools-for-a-golden-library",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-25/news/01-c873aa67ff68882f.md",
+          "bytes": 6444,
+          "preview_image": "/daily/2026-12-25/assets/url--https_3a_2f_2fwww.anthropic.com_2fresearch_2ftools-for-a-golden-library/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fopenai.com%2Findex%2Fopenai-safety-cases-update",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-25/news/02-079a8426776f0126.md",
+          "bytes": 6976,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fopenai.com%2Findex%2Fsurprising-agent-behavior-in-eim1",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-25/news/03-73f0d20cfe977216.md",
+          "bytes": 6311,
+          "preview_image": "/daily/2026-12-25/assets/url--https_3a_2f_2fopenai.com_2findex_2fsurprising-agent-behavior-in-eim1/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fopenai.com%2Findex%2Fanimating-worlds",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-25/news/04-e686774591499912.md",
+          "bytes": 5785,
+          "preview_image": "/daily/2026-12-25/assets/url--https_3a_2f_2fopenai.com_2findex_2fanimating-worlds/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F519293.html",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-25/news/05-23453fce4fe3b11e.md",
+          "bytes": 6746,
+          "preview_image": "/daily/2026-12-25/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f519293.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fmetr.org%2Fblog%2F2026-12-22-anthropic-control-assessment%2F",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-25/news/06-0f7ede5f940cd347.md",
+          "bytes": 9005,
+          "preview_image": "/daily/2026-12-25/assets/url--https_3a_2f_2fmetr.org_2fblog_2f2026-12-22-anthropic-control-assessment_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fhuggingface.co%2Fzai-org%2FGLM-5.4",
+          "category": "News",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-25/news/07-cf8eabaf0ba361e7.md",
+          "bytes": 6074,
+          "preview_image": "/daily/2026-12-25/assets/url--https_3a_2f_2fhuggingface.co_2fzai-org_2fGLM-5.4/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Ftheaiinsider.tech%2F2026%2F12%2F24%2Fcloudflare-reports-3000-surge-in-cyberattack-response-calls-as-hackers-turn-to-autonomous-ai%2F",
+          "category": "News",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-25/news/08-99d2c78165679169.md",
+          "bytes": 6530,
+          "preview_image": "/daily/2026-12-25/assets/url--https_3a_2f_2ftheaiinsider.tech_2f2026_2f12_2f24_2fcloudflare-reports-3000-surge-in-cyberattack-response-calls-as-hackers-turn-to-autonomous-ai_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.ithome.com%2F1%2F046%2F799.htm",
+          "category": "News",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-25/news/09-d3783d5abf350e72.md",
+          "bytes": 5257,
+          "preview_image": "/daily/2026-12-25/assets/url--https_3a_2f_2fwww.ithome.com_2f1_2f046_2f799.htm/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fhuggingface.co%2FFermionResearch%2FNeutrino-2",
+          "category": "News",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-25/news/10-a6a5038350bc6220.md",
+          "bytes": 4437,
+          "preview_image": null
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "arxiv--2612.38306",
+      "path": "docs/public/daily/2026-12-25/assets/arxiv--2612.38306/preview.png",
+      "bytes": 677531
+    },
+    {
+      "candidate_id": "arxiv--2612.34004",
+      "path": "docs/public/daily/2026-12-25/assets/arxiv--2612.34004/preview.png",
+      "bytes": 537731
+    },
+    {
+      "candidate_id": "arxiv--2612.38982",
+      "path": "docs/public/daily/2026-12-25/assets/arxiv--2612.38982/preview.png",
+      "bytes": 163349
+    },
+    {
+      "candidate_id": "arxiv--2612.37079",
+      "path": "docs/public/daily/2026-12-25/assets/arxiv--2612.37079/preview.png",
+      "bytes": 568643
+    },
+    {
+      "candidate_id": "arxiv--2612.39633",
+      "path": "docs/public/daily/2026-12-25/assets/arxiv--2612.39633/preview.png",
+      "bytes": 151042
+    },
+    {
+      "candidate_id": "arxiv--2612.38446",
+      "path": "docs/public/daily/2026-12-25/assets/arxiv--2612.38446/preview.png",
+      "bytes": 355294
+    },
+    {
+      "candidate_id": "arxiv--2612.39768",
+      "path": "docs/public/daily/2026-12-25/assets/arxiv--2612.39768/preview.png",
+      "bytes": 1292111
+    },
+    {
+      "candidate_id": "arxiv--2612.39173",
+      "path": "docs/public/daily/2026-12-25/assets/arxiv--2612.39173/preview.png",
+      "bytes": 610730
+    },
+    {
+      "candidate_id": "arxiv--2612.38358",
+      "path": "docs/public/daily/2026-12-25/assets/arxiv--2612.38358/preview.png",
+      "bytes": 306759
+    },
+    {
+      "candidate_id": "arxiv--2612.38641",
+      "path": "docs/public/daily/2026-12-25/assets/arxiv--2612.38641/preview.png",
+      "bytes": 707548
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.anthropic.com%2Fresearch%2Ftools-for-a-golden-library",
+      "path": "docs/public/daily/2026-12-25/assets/url--https_3a_2f_2fwww.anthropic.com_2fresearch_2ftools-for-a-golden-library/preview.png",
+      "bytes": 704299
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fopenai.com%2Findex%2Fsurprising-agent-behavior-in-eim1",
+      "path": "docs/public/daily/2026-12-25/assets/url--https_3a_2f_2fopenai.com_2findex_2fsurprising-agent-behavior-in-eim1/preview.png",
+      "bytes": 926070
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fopenai.com%2Findex%2Fanimating-worlds",
+      "path": "docs/public/daily/2026-12-25/assets/url--https_3a_2f_2fopenai.com_2findex_2fanimating-worlds/preview.png",
+      "bytes": 1287399
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F519293.html",
+      "path": "docs/public/daily/2026-12-25/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f519293.html/preview.png",
+      "bytes": 678167
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fmetr.org%2Fblog%2F2026-12-22-anthropic-control-assessment%2F",
+      "path": "docs/public/daily/2026-12-25/assets/url--https_3a_2f_2fmetr.org_2fblog_2f2026-12-22-anthropic-control-assessment_2f/preview.png",
+      "bytes": 334838
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fhuggingface.co%2Fzai-org%2FGLM-5.4",
+      "path": "docs/public/daily/2026-12-25/assets/url--https_3a_2f_2fhuggingface.co_2fzai-org_2fGLM-5.4/preview.png",
+      "bytes": 244557
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Ftheaiinsider.tech%2F2026%2F12%2F24%2Fcloudflare-reports-3000-surge-in-cyberattack-response-calls-as-hackers-turn-to-autonomous-ai%2F",
+      "path": "docs/public/daily/2026-12-25/assets/url--https_3a_2f_2ftheaiinsider.tech_2f2026_2f12_2f24_2fcloudflare-reports-3000-surge-in-cyberattack-response-calls-as-hackers-turn-to-autonomous-ai_2f/preview.png",
+      "bytes": 177614
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.ithome.com%2F1%2F046%2F799.htm",
+      "path": "docs/public/daily/2026-12-25/assets/url--https_3a_2f_2fwww.ithome.com_2f1_2f046_2f799.htm/preview.png",
+      "bytes": 257761
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-12-25T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 10,
+    "news_count": 10,
+    "selected_total": 20,
+    "paper_capacity": 10,
+    "news_capacity": 10
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
