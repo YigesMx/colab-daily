@@ -1,0 +1,270 @@
+{
+  "schema_version": 3,
+  "quota_contract": "two-track-v4",
+  "quota_revision": "independent10",
+  "cycle_id": "daily-2026-12-26",
+  "display_date": "2026-12-26",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": [
+        {
+          "candidate_id": "arxiv--2612.40964",
+          "category": "Paper",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-26/paper/01-cc8b566e00e47d4d.md",
+          "bytes": 7945,
+          "preview_image": "/daily/2026-12-26/assets/arxiv--2612.40964/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.41437",
+          "category": "Paper",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-26/paper/02-f4c2391934e1a257.md",
+          "bytes": 8569,
+          "preview_image": "/daily/2026-12-26/assets/arxiv--2612.41437/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.40976",
+          "category": "Paper",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-26/paper/03-f9196b6a5902e862.md",
+          "bytes": 7322,
+          "preview_image": "/daily/2026-12-26/assets/arxiv--2612.40976/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.41454",
+          "category": "Paper",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-26/paper/04-57bb115eca4febff.md",
+          "bytes": 6325,
+          "preview_image": "/daily/2026-12-26/assets/arxiv--2612.41454/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.40796",
+          "category": "Paper",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-26/paper/05-8c04cd15e97fb502.md",
+          "bytes": 5897,
+          "preview_image": "/daily/2026-12-26/assets/arxiv--2612.40796/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.41448",
+          "category": "Paper",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-26/paper/06-4724df6dfb7e77f1.md",
+          "bytes": 6602,
+          "preview_image": "/daily/2026-12-26/assets/arxiv--2612.41448/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.40532",
+          "category": "Paper",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-26/paper/07-e9eb9393f50c430b.md",
+          "bytes": 7145,
+          "preview_image": "/daily/2026-12-26/assets/arxiv--2612.40532/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.40758",
+          "category": "Paper",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-26/paper/08-bc20eae7a6988b41.md",
+          "bytes": 6520,
+          "preview_image": "/daily/2026-12-26/assets/arxiv--2612.40758/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.40699",
+          "category": "Paper",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-26/paper/09-f3520090e1c12dcd.md",
+          "bytes": 6208,
+          "preview_image": "/daily/2026-12-26/assets/arxiv--2612.40699/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.41209",
+          "category": "Paper",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-26/paper/10-0b7780fab0b6c386.md",
+          "bytes": 7572,
+          "preview_image": "/daily/2026-12-26/assets/arxiv--2612.41209/preview.png"
+        }
+      ]
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Fthe-decoder.com%2Fchatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks%2F",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-26/news/01-d0bb77f6311be5dc.md",
+          "bytes": 7281,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-d3ac4c2a5aee1f2507e2dcd402b9d8bf",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-26/news/02-dc827c97b4a92d24.md",
+          "bytes": 9132,
+          "preview_image": "/daily/2026-12-26/assets/url--aiera.com.cn-d3ac4c2a5aee1f2507e2dcd402b9d8bf/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fthe-decoder.com%2Fgemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense%2F",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-26/news/03-bd05687cfa0effc8.md",
+          "bytes": 7092,
+          "preview_image": "/daily/2026-12-26/assets/url--https_3a_2f_2fthe-decoder.com_2fgemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-1b038eef372dafce4bc5f6a5ef9a93e5",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-26/news/04-7e149f0ee78ff0b2.md",
+          "bytes": 8148,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fopenai.com%2Findex%2Fchatgpt-financial-services-updates",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-26/news/05-923dd9622066ab79.md",
+          "bytes": 5713,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.ithome.com%2F1%2F046%2F462.htm",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-26/news/06-4191a5daf114ad97.md",
+          "bytes": 7806,
+          "preview_image": "/daily/2026-12-26/assets/url--https_3a_2f_2fwww.ithome.com_2f1_2f046_2f462.htm/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fen.yna.co.kr%2Fview%2FAEN20261225002551320",
+          "category": "News",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-26/news/07-d6c876a6a00b3cfb.md",
+          "bytes": 7180,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.thinkingmachines.ai%2Fblog%2Ftaming-reward-seeking%2F",
+          "category": "News",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-26/news/08-5a9e136328c17145.md",
+          "bytes": 8454,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Ftheaiinsider.tech%2F2026%2F12%2F24%2Fhii-graymatter-robotics-deploy-ai-powered-blasting-system-at-ingalls-shipyard%2F",
+          "category": "News",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-26/news/09-a70ed80ef5f84425.md",
+          "bytes": 4935,
+          "preview_image": "/daily/2026-12-26/assets/url--https_3a_2f_2ftheaiinsider.tech_2f2026_2f12_2f24_2fhii-graymatter-robotics-deploy-ai-powered-blasting-system-at-ingalls-shipyard_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Ft%2F2026-12-25%2Fdoc-inkfircm7115485.shtml",
+          "category": "News",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-26/news/10-c0e763f4559a87b4.md",
+          "bytes": 7663,
+          "preview_image": "/daily/2026-12-26/assets/url--https_3a_2f_2ffinance.sina.com.cn_2fstock_2ft_2f2026-12-25_2fdoc-inkfircm7115485.shtml/preview.png"
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "arxiv--2612.40964",
+      "path": "docs/public/daily/2026-12-26/assets/arxiv--2612.40964/preview.png",
+      "bytes": 1316791
+    },
+    {
+      "candidate_id": "arxiv--2612.41437",
+      "path": "docs/public/daily/2026-12-26/assets/arxiv--2612.41437/preview.png",
+      "bytes": 592307
+    },
+    {
+      "candidate_id": "arxiv--2612.40976",
+      "path": "docs/public/daily/2026-12-26/assets/arxiv--2612.40976/preview.png",
+      "bytes": 206736
+    },
+    {
+      "candidate_id": "arxiv--2612.41454",
+      "path": "docs/public/daily/2026-12-26/assets/arxiv--2612.41454/preview.png",
+      "bytes": 119940
+    },
+    {
+      "candidate_id": "arxiv--2612.40796",
+      "path": "docs/public/daily/2026-12-26/assets/arxiv--2612.40796/preview.png",
+      "bytes": 1070642
+    },
+    {
+      "candidate_id": "arxiv--2612.41448",
+      "path": "docs/public/daily/2026-12-26/assets/arxiv--2612.41448/preview.png",
+      "bytes": 485408
+    },
+    {
+      "candidate_id": "arxiv--2612.40532",
+      "path": "docs/public/daily/2026-12-26/assets/arxiv--2612.40532/preview.png",
+      "bytes": 260590
+    },
+    {
+      "candidate_id": "arxiv--2612.40758",
+      "path": "docs/public/daily/2026-12-26/assets/arxiv--2612.40758/preview.png",
+      "bytes": 597573
+    },
+    {
+      "candidate_id": "arxiv--2612.40699",
+      "path": "docs/public/daily/2026-12-26/assets/arxiv--2612.40699/preview.png",
+      "bytes": 585440
+    },
+    {
+      "candidate_id": "arxiv--2612.41209",
+      "path": "docs/public/daily/2026-12-26/assets/arxiv--2612.41209/preview.png",
+      "bytes": 840741
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-d3ac4c2a5aee1f2507e2dcd402b9d8bf",
+      "path": "docs/public/daily/2026-12-26/assets/url--aiera.com.cn-d3ac4c2a5aee1f2507e2dcd402b9d8bf/preview.png",
+      "bytes": 226312
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fthe-decoder.com%2Fgemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense%2F",
+      "path": "docs/public/daily/2026-12-26/assets/url--https_3a_2f_2fthe-decoder.com_2fgemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense_2f/preview.png",
+      "bytes": 94792
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.ithome.com%2F1%2F046%2F462.htm",
+      "path": "docs/public/daily/2026-12-26/assets/url--https_3a_2f_2fwww.ithome.com_2f1_2f046_2f462.htm/preview.png",
+      "bytes": 1125257
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Ftheaiinsider.tech%2F2026%2F12%2F24%2Fhii-graymatter-robotics-deploy-ai-powered-blasting-system-at-ingalls-shipyard%2F",
+      "path": "docs/public/daily/2026-12-26/assets/url--https_3a_2f_2ftheaiinsider.tech_2f2026_2f12_2f24_2fhii-graymatter-robotics-deploy-ai-powered-blasting-system-at-ingalls-shipyard_2f/preview.png",
+      "bytes": 4209334
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Ft%2F2026-12-25%2Fdoc-inkfircm7115485.shtml",
+      "path": "docs/public/daily/2026-12-26/assets/url--https_3a_2f_2ffinance.sina.com.cn_2fstock_2ft_2f2026-12-25_2fdoc-inkfircm7115485.shtml/preview.png",
+      "bytes": 1220745
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-12-26T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 10,
+    "news_count": 10,
+    "selected_total": 20,
+    "paper_capacity": 10,
+    "news_capacity": 10
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
