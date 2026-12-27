@@ -1,0 +1,102 @@
+{
+  "schema_version": 3,
+  "quota_contract": "two-track-v4",
+  "quota_revision": "independent10",
+  "cycle_id": "daily-2026-12-28",
+  "display_date": "2026-12-28",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": []
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Fdeepmind.google%2Fblog%2Fdedicated-cryptanalysis-safeguards-for-gemini%2F",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-28/news/01-39f23a3f79f29cde.md",
+          "bytes": 9713,
+          "preview_image": "/daily/2026-12-28/assets/url--https_3a_2f_2fdeepmind.google_2fblog_2fdedicated-cryptanalysis-safeguards-for-gemini_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fgithub.com%2Fopenai%2Fmath%2Fpull%2F11",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-28/news/02-ec186695f109e7b5.md",
+          "bytes": 12145,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Ffinance.caixin.com%2F2026-12-26%2F102519369.html",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-28/news/03-b2606bb755b24c8d.md",
+          "bytes": 12724,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fnews.skhynix.com%2Fen%2Fmass-production-hbm4e%2F",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-28/news/04-d88050261a0ecf6c.md",
+          "bytes": 8446,
+          "preview_image": "/daily/2026-12-28/assets/url--https_3a_2f_2fnews.skhynix.com_2fen_2fmass-production-hbm4e_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fleaderobot.com%2Fnews%2F11709",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-28/news/05-a94444d88f56e341.md",
+          "bytes": 10992,
+          "preview_image": "/daily/2026-12-28/assets/url--https_3a_2f_2fleaderobot.com_2fnews_2f11709/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Femergent.sh%2Fnews%2Face-robotics-launches-three-dual-brain-robots",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-28/news/06-605eeb6224e3db23.md",
+          "bytes": 12625,
+          "preview_image": "/daily/2026-12-28/assets/url--https_3a_2f_2femergent.sh_2fnews_2face-robotics-launches-three-dual-brain-robots/preview.png"
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "url--https%3A%2F%2Fdeepmind.google%2Fblog%2Fdedicated-cryptanalysis-safeguards-for-gemini%2F",
+      "path": "docs/public/daily/2026-12-28/assets/url--https_3a_2f_2fdeepmind.google_2fblog_2fdedicated-cryptanalysis-safeguards-for-gemini_2f/preview.png",
+      "bytes": 24810
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fnews.skhynix.com%2Fen%2Fmass-production-hbm4e%2F",
+      "path": "docs/public/daily/2026-12-28/assets/url--https_3a_2f_2fnews.skhynix.com_2fen_2fmass-production-hbm4e_2f/preview.png",
+      "bytes": 937706
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fleaderobot.com%2Fnews%2F11709",
+      "path": "docs/public/daily/2026-12-28/assets/url--https_3a_2f_2fleaderobot.com_2fnews_2f11709/preview.png",
+      "bytes": 856810
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Femergent.sh%2Fnews%2Face-robotics-launches-three-dual-brain-robots",
+      "path": "docs/public/daily/2026-12-28/assets/url--https_3a_2f_2femergent.sh_2fnews_2face-robotics-launches-three-dual-brain-robots/preview.png",
+      "bytes": 1077326
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-12-28T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 0,
+    "news_count": 6,
+    "selected_total": 6,
+    "paper_capacity": 10,
+    "news_capacity": 10
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
