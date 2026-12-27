@@ -1,0 +1,178 @@
+{
+  "schema_version": 3,
+  "quota_contract": "two-track-v4",
+  "quota_revision": "independent10",
+  "cycle_id": "daily-2026-12-27",
+  "display_date": "2026-12-27",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": [
+        {
+          "candidate_id": "url--aiera.com.cn-8fc1066150eed76696e4bdeab38d42cc",
+          "category": "Paper",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-27/paper/01-0c68097c8a790755.md",
+          "bytes": 20240,
+          "preview_image": "/daily/2026-12-27/assets/url--aiera.com.cn-8fc1066150eed76696e4bdeab38d42cc/preview.png"
+        }
+      ]
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--aiera.com.cn-c6fa6331b25dbf2545d4c08adf9ed966",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-27/news/01-648a80ab5abd626f.md",
+          "bytes": 9013,
+          "preview_image": "/daily/2026-12-27/assets/url--aiera.com.cn-c6fa6331b25dbf2545d4c08adf9ed966/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F519593.html",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-27/news/02-842e906de9461ccf.md",
+          "bytes": 7330,
+          "preview_image": "/daily/2026-12-27/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f519593.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fthe-decoder.com%2Fnvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes%2F",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-27/news/03-2948403a354fb37a.md",
+          "bytes": 6693,
+          "preview_image": "/daily/2026-12-27/assets/url--https_3a_2f_2fthe-decoder.com_2fnvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.ithome.com%2F1%2F047%2F889.htm",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-27/news/04-65ae3d9e87fcc9cd.md",
+          "bytes": 8438,
+          "preview_image": "/daily/2026-12-27/assets/url--https_3a_2f_2fwww.ithome.com_2f1_2f047_2f889.htm/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F519626.html",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-27/news/05-f493c1d0f34c6bc1.md",
+          "bytes": 6142,
+          "preview_image": "/daily/2026-12-27/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f519626.html/preview.png"
+        },
+        {
+          "candidate_id": "url--aiera.com.cn-7b03546d66e5eb31c3adc77da2cdaf6e",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-27/news/06-0dd4fca403f91c4b.md",
+          "bytes": 7350,
+          "preview_image": "/daily/2026-12-27/assets/url--aiera.com.cn-7b03546d66e5eb31c3adc77da2cdaf6e/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.ithome.com%2F1%2F047%2F739.htm",
+          "category": "News",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-27/news/07-bc86b192b3160ac5.md",
+          "bytes": 6155,
+          "preview_image": "/daily/2026-12-27/assets/url--https_3a_2f_2fwww.ithome.com_2f1_2f047_2f739.htm/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fpandaily.com%2Flight-origins-lightmanip-0-generalist-robot-manipulation-model",
+          "category": "News",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-27/news/08-d6a21397858ade39.md",
+          "bytes": 7679,
+          "preview_image": "/daily/2026-12-27/assets/url--https_3a_2f_2fpandaily.com_2flight-origins-lightmanip-0-generalist-robot-manipulation-model/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-12-26-8",
+          "category": "News",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-27/news/09-c9c4b5c45e4f3d6e.md",
+          "bytes": 7767,
+          "preview_image": "/daily/2026-12-27/assets/url--https_3a_2f_2fwww.jiqizhixin.com_2farticles_2f2026-12-26-8/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fhuggingface.co%2FOpenMOSS-Team%2FETA-RL-27B",
+          "category": "News",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-27/news/10-dba6a79e1e386372.md",
+          "bytes": 7634,
+          "preview_image": "/daily/2026-12-27/assets/url--https_3a_2f_2fhuggingface.co_2fOpenMOSS-Team_2fETA-RL-27B/preview.png"
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "url--aiera.com.cn-8fc1066150eed76696e4bdeab38d42cc",
+      "path": "docs/public/daily/2026-12-27/assets/url--aiera.com.cn-8fc1066150eed76696e4bdeab38d42cc/preview.png",
+      "bytes": 158966
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-c6fa6331b25dbf2545d4c08adf9ed966",
+      "path": "docs/public/daily/2026-12-27/assets/url--aiera.com.cn-c6fa6331b25dbf2545d4c08adf9ed966/preview.png",
+      "bytes": 805306
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F519593.html",
+      "path": "docs/public/daily/2026-12-27/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f519593.html/preview.png",
+      "bytes": 317675
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fthe-decoder.com%2Fnvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes%2F",
+      "path": "docs/public/daily/2026-12-27/assets/url--https_3a_2f_2fthe-decoder.com_2fnvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes_2f/preview.png",
+      "bytes": 1793317
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.ithome.com%2F1%2F047%2F889.htm",
+      "path": "docs/public/daily/2026-12-27/assets/url--https_3a_2f_2fwww.ithome.com_2f1_2f047_2f889.htm/preview.png",
+      "bytes": 732773
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F519626.html",
+      "path": "docs/public/daily/2026-12-27/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f519626.html/preview.png",
+      "bytes": 44333
+    },
+    {
+      "candidate_id": "url--aiera.com.cn-7b03546d66e5eb31c3adc77da2cdaf6e",
+      "path": "docs/public/daily/2026-12-27/assets/url--aiera.com.cn-7b03546d66e5eb31c3adc77da2cdaf6e/preview.png",
+      "bytes": 592936
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.ithome.com%2F1%2F047%2F739.htm",
+      "path": "docs/public/daily/2026-12-27/assets/url--https_3a_2f_2fwww.ithome.com_2f1_2f047_2f739.htm/preview.png",
+      "bytes": 290564
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fpandaily.com%2Flight-origins-lightmanip-0-generalist-robot-manipulation-model",
+      "path": "docs/public/daily/2026-12-27/assets/url--https_3a_2f_2fpandaily.com_2flight-origins-lightmanip-0-generalist-robot-manipulation-model/preview.png",
+      "bytes": 703232
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-12-26-8",
+      "path": "docs/public/daily/2026-12-27/assets/url--https_3a_2f_2fwww.jiqizhixin.com_2farticles_2f2026-12-26-8/preview.png",
+      "bytes": 367276
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fhuggingface.co%2FOpenMOSS-Team%2FETA-RL-27B",
+      "path": "docs/public/daily/2026-12-27/assets/url--https_3a_2f_2fhuggingface.co_2fOpenMOSS-Team_2fETA-RL-27B/preview.png",
+      "bytes": 1124572
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-12-27T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 1,
+    "news_count": 10,
+    "selected_total": 11,
+    "paper_capacity": 10,
+    "news_capacity": 10
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
