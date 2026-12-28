@@ -1,0 +1,246 @@
+{
+  "schema_version": 3,
+  "quota_contract": "two-track-v4",
+  "quota_revision": "independent10",
+  "cycle_id": "daily-2026-12-29",
+  "display_date": "2026-12-29",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": [
+        {
+          "candidate_id": "arxiv--2612.37610",
+          "category": "Paper",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-29/paper/01-fb6f57208fb8d537.md",
+          "bytes": 14666,
+          "preview_image": "/daily/2026-12-29/assets/arxiv--2612.37610/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.41448",
+          "category": "Paper",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-29/paper/02-4724df6dfb7e77f1.md",
+          "bytes": 12308,
+          "preview_image": "/daily/2026-12-29/assets/arxiv--2612.41448/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.41456",
+          "category": "Paper",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-29/paper/03-a319d1af6137c221.md",
+          "bytes": 13282,
+          "preview_image": "/daily/2026-12-29/assets/arxiv--2612.41456/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.35525",
+          "category": "Paper",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-29/paper/04-4625da30d0a9e4ca.md",
+          "bytes": 12676,
+          "preview_image": "/daily/2026-12-29/assets/arxiv--2612.35525/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.27098",
+          "category": "Paper",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-29/paper/05-ecfc667a58e4e4cd.md",
+          "bytes": 16646,
+          "preview_image": "/daily/2026-12-29/assets/arxiv--2612.27098/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.32646",
+          "category": "Paper",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-29/paper/06-6631d92d9210bfc6.md",
+          "bytes": 12315,
+          "preview_image": "/daily/2026-12-29/assets/arxiv--2612.32646/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.39241",
+          "category": "Paper",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-29/paper/07-3cdc73e49ac22a69.md",
+          "bytes": 15773,
+          "preview_image": "/daily/2026-12-29/assets/arxiv--2612.39241/preview.png"
+        }
+      ]
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.bleepingcomputer.com%2Fnews%2Fsecurity%2Fanthropic-removes-claude-app-system-scanner-after-backlash%2F",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-29/news/01-a265a2ae7129754c.md",
+          "bytes": 8122,
+          "preview_image": "/daily/2026-12-29/assets/url--https_3a_2f_2fwww.bleepingcomputer.com_2fnews_2fsecurity_2fanthropic-removes-claude-app-system-scanner-after-backlash_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fthezvi.substack.com%2Fp%2Fclaude-opus-56-is-capable-but-troubled",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-29/news/02-c7ec1a2305e8ecdc.md",
+          "bytes": 8684,
+          "preview_image": "/daily/2026-12-29/assets/url--https_3a_2f_2fthezvi.substack.com_2fp_2fclaude-opus-56-is-capable-but-troubled/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.techmeme.com%2F261228%2Fp8",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-29/news/03-cb6133a26ec8a5c0.md",
+          "bytes": 8497,
+          "preview_image": "/daily/2026-12-29/assets/url--https_3a_2f_2fwww.techmeme.com_2f261228_2fp8/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fbiobriefs.com%2Frobotic-ultrasound-for-thyroid-exams",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-29/news/04-2ffbfff3f808a7e4.md",
+          "bytes": 7299,
+          "preview_image": "/daily/2026-12-29/assets/url--https_3a_2f_2fbiobriefs.com_2frobotic-ultrasound-for-thyroid-exams/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fithome.com%2F1%2F048%2F787.htm",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-29/news/05-8bb563031f4f9e0f.md",
+          "bytes": 6747,
+          "preview_image": "/daily/2026-12-29/assets/url--https_3a_2f_2fithome.com_2f1_2f048_2f787.htm/preview.png"
+        },
+        {
+          "candidate_id": "url--http%3A%2F%2Fjjckb.xinhuanet.com%2F20261228%2F7ccb07643274473db8601e1700ee3d7e%2Fc.html",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-29/news/06-cf625021f2db4e7b.md",
+          "bytes": 7639,
+          "preview_image": "/daily/2026-12-29/assets/url--http_3a_2f_2fjjckb.xinhuanet.com_2f20261228_2f7ccb07643274473db8601e1700ee3d7e_2fc.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Ftheaiinsider.tech%2F2026%2F12%2F28%2Fsingapore-charges-megaspeed-over-alleged-transfer-of-162m-in-nvidia-ai-chip-servers%2F",
+          "category": "News",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-29/news/07-3d83f15411477d7a.md",
+          "bytes": 7629,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.humanoidsdaily.com%2Fnews%2Funitree-dex5-s-pen-spinning-open-source-supermimic",
+          "category": "News",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-29/news/08-6eab51f96f309c7f.md",
+          "bytes": 7209,
+          "preview_image": "/daily/2026-12-29/assets/url--https_3a_2f_2fwww.humanoidsdaily.com_2fnews_2funitree-dex5-s-pen-spinning-open-source-supermimic/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fk.sina.com.cn%2Farticle_7857201856_1d45362c001908xyly.html",
+          "category": "News",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-29/news/09-c46f349c0abc351e.md",
+          "bytes": 7202,
+          "preview_image": "/daily/2026-12-29/assets/url--https_3a_2f_2fk.sina.com.cn_2farticle_7857201856_1d45362c001908xyly.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Frobotics.world%2Fnews%2Fnedo-selects-sakana-ai-physical-ai-research",
+          "category": "News",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-29/news/10-1bfcd69d6d8e2282.md",
+          "bytes": 8169,
+          "preview_image": null
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "arxiv--2612.37610",
+      "path": "docs/public/daily/2026-12-29/assets/arxiv--2612.37610/preview.png",
+      "bytes": 924270
+    },
+    {
+      "candidate_id": "arxiv--2612.41448",
+      "path": "docs/public/daily/2026-12-29/assets/arxiv--2612.41448/preview.png",
+      "bytes": 560601
+    },
+    {
+      "candidate_id": "arxiv--2612.41456",
+      "path": "docs/public/daily/2026-12-29/assets/arxiv--2612.41456/preview.png",
+      "bytes": 1019766
+    },
+    {
+      "candidate_id": "arxiv--2612.35525",
+      "path": "docs/public/daily/2026-12-29/assets/arxiv--2612.35525/preview.png",
+      "bytes": 1244788
+    },
+    {
+      "candidate_id": "arxiv--2612.27098",
+      "path": "docs/public/daily/2026-12-29/assets/arxiv--2612.27098/preview.png",
+      "bytes": 352919
+    },
+    {
+      "candidate_id": "arxiv--2612.32646",
+      "path": "docs/public/daily/2026-12-29/assets/arxiv--2612.32646/preview.png",
+      "bytes": 2831593
+    },
+    {
+      "candidate_id": "arxiv--2612.39241",
+      "path": "docs/public/daily/2026-12-29/assets/arxiv--2612.39241/preview.png",
+      "bytes": 430453
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.bleepingcomputer.com%2Fnews%2Fsecurity%2Fanthropic-removes-claude-app-system-scanner-after-backlash%2F",
+      "path": "docs/public/daily/2026-12-29/assets/url--https_3a_2f_2fwww.bleepingcomputer.com_2fnews_2fsecurity_2fanthropic-removes-claude-app-system-scanner-after-backlash_2f/preview.png",
+      "bytes": 134255
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fthezvi.substack.com%2Fp%2Fclaude-opus-56-is-capable-but-troubled",
+      "path": "docs/public/daily/2026-12-29/assets/url--https_3a_2f_2fthezvi.substack.com_2fp_2fclaude-opus-56-is-capable-but-troubled/preview.png",
+      "bytes": 306754
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.techmeme.com%2F261228%2Fp8",
+      "path": "docs/public/daily/2026-12-29/assets/url--https_3a_2f_2fwww.techmeme.com_2f261228_2fp8/preview.png",
+      "bytes": 1018048
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fbiobriefs.com%2Frobotic-ultrasound-for-thyroid-exams",
+      "path": "docs/public/daily/2026-12-29/assets/url--https_3a_2f_2fbiobriefs.com_2frobotic-ultrasound-for-thyroid-exams/preview.png",
+      "bytes": 1495329
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fithome.com%2F1%2F048%2F787.htm",
+      "path": "docs/public/daily/2026-12-29/assets/url--https_3a_2f_2fithome.com_2f1_2f048_2f787.htm/preview.png",
+      "bytes": 155657
+    },
+    {
+      "candidate_id": "url--http%3A%2F%2Fjjckb.xinhuanet.com%2F20261228%2F7ccb07643274473db8601e1700ee3d7e%2Fc.html",
+      "path": "docs/public/daily/2026-12-29/assets/url--http_3a_2f_2fjjckb.xinhuanet.com_2f20261228_2f7ccb07643274473db8601e1700ee3d7e_2fc.html/preview.png",
+      "bytes": 2235301
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.humanoidsdaily.com%2Fnews%2Funitree-dex5-s-pen-spinning-open-source-supermimic",
+      "path": "docs/public/daily/2026-12-29/assets/url--https_3a_2f_2fwww.humanoidsdaily.com_2fnews_2funitree-dex5-s-pen-spinning-open-source-supermimic/preview.png",
+      "bytes": 1285942
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fk.sina.com.cn%2Farticle_7857201856_1d45362c001908xyly.html",
+      "path": "docs/public/daily/2026-12-29/assets/url--https_3a_2f_2fk.sina.com.cn_2farticle_7857201856_1d45362c001908xyly.html/preview.png",
+      "bytes": 385170
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-12-29T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 7,
+    "news_count": 10,
+    "selected_total": 17,
+    "paper_capacity": 10,
+    "news_capacity": 10
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
