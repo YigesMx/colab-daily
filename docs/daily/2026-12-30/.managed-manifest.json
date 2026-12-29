@@ -1,0 +1,238 @@
+{
+  "schema_version": 3,
+  "quota_contract": "two-track-v4",
+  "quota_revision": "independent10",
+  "cycle_id": "daily-2026-12-30",
+  "display_date": "2026-12-30",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": [
+        {
+          "candidate_id": "url--aiera.com.cn-7de8fb1889c54310e4a88d7ac1c6dadc",
+          "category": "Paper",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-30/paper/01-f5f3fc6e83291c66.md",
+          "bytes": 10481,
+          "preview_image": "/daily/2026-12-30/assets/url--aiera.com.cn-7de8fb1889c54310e4a88d7ac1c6dadc/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.44398",
+          "category": "Paper",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-30/paper/02-a0373eba7d194d2f.md",
+          "bytes": 11708,
+          "preview_image": "/daily/2026-12-30/assets/arxiv--2612.44398/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.44088",
+          "category": "Paper",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-30/paper/03-8a81a338ca2df2e2.md",
+          "bytes": 13352,
+          "preview_image": "/daily/2026-12-30/assets/arxiv--2612.44088/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.41875",
+          "category": "Paper",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-30/paper/04-40b82e75921ce7f6.md",
+          "bytes": 11117,
+          "preview_image": "/daily/2026-12-30/assets/arxiv--2612.41875/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.27445",
+          "category": "Paper",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-30/paper/05-082643cccc7ba7ce.md",
+          "bytes": 11181,
+          "preview_image": "/daily/2026-12-30/assets/arxiv--2612.27445/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.42818",
+          "category": "Paper",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-30/paper/06-b91057af8556019d.md",
+          "bytes": 14418,
+          "preview_image": "/daily/2026-12-30/assets/arxiv--2612.42818/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.45040",
+          "category": "Paper",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-30/paper/07-9cea5c0ad8528ab0.md",
+          "bytes": 14060,
+          "preview_image": "/daily/2026-12-30/assets/arxiv--2612.45040/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.43639",
+          "category": "Paper",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-30/paper/08-34e7cfa3dacd5ece.md",
+          "bytes": 11626,
+          "preview_image": "/daily/2026-12-30/assets/arxiv--2612.43639/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.42918",
+          "category": "Paper",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-30/paper/09-7f893eb49e87d455.md",
+          "bytes": 12377,
+          "preview_image": "/daily/2026-12-30/assets/arxiv--2612.42918/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.43061",
+          "category": "Paper",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-30/paper/10-2d82dffefa8242ed.md",
+          "bytes": 15848,
+          "preview_image": "/daily/2026-12-30/assets/arxiv--2612.43061/preview.png"
+        }
+      ]
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Ftechnology%2Fsafety-security%2Funauthorized-exfiltration-testing-environment%2F",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-30/news/01-c3f07cdd96668de6.md",
+          "bytes": 6577,
+          "preview_image": "/daily/2026-12-30/assets/url--https_3a_2f_2fblog.google_2finnovation-and-ai_2ftechnology_2fsafety-security_2funauthorized-exfiltration-testing-environment_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-12-29-7",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-30/news/02-803201b71e8cd892.md",
+          "bytes": 7902,
+          "preview_image": "/daily/2026-12-30/assets/url--https_3a_2f_2fwww.jiqizhixin.com_2farticles_2f2026-12-29-7/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F520025.html",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-30/news/03-9556e642aace2a75.md",
+          "bytes": 8570,
+          "preview_image": "/daily/2026-12-30/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f520025.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.agibot.com%2Fnews%2Fnewsroom%2Fagibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-30/news/04-cbb20388dacbed04.md",
+          "bytes": 6740,
+          "preview_image": "/daily/2026-12-30/assets/url--https_3a_2f_2fwww.agibot.com_2fnews_2fnewsroom_2fagibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-12-29-12",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-30/news/05-c8d9c0da53f3683a.md",
+          "bytes": 8886,
+          "preview_image": "/daily/2026-12-30/assets/url--https_3a_2f_2fwww.jiqizhixin.com_2farticles_2f2026-12-29-12/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F520070.html",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-30/news/06-801890adb51cce1d.md",
+          "bytes": 10044,
+          "preview_image": null
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "url--aiera.com.cn-7de8fb1889c54310e4a88d7ac1c6dadc",
+      "path": "docs/public/daily/2026-12-30/assets/url--aiera.com.cn-7de8fb1889c54310e4a88d7ac1c6dadc/preview.png",
+      "bytes": 287604
+    },
+    {
+      "candidate_id": "arxiv--2612.44398",
+      "path": "docs/public/daily/2026-12-30/assets/arxiv--2612.44398/preview.png",
+      "bytes": 3646913
+    },
+    {
+      "candidate_id": "arxiv--2612.44088",
+      "path": "docs/public/daily/2026-12-30/assets/arxiv--2612.44088/preview.png",
+      "bytes": 1448990
+    },
+    {
+      "candidate_id": "arxiv--2612.41875",
+      "path": "docs/public/daily/2026-12-30/assets/arxiv--2612.41875/preview.png",
+      "bytes": 1095074
+    },
+    {
+      "candidate_id": "arxiv--2612.27445",
+      "path": "docs/public/daily/2026-12-30/assets/arxiv--2612.27445/preview.png",
+      "bytes": 1280729
+    },
+    {
+      "candidate_id": "arxiv--2612.42818",
+      "path": "docs/public/daily/2026-12-30/assets/arxiv--2612.42818/preview.png",
+      "bytes": 1137767
+    },
+    {
+      "candidate_id": "arxiv--2612.45040",
+      "path": "docs/public/daily/2026-12-30/assets/arxiv--2612.45040/preview.png",
+      "bytes": 637057
+    },
+    {
+      "candidate_id": "arxiv--2612.43639",
+      "path": "docs/public/daily/2026-12-30/assets/arxiv--2612.43639/preview.png",
+      "bytes": 769561
+    },
+    {
+      "candidate_id": "arxiv--2612.42918",
+      "path": "docs/public/daily/2026-12-30/assets/arxiv--2612.42918/preview.png",
+      "bytes": 1186314
+    },
+    {
+      "candidate_id": "arxiv--2612.43061",
+      "path": "docs/public/daily/2026-12-30/assets/arxiv--2612.43061/preview.png",
+      "bytes": 259081
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Ftechnology%2Fsafety-security%2Funauthorized-exfiltration-testing-environment%2F",
+      "path": "docs/public/daily/2026-12-30/assets/url--https_3a_2f_2fblog.google_2finnovation-and-ai_2ftechnology_2fsafety-security_2funauthorized-exfiltration-testing-environment_2f/preview.png",
+      "bytes": 32677
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-12-29-7",
+      "path": "docs/public/daily/2026-12-30/assets/url--https_3a_2f_2fwww.jiqizhixin.com_2farticles_2f2026-12-29-7/preview.png",
+      "bytes": 732929
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F520025.html",
+      "path": "docs/public/daily/2026-12-30/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f520025.html/preview.png",
+      "bytes": 2830325
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.agibot.com%2Fnews%2Fnewsroom%2Fagibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "path": "docs/public/daily/2026-12-30/assets/url--https_3a_2f_2fwww.agibot.com_2fnews_2fnewsroom_2fagibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx/preview.png",
+      "bytes": 1437103
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-12-29-12",
+      "path": "docs/public/daily/2026-12-30/assets/url--https_3a_2f_2fwww.jiqizhixin.com_2farticles_2f2026-12-29-12/preview.png",
+      "bytes": 179657
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-12-30T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 10,
+    "news_count": 6,
+    "selected_total": 16,
+    "paper_capacity": 10,
+    "news_capacity": 10
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
