@@ -1,0 +1,270 @@
+{
+  "schema_version": 3,
+  "quota_contract": "two-track-v4",
+  "quota_revision": "independent10",
+  "cycle_id": "daily-2026-12-31",
+  "display_date": "2026-12-31",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": [
+        {
+          "candidate_id": "arxiv--2612.46224",
+          "category": "Paper",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-31/paper/01-25ebe4ed3ae0c7a9.md",
+          "bytes": 14342,
+          "preview_image": "/daily/2026-12-31/assets/arxiv--2612.46224/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.47147",
+          "category": "Paper",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-31/paper/02-1d560a6cfe2caf43.md",
+          "bytes": 12193,
+          "preview_image": "/daily/2026-12-31/assets/arxiv--2612.47147/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.46308",
+          "category": "Paper",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-31/paper/03-13f10f3fff054185.md",
+          "bytes": 12861,
+          "preview_image": "/daily/2026-12-31/assets/arxiv--2612.46308/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.45543",
+          "category": "Paper",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-31/paper/04-80320ec26bc65e72.md",
+          "bytes": 15210,
+          "preview_image": "/daily/2026-12-31/assets/arxiv--2612.45543/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.46234",
+          "category": "Paper",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-31/paper/05-cd31fd2b015aa856.md",
+          "bytes": 15549,
+          "preview_image": "/daily/2026-12-31/assets/arxiv--2612.46234/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.45982",
+          "category": "Paper",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-31/paper/06-ecbe56dcdbabaf72.md",
+          "bytes": 12352,
+          "preview_image": "/daily/2026-12-31/assets/arxiv--2612.45982/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.46953",
+          "category": "Paper",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-31/paper/07-a92b0db3cf5ebfaf.md",
+          "bytes": 13486,
+          "preview_image": "/daily/2026-12-31/assets/arxiv--2612.46953/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.45610",
+          "category": "Paper",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-31/paper/08-11e50f2dd4f85ca4.md",
+          "bytes": 12146,
+          "preview_image": "/daily/2026-12-31/assets/arxiv--2612.45610/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.46047",
+          "category": "Paper",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-31/paper/09-0f287213759aca1b.md",
+          "bytes": 12312,
+          "preview_image": "/daily/2026-12-31/assets/arxiv--2612.46047/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.40603",
+          "category": "Paper",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-31/paper/10-b28058c9f8426999.md",
+          "bytes": 13019,
+          "preview_image": "/daily/2026-12-31/assets/arxiv--2612.40603/preview.png"
+        }
+      ]
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Fsuperobserver.ai%2Fdigest%2Fdigest-2026-12-29%2F",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2026-12-31/news/01-7b7f0bfa8d1f856d.md",
+          "bytes": 6779,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-12-30-12",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2026-12-31/news/02-a4fe43f8191451e6.md",
+          "bytes": 9168,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.caixin.com%2F2026-12-29%2F102520082.html",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2026-12-31/news/03-0ebac39b0e862b36.md",
+          "bytes": 8139,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fseed.bytedance.com%2Fzh%2Fblog%2Fworld-model-seedworld-launch",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2026-12-31/news/04-5bf28870a9b193a9.md",
+          "bytes": 7986,
+          "preview_image": "/daily/2026-12-31/assets/url--https_3a_2f_2fseed.bytedance.com_2fzh_2fblog_2fworld-model-seedworld-launch/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.1x.tech%2Fdiscover%2F1x-2026-update",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2026-12-31/news/05-3d0d6f63df90bd1e.md",
+          "bytes": 6807,
+          "preview_image": "/daily/2026-12-31/assets/url--https_3a_2f_2fwww.1x.tech_2fdiscover_2f1x-2026-update/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Frobotics.xiaomi.com%2Fxiaomi-robotics-2.html",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2026-12-31/news/06-f42b5e0e0ee8c534.md",
+          "bytes": 7469,
+          "preview_image": "/daily/2026-12-31/assets/url--https_3a_2f_2frobotics.xiaomi.com_2fxiaomi-robotics-2.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F520085.html",
+          "category": "News",
+          "group_rank": 7,
+          "path": "docs/daily/2026-12-31/news/07-6d9ba3b5eedf8a58.md",
+          "bytes": 6970,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fhuggingface.co%2FinclusionAI%2FLLaDA3.0-Live",
+          "category": "News",
+          "group_rank": 8,
+          "path": "docs/daily/2026-12-31/news/08-433466b449721e5f.md",
+          "bytes": 6636,
+          "preview_image": "/daily/2026-12-31/assets/url--https_3a_2f_2fhuggingface.co_2finclusionAI_2fLLaDA3.0-Live/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fdnyuz.com%2F2026%2F12%2F30%2Fhow-elon-musk-copied-anthropics-a-i-and-got-caught%2F",
+          "category": "News",
+          "group_rank": 9,
+          "path": "docs/daily/2026-12-31/news/09-ee531152ac6cd941.md",
+          "bytes": 6938,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F520116.html",
+          "category": "News",
+          "group_rank": 10,
+          "path": "docs/daily/2026-12-31/news/10-db40eef28224cfb1.md",
+          "bytes": 7625,
+          "preview_image": "/daily/2026-12-31/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f520116.html/preview.png"
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "arxiv--2612.46224",
+      "path": "docs/public/daily/2026-12-31/assets/arxiv--2612.46224/preview.png",
+      "bytes": 1449012
+    },
+    {
+      "candidate_id": "arxiv--2612.47147",
+      "path": "docs/public/daily/2026-12-31/assets/arxiv--2612.47147/preview.png",
+      "bytes": 1828079
+    },
+    {
+      "candidate_id": "arxiv--2612.46308",
+      "path": "docs/public/daily/2026-12-31/assets/arxiv--2612.46308/preview.png",
+      "bytes": 114517
+    },
+    {
+      "candidate_id": "arxiv--2612.45543",
+      "path": "docs/public/daily/2026-12-31/assets/arxiv--2612.45543/preview.png",
+      "bytes": 677211
+    },
+    {
+      "candidate_id": "arxiv--2612.46234",
+      "path": "docs/public/daily/2026-12-31/assets/arxiv--2612.46234/preview.png",
+      "bytes": 310231
+    },
+    {
+      "candidate_id": "arxiv--2612.45982",
+      "path": "docs/public/daily/2026-12-31/assets/arxiv--2612.45982/preview.png",
+      "bytes": 234073
+    },
+    {
+      "candidate_id": "arxiv--2612.46953",
+      "path": "docs/public/daily/2026-12-31/assets/arxiv--2612.46953/preview.png",
+      "bytes": 972991
+    },
+    {
+      "candidate_id": "arxiv--2612.45610",
+      "path": "docs/public/daily/2026-12-31/assets/arxiv--2612.45610/preview.png",
+      "bytes": 695431
+    },
+    {
+      "candidate_id": "arxiv--2612.46047",
+      "path": "docs/public/daily/2026-12-31/assets/arxiv--2612.46047/preview.png",
+      "bytes": 1057992
+    },
+    {
+      "candidate_id": "arxiv--2612.40603",
+      "path": "docs/public/daily/2026-12-31/assets/arxiv--2612.40603/preview.png",
+      "bytes": 1416014
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fseed.bytedance.com%2Fzh%2Fblog%2Fworld-model-seedworld-launch",
+      "path": "docs/public/daily/2026-12-31/assets/url--https_3a_2f_2fseed.bytedance.com_2fzh_2fblog_2fworld-model-seedworld-launch/preview.png",
+      "bytes": 496269
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.1x.tech%2Fdiscover%2F1x-2026-update",
+      "path": "docs/public/daily/2026-12-31/assets/url--https_3a_2f_2fwww.1x.tech_2fdiscover_2f1x-2026-update/preview.png",
+      "bytes": 927215
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Frobotics.xiaomi.com%2Fxiaomi-robotics-2.html",
+      "path": "docs/public/daily/2026-12-31/assets/url--https_3a_2f_2frobotics.xiaomi.com_2fxiaomi-robotics-2.html/preview.png",
+      "bytes": 4561023
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fhuggingface.co%2FinclusionAI%2FLLaDA3.0-Live",
+      "path": "docs/public/daily/2026-12-31/assets/url--https_3a_2f_2fhuggingface.co_2finclusionAI_2fLLaDA3.0-Live/preview.png",
+      "bytes": 341291
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F520116.html",
+      "path": "docs/public/daily/2026-12-31/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f520116.html/preview.png",
+      "bytes": 834446
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2026-12-31T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 10,
+    "news_count": 10,
+    "selected_total": 20,
+    "paper_capacity": 10,
+    "news_capacity": 10
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
