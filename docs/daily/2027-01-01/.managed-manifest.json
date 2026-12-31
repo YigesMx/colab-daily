@@ -1,0 +1,275 @@
+{
+  "schema_version": 3,
+  "quota_contract": "two-track-v4",
+  "quota_revision": "independent10",
+  "cycle_id": "daily-2027-01-01",
+  "display_date": "2027-01-01",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": [
+        {
+          "candidate_id": "arxiv--2612.48085",
+          "category": "Paper",
+          "group_rank": 1,
+          "path": "docs/daily/2027-01-01/paper/01-3e223f26499418ed.md",
+          "bytes": 10788,
+          "preview_image": "/daily/2027-01-01/assets/arxiv--2612.48085/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.47164",
+          "category": "Paper",
+          "group_rank": 2,
+          "path": "docs/daily/2027-01-01/paper/02-eebc12f2e239f382.md",
+          "bytes": 9743,
+          "preview_image": "/daily/2027-01-01/assets/arxiv--2612.47164/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.44304",
+          "category": "Paper",
+          "group_rank": 3,
+          "path": "docs/daily/2027-01-01/paper/03-aaf47c3494f2ca3c.md",
+          "bytes": 10423,
+          "preview_image": "/daily/2027-01-01/assets/arxiv--2612.44304/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.48606",
+          "category": "Paper",
+          "group_rank": 4,
+          "path": "docs/daily/2027-01-01/paper/04-b51024ed3ff98bad.md",
+          "bytes": 8461,
+          "preview_image": "/daily/2027-01-01/assets/arxiv--2612.48606/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.49157",
+          "category": "Paper",
+          "group_rank": 5,
+          "path": "docs/daily/2027-01-01/paper/05-7b355b3c630c4823.md",
+          "bytes": 10616,
+          "preview_image": "/daily/2027-01-01/assets/arxiv--2612.49157/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.47800",
+          "category": "Paper",
+          "group_rank": 6,
+          "path": "docs/daily/2027-01-01/paper/06-e6bc4d5c8537dbd5.md",
+          "bytes": 9338,
+          "preview_image": "/daily/2027-01-01/assets/arxiv--2612.47800/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.48670",
+          "category": "Paper",
+          "group_rank": 7,
+          "path": "docs/daily/2027-01-01/paper/07-7761d7db5dd8b0a4.md",
+          "bytes": 9896,
+          "preview_image": "/daily/2027-01-01/assets/arxiv--2612.48670/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.48841",
+          "category": "Paper",
+          "group_rank": 8,
+          "path": "docs/daily/2027-01-01/paper/08-b3274cadf614991b.md",
+          "bytes": 10209,
+          "preview_image": "/daily/2027-01-01/assets/arxiv--2612.48841/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.47515",
+          "category": "Paper",
+          "group_rank": 9,
+          "path": "docs/daily/2027-01-01/paper/09-aff5e1f2710c0594.md",
+          "bytes": 10097,
+          "preview_image": "/daily/2027-01-01/assets/arxiv--2612.47515/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.49133",
+          "category": "Paper",
+          "group_rank": 10,
+          "path": "docs/daily/2027-01-01/paper/10-12391246a96dde4f.md",
+          "bytes": 10367,
+          "preview_image": "/daily/2027-01-01/assets/arxiv--2612.49133/preview.png"
+        }
+      ]
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Fmooth.ai%2Fblog%2Fchatgpt-desktop-privacy-switch-bypass",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2027-01-01/news/01-69d818def376ac7a.md",
+          "bytes": 8379,
+          "preview_image": "/daily/2027-01-01/assets/url--https_3a_2f_2fmooth.ai_2fblog_2fchatgpt-desktop-privacy-switch-bypass/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fbuttondown.com%2Fai-tldr%2Farchive%2Faitldr-daily-digest-december-31-2026%2F",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2027-01-01/news/02-cce9c17f6dbe7b52.md",
+          "bytes": 8260,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fthenextweb.com%2Fnews%2Famodei-anthropic-security-top-priority-2027",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2027-01-01/news/03-a528063f4e5b48f0.md",
+          "bytes": 7750,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-12-31-7",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2027-01-01/news/04-9344463e708cd3e8.md",
+          "bytes": 7300,
+          "preview_image": "/daily/2027-01-01/assets/url--https_3a_2f_2fwww.jiqizhixin.com_2farticles_2f2026-12-31-7/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fdev.to%2Fakashy%2Fminicpm-o-55-keeps-listening-while-its-tools-run-thats-the-part-worth-stealing-4a4f",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2027-01-01/news/05-e2d4a77a619b74ec.md",
+          "bytes": 8003,
+          "preview_image": "/daily/2027-01-01/assets/url--https_3a_2f_2fdev.to_2fakashy_2fminicpm-o-55-keeps-listening-while-its-tools-run-thats-the-part-worth-stealing-4a4f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fthe-decoder.com%2Falibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits%2F",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2027-01-01/news/06-691e3a0125160b3c.md",
+          "bytes": 6822,
+          "preview_image": "/daily/2027-01-01/assets/url--https_3a_2f_2fthe-decoder.com_2falibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits_2f/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fbuilderhustle.substack.com%2Fp%2Fgrok-5-is-here-you-cannot-use-it-yet",
+          "category": "News",
+          "group_rank": 7,
+          "path": "docs/daily/2027-01-01/news/07-8e1023c435f88b09.md",
+          "bytes": 6835,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F520106.html",
+          "category": "News",
+          "group_rank": 8,
+          "path": "docs/daily/2027-01-01/news/08-5ccf0e95fcceb915.md",
+          "bytes": 6514,
+          "preview_image": "/daily/2027-01-01/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f520106.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fmoguoai.cn%2F49969.html",
+          "category": "News",
+          "group_rank": 9,
+          "path": "docs/daily/2027-01-01/news/09-5921269ac26da2a2.md",
+          "bytes": 6722,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-12-31-10",
+          "category": "News",
+          "group_rank": 10,
+          "path": "docs/daily/2027-01-01/news/10-76ca481df85bb3a5.md",
+          "bytes": 7406,
+          "preview_image": "/daily/2027-01-01/assets/url--https_3a_2f_2fwww.jiqizhixin.com_2farticles_2f2026-12-31-10/preview.png"
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "arxiv--2612.48085",
+      "path": "docs/public/daily/2027-01-01/assets/arxiv--2612.48085/preview.png",
+      "bytes": 585241
+    },
+    {
+      "candidate_id": "arxiv--2612.47164",
+      "path": "docs/public/daily/2027-01-01/assets/arxiv--2612.47164/preview.png",
+      "bytes": 781557
+    },
+    {
+      "candidate_id": "arxiv--2612.44304",
+      "path": "docs/public/daily/2027-01-01/assets/arxiv--2612.44304/preview.png",
+      "bytes": 1472818
+    },
+    {
+      "candidate_id": "arxiv--2612.48606",
+      "path": "docs/public/daily/2027-01-01/assets/arxiv--2612.48606/preview.png",
+      "bytes": 522094
+    },
+    {
+      "candidate_id": "arxiv--2612.49157",
+      "path": "docs/public/daily/2027-01-01/assets/arxiv--2612.49157/preview.png",
+      "bytes": 399087
+    },
+    {
+      "candidate_id": "arxiv--2612.47800",
+      "path": "docs/public/daily/2027-01-01/assets/arxiv--2612.47800/preview.png",
+      "bytes": 2282170
+    },
+    {
+      "candidate_id": "arxiv--2612.48670",
+      "path": "docs/public/daily/2027-01-01/assets/arxiv--2612.48670/preview.png",
+      "bytes": 617486
+    },
+    {
+      "candidate_id": "arxiv--2612.48841",
+      "path": "docs/public/daily/2027-01-01/assets/arxiv--2612.48841/preview.png",
+      "bytes": 5754838
+    },
+    {
+      "candidate_id": "arxiv--2612.47515",
+      "path": "docs/public/daily/2027-01-01/assets/arxiv--2612.47515/preview.png",
+      "bytes": 653464
+    },
+    {
+      "candidate_id": "arxiv--2612.49133",
+      "path": "docs/public/daily/2027-01-01/assets/arxiv--2612.49133/preview.png",
+      "bytes": 1471627
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fmooth.ai%2Fblog%2Fchatgpt-desktop-privacy-switch-bypass",
+      "path": "docs/public/daily/2027-01-01/assets/url--https_3a_2f_2fmooth.ai_2fblog_2fchatgpt-desktop-privacy-switch-bypass/preview.png",
+      "bytes": 648011
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-12-31-7",
+      "path": "docs/public/daily/2027-01-01/assets/url--https_3a_2f_2fwww.jiqizhixin.com_2farticles_2f2026-12-31-7/preview.png",
+      "bytes": 596387
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fdev.to%2Fakashy%2Fminicpm-o-55-keeps-listening-while-its-tools-run-thats-the-part-worth-stealing-4a4f",
+      "path": "docs/public/daily/2027-01-01/assets/url--https_3a_2f_2fdev.to_2fakashy_2fminicpm-o-55-keeps-listening-while-its-tools-run-thats-the-part-worth-stealing-4a4f/preview.png",
+      "bytes": 1463202
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fthe-decoder.com%2Falibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits%2F",
+      "path": "docs/public/daily/2027-01-01/assets/url--https_3a_2f_2fthe-decoder.com_2falibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits_2f/preview.png",
+      "bytes": 1426120
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F520106.html",
+      "path": "docs/public/daily/2027-01-01/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f520106.html/preview.png",
+      "bytes": 253235
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.jiqizhixin.com%2Farticles%2F2026-12-31-10",
+      "path": "docs/public/daily/2027-01-01/assets/url--https_3a_2f_2fwww.jiqizhixin.com_2farticles_2f2026-12-31-10/preview.png",
+      "bytes": 926943
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2027-01-01T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 10,
+    "news_count": 10,
+    "selected_total": 20,
+    "paper_capacity": 10,
+    "news_capacity": 10
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
