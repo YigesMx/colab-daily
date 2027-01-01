@@ -1,0 +1,270 @@
+{
+  "schema_version": 3,
+  "quota_contract": "two-track-v4",
+  "quota_revision": "independent10",
+  "cycle_id": "daily-2027-01-02",
+  "display_date": "2027-01-02",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": [
+        {
+          "candidate_id": "arxiv--2612.49210",
+          "category": "Paper",
+          "group_rank": 1,
+          "path": "docs/daily/2027-01-02/paper/01-fa6d5a77e5042bc0.md",
+          "bytes": 14794,
+          "preview_image": "/daily/2027-01-02/assets/arxiv--2612.49210/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.49319",
+          "category": "Paper",
+          "group_rank": 2,
+          "path": "docs/daily/2027-01-02/paper/02-0d72902de3ff3ba3.md",
+          "bytes": 11766,
+          "preview_image": "/daily/2027-01-02/assets/arxiv--2612.49319/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.51061",
+          "category": "Paper",
+          "group_rank": 3,
+          "path": "docs/daily/2027-01-02/paper/03-1ef24b1d36f2a92d.md",
+          "bytes": 16120,
+          "preview_image": "/daily/2027-01-02/assets/arxiv--2612.51061/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.51192",
+          "category": "Paper",
+          "group_rank": 4,
+          "path": "docs/daily/2027-01-02/paper/04-c6684d0e7a717bb1.md",
+          "bytes": 11759,
+          "preview_image": "/daily/2027-01-02/assets/arxiv--2612.51192/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.49308",
+          "category": "Paper",
+          "group_rank": 5,
+          "path": "docs/daily/2027-01-02/paper/05-f52d589c795bff5a.md",
+          "bytes": 13686,
+          "preview_image": "/daily/2027-01-02/assets/arxiv--2612.49308/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.50803",
+          "category": "Paper",
+          "group_rank": 6,
+          "path": "docs/daily/2027-01-02/paper/06-3ac4684e347677aa.md",
+          "bytes": 12835,
+          "preview_image": "/daily/2027-01-02/assets/arxiv--2612.50803/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.49995",
+          "category": "Paper",
+          "group_rank": 7,
+          "path": "docs/daily/2027-01-02/paper/07-bd44cdea1a03ae25.md",
+          "bytes": 12261,
+          "preview_image": "/daily/2027-01-02/assets/arxiv--2612.49995/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.50021",
+          "category": "Paper",
+          "group_rank": 8,
+          "path": "docs/daily/2027-01-02/paper/08-6e3244daf45d5ef5.md",
+          "bytes": 14932,
+          "preview_image": "/daily/2027-01-02/assets/arxiv--2612.50021/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.49933",
+          "category": "Paper",
+          "group_rank": 9,
+          "path": "docs/daily/2027-01-02/paper/09-27afd0e2c28036ad.md",
+          "bytes": 12780,
+          "preview_image": "/daily/2027-01-02/assets/arxiv--2612.49933/preview.png"
+        },
+        {
+          "candidate_id": "arxiv--2612.51119",
+          "category": "Paper",
+          "group_rank": 10,
+          "path": "docs/daily/2027-01-02/paper/10-0add8a277d0855af.md",
+          "bytes": 15430,
+          "preview_image": "/daily/2027-01-02/assets/arxiv--2612.51119/preview.png"
+        }
+      ]
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Fgithub.com%2Fopenai%2Fmath%2Fblob%2Fmain%2Fhistory.md",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2027-01-02/news/01-6c067e9c1774e47c.md",
+          "bytes": 8999,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.ithome.com%2F1%2F050%2F716.htm",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2027-01-02/news/02-d6cc33d039ac181b.md",
+          "bytes": 7070,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--weightsandwire.com-6901851069eed37e5cb8063d64bd5cc5",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2027-01-02/news/03-6ffdd8a0c58be139.md",
+          "bytes": 9818,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Friver.ai%2Friver-1-base",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2027-01-02/news/04-ebe7f4172c9514ac.md",
+          "bytes": 7744,
+          "preview_image": "/daily/2027-01-02/assets/url--https_3a_2f_2friver.ai_2friver-1-base/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F520277.html",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2027-01-02/news/05-467be7574265ed16.md",
+          "bytes": 8181,
+          "preview_image": "/daily/2027-01-02/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f520277.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DQdqXwaX1sqg",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2027-01-02/news/06-8bda90ba4cb2fdd9.md",
+          "bytes": 5114,
+          "preview_image": "/daily/2027-01-02/assets/url--https_3a_2f_2fwww.youtube.com_2fwatch_3fv_3dQdqXwaX1sqg/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fhuggingface.co%2FAgnes-AI%2FAgnes-3.1-Flash",
+          "category": "News",
+          "group_rank": 7,
+          "path": "docs/daily/2027-01-02/news/07-97dda1f3f8dcb3a9.md",
+          "bytes": 7767,
+          "preview_image": "/daily/2027-01-02/assets/url--https_3a_2f_2fhuggingface.co_2fAgnes-AI_2fAgnes-3.1-Flash/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.ithome.com%2F1%2F050%2F721.htm",
+          "category": "News",
+          "group_rank": 8,
+          "path": "docs/daily/2027-01-02/news/08-472b9b6b1d451548.md",
+          "bytes": 6956,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.ithome.com%2F1%2F050%2F796.htm",
+          "category": "News",
+          "group_rank": 9,
+          "path": "docs/daily/2027-01-02/news/09-6a2420ce2fc217fb.md",
+          "bytes": 6289,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F520348.html",
+          "category": "News",
+          "group_rank": 10,
+          "path": "docs/daily/2027-01-02/news/10-b936c0e5769c5f12.md",
+          "bytes": 7082,
+          "preview_image": "/daily/2027-01-02/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f520348.html/preview.png"
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "arxiv--2612.49210",
+      "path": "docs/public/daily/2027-01-02/assets/arxiv--2612.49210/preview.png",
+      "bytes": 1338988
+    },
+    {
+      "candidate_id": "arxiv--2612.49319",
+      "path": "docs/public/daily/2027-01-02/assets/arxiv--2612.49319/preview.png",
+      "bytes": 4599861
+    },
+    {
+      "candidate_id": "arxiv--2612.51061",
+      "path": "docs/public/daily/2027-01-02/assets/arxiv--2612.51061/preview.png",
+      "bytes": 870855
+    },
+    {
+      "candidate_id": "arxiv--2612.51192",
+      "path": "docs/public/daily/2027-01-02/assets/arxiv--2612.51192/preview.png",
+      "bytes": 2264237
+    },
+    {
+      "candidate_id": "arxiv--2612.49308",
+      "path": "docs/public/daily/2027-01-02/assets/arxiv--2612.49308/preview.png",
+      "bytes": 1843808
+    },
+    {
+      "candidate_id": "arxiv--2612.50803",
+      "path": "docs/public/daily/2027-01-02/assets/arxiv--2612.50803/preview.png",
+      "bytes": 641661
+    },
+    {
+      "candidate_id": "arxiv--2612.49995",
+      "path": "docs/public/daily/2027-01-02/assets/arxiv--2612.49995/preview.png",
+      "bytes": 845746
+    },
+    {
+      "candidate_id": "arxiv--2612.50021",
+      "path": "docs/public/daily/2027-01-02/assets/arxiv--2612.50021/preview.png",
+      "bytes": 1137359
+    },
+    {
+      "candidate_id": "arxiv--2612.49933",
+      "path": "docs/public/daily/2027-01-02/assets/arxiv--2612.49933/preview.png",
+      "bytes": 181302
+    },
+    {
+      "candidate_id": "arxiv--2612.51119",
+      "path": "docs/public/daily/2027-01-02/assets/arxiv--2612.51119/preview.png",
+      "bytes": 1207324
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Friver.ai%2Friver-1-base",
+      "path": "docs/public/daily/2027-01-02/assets/url--https_3a_2f_2friver.ai_2friver-1-base/preview.png",
+      "bytes": 310452
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F520277.html",
+      "path": "docs/public/daily/2027-01-02/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f520277.html/preview.png",
+      "bytes": 2246317
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DQdqXwaX1sqg",
+      "path": "docs/public/daily/2027-01-02/assets/url--https_3a_2f_2fwww.youtube.com_2fwatch_3fv_3dQdqXwaX1sqg/preview.png",
+      "bytes": 973791
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fhuggingface.co%2FAgnes-AI%2FAgnes-3.1-Flash",
+      "path": "docs/public/daily/2027-01-02/assets/url--https_3a_2f_2fhuggingface.co_2fAgnes-AI_2fAgnes-3.1-Flash/preview.png",
+      "bytes": 738488
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2026%2F12%2F520348.html",
+      "path": "docs/public/daily/2027-01-02/assets/url--https_3a_2f_2fwww.qbitai.com_2f2026_2f12_2f520348.html/preview.png",
+      "bytes": 1689477
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2027-01-02T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 10,
+    "news_count": 10,
+    "selected_total": 20,
+    "paper_capacity": 10,
+    "news_capacity": 10
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
