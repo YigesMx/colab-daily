@@ -1,0 +1,102 @@
+{
+  "schema_version": 3,
+  "quota_contract": "two-track-v4",
+  "quota_revision": "independent10",
+  "cycle_id": "daily-2027-01-03",
+  "display_date": "2027-01-03",
+  "selection_limit": 20,
+  "groups": {
+    "Paper": {
+      "candidates": []
+    },
+    "News": {
+      "candidates": [
+        {
+          "candidate_id": "url--https%3A%2F%2Fhuggingface.co%2Fnvidia%2Fgr00t2-robodojo",
+          "category": "News",
+          "group_rank": 1,
+          "path": "docs/daily/2027-01-03/news/01-277e478873a42968.md",
+          "bytes": 9703,
+          "preview_image": "/daily/2027-01-03/assets/url--https_3a_2f_2fhuggingface.co_2fnvidia_2fgr00t2-robodojo/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fai.google.dev%2Fgemini-api%2Fdocs%2Fpricing",
+          "category": "News",
+          "group_rank": 2,
+          "path": "docs/daily/2027-01-03/news/02-49d276ee20155bea.md",
+          "bytes": 9905,
+          "preview_image": null
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2027%2F01%2F520658.html",
+          "category": "News",
+          "group_rank": 3,
+          "path": "docs/daily/2027-01-03/news/03-3ba7fcbc4fe3c2ed.md",
+          "bytes": 15158,
+          "preview_image": "/daily/2027-01-03/assets/url--https_3a_2f_2fwww.qbitai.com_2f2027_2f01_2f520658.html/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fwww.arcee.ai%2Fblog%2Fintroducing-neo-flash-base-and-neo-lite-base",
+          "category": "News",
+          "group_rank": 4,
+          "path": "docs/daily/2027-01-03/news/04-1f6e1e42f22eeccf.md",
+          "bytes": 11957,
+          "preview_image": "/daily/2027-01-03/assets/url--https_3a_2f_2fwww.arcee.ai_2fblog_2fintroducing-neo-flash-base-and-neo-lite-base/preview.png"
+        },
+        {
+          "candidate_id": "url--https%3A%2F%2Fhuggingface.co%2Fblog%2Fagentic-resource-discovery",
+          "category": "News",
+          "group_rank": 5,
+          "path": "docs/daily/2027-01-03/news/05-02c72bcf373e9fa6.md",
+          "bytes": 11815,
+          "preview_image": "/daily/2027-01-03/assets/url--https_3a_2f_2fhuggingface.co_2fblog_2fagentic-resource-discovery/preview.png"
+        },
+        {
+          "candidate_id": "url--www.prnewswire.com-c4c4d931390bf50e2cf8851ee889cf0a",
+          "category": "News",
+          "group_rank": 6,
+          "path": "docs/daily/2027-01-03/news/06-c72faa69a88835c0.md",
+          "bytes": 11083,
+          "preview_image": null
+        }
+      ]
+    }
+  },
+  "assets": [
+    {
+      "candidate_id": "url--https%3A%2F%2Fhuggingface.co%2Fnvidia%2Fgr00t2-robodojo",
+      "path": "docs/public/daily/2027-01-03/assets/url--https_3a_2f_2fhuggingface.co_2fnvidia_2fgr00t2-robodojo/preview.png",
+      "bytes": 1677864
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.qbitai.com%2F2027%2F01%2F520658.html",
+      "path": "docs/public/daily/2027-01-03/assets/url--https_3a_2f_2fwww.qbitai.com_2f2027_2f01_2f520658.html/preview.png",
+      "bytes": 924817
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fwww.arcee.ai%2Fblog%2Fintroducing-neo-flash-base-and-neo-lite-base",
+      "path": "docs/public/daily/2027-01-03/assets/url--https_3a_2f_2fwww.arcee.ai_2fblog_2fintroducing-neo-flash-base-and-neo-lite-base/preview.png",
+      "bytes": 264447
+    },
+    {
+      "candidate_id": "url--https%3A%2F%2Fhuggingface.co%2Fblog%2Fagentic-resource-discovery",
+      "path": "docs/public/daily/2027-01-03/assets/url--https_3a_2f_2fhuggingface.co_2fblog_2fagentic-resource-discovery/preview.png",
+      "bytes": 217896
+    }
+  ],
+  "detached_legacy_pages": [],
+  "generated_at": "2027-01-03T00:00:00+08:00",
+  "public_fields": "rank-display-v1",
+  "quota_proof": {
+    "selection_limit": 20,
+    "paper_count": 0,
+    "news_count": 6,
+    "selected_total": 6,
+    "paper_capacity": 10,
+    "news_capacity": 10
+  },
+  "compatibility_checks": {
+    "detached_legacy_page_count": 0,
+    "detached_legacy_asset_count": 0
+  }
+}
